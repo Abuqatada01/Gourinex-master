@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const Sustainability = () => {
   const data = [
@@ -40,26 +41,28 @@ const Sustainability = () => {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {data.map((item, index) => (
-          <div
-            key={index}
-            className="relative group bg-white rounded-xl p-4 shadow transition duration-300 hover:shadow-xl overflow-hidden"
-          >
-            {/* Glow border effect */}
-            <div className="absolute inset-0 rounded-xl border border-transparent group-hover:border-blue-700 group-hover:shadow-[0_0_15px_3px_rgba(30,64,175,0.4)] transition-all duration-300 pointer-events-none"></div>
+          <Link to="/sustainability">
+            <div
+              key={index}
+              className="relative group bg-white rounded-xl p-4 shadow transition duration-300 hover:shadow-xl overflow-hidden"
+            >
+              {/* Glow border effect */}
+              <div className="absolute inset-0 rounded-xl border border-transparent group-hover:border-blue-700 group-hover:shadow-[0_0_15px_3px_rgba(30,64,175,0.4)] transition-all duration-300 pointer-events-none"></div>
 
-            <img
-              src={item.image}
-              alt={item.title}
-              className="w-full h-40 object-cover rounded-lg mb-4 group-hover:scale-[1.02] transition-transform duration-300"
-            />
-            <h3 className="text-lg font-semibold text-gray-800 group-hover:text-blue-900 mb-2">
-              {item.title}
-            </h3>
-            <p className="text-sm text-gray-600 mb-4">{item.description}</p>
-            <button className="mt-auto px-4 py-1.5 text-sm rounded-full bg-blue-900 text-white hover:bg-blue-800 transition">
-              Know more
-            </button>
-          </div>
+              <img
+                src={item.image}
+                alt={item.title}
+                className="w-full h-40 object-cover rounded-lg mb-4 group-hover:scale-[1.02] transition-transform duration-300"
+              />
+              <h3 className="text-lg font-semibold text-gray-800 group-hover:text-blue-900 mb-2">
+                {item.title}
+              </h3>
+              <p className="text-sm text-gray-600 mb-4">{item.description}</p>
+              <button className="mt-auto px-4 py-1.5 text-sm rounded-full bg-blue-900 text-white hover:bg-blue-800 transition">
+                Know more
+              </button>
+            </div>
+          </Link>
         ))}
       </div>
     </section>

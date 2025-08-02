@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { motion } from "framer-motion";
 import { fadeIn, staggerContainer, textVariant } from "../Reactbits/motion";
 
@@ -31,13 +31,16 @@ const focusAreas = [
 ];
 
 const Sustainability = () => {
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, []);
   return (
     <motion.section
       initial="hidden"
       whileInView="show"
       viewport={{ once: true }}
       variants={staggerContainer(0.1, 0.2)}
-      className="max-w-7xl mx-auto px-4 py-20"
+      className="max-w-7xl mx-auto px-4 py-20 min-h-screen"
     >
       {/* Banner */}
       <motion.div

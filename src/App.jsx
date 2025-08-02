@@ -12,6 +12,9 @@ import Footer from "./components/Footer";
 function App() {
   const [count, setCount] = useState(0);
 
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, []);
   return (
     <>
       <Navbar />
@@ -19,7 +22,6 @@ function App() {
       <Industries />
       <Certificates />
       <Sustainability />
-      <Footer />
     </>
   );
 }

@@ -37,20 +37,24 @@ const Hero = () => {
       </div>
 
       {/* About Us Section */}
-      <div className="px-4 md:px-8 max-w-7xl mx-auto py-16">
+      <div className="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-24 max-w-7xl mx-auto py-16">
         <motion.h2
-          className="text-center text-3xl md:text-4xl font-semibold text-gray-800 mb-12"
+          className="text-center text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-12"
           {...fadeInUp(0.1)}
         >
           About Us
         </motion.h2>
 
-        <div className="space-y-10 max-w-4xl mx-auto text-lg md:text-xl text-gray-700 leading-relaxed tracking-wide">
-          {textLines.map((line, index) => (
-            <motion.p key={index} {...fadeInUp(0.2 + index * 0.2)}>
-              {line}
-            </motion.p>
-          ))}
+        <div className="space-y-8 md:space-y-10 max-w-4xl mx-auto text-base sm:text-lg md:text-xl text-gray-700 leading-relaxed tracking-wide text-justify">
+          <motion.p {...fadeInUp(0.2 + 3 * 0.2)}>
+            With a rich 25-year history, Ultima Chemicals has proudly anchored
+            itself in the heart of India, evolving into a trusted force in the
+            realm of Specialty Chemicals. Our dedicated team has cultivated deep
+            connections, serving as the vital bridge between discerning clients
+            in the chemical industry and global pioneers. With a robust global
+            network and a diverse product range, Ultima Chemicals has emerged as
+            a dependable partner for a multitude of industries.
+          </motion.p>
         </div>
       </div>
     </section>

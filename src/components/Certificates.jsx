@@ -68,8 +68,8 @@ const Certificates = () => {
           {certificates.map((cert, index) => (
             <div
               key={index}
-              className="flex-shrink-0 bg-white rounded-full shadow-md hover:shadow-lg transition group flex flex-col items-center justify-center p-4
-              w-[150px] h-[150px] sm:w-[140px] sm:h-[140px] md:w-[160px] md:h-[160px] lg:w-[220px] lg:h-[220px]"
+              className="flex-shrink-0   bg-white rounded-full  hover:shadow-lg transition group flex flex-col items-center justify-center p-4
+              w-[80px] h-[80px] sm:w-[140px] sm:h-[140px] md:w-[160px] md:h-[160px] lg:w-[220px] lg:h-[220px]"
             >
               <img
                 src={cert.image}

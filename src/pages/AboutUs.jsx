@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { Users, Target, Globe, Award, Lightbulb, Shield } from "lucide-react";
 import { motion } from "framer-motion";
 import {
@@ -9,6 +9,9 @@ import {
 } from "../Reactbits/motion";
 
 const AboutUs = () => {
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, []);
   return (
     <motion.section
       initial="hidden"
