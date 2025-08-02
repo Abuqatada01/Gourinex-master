@@ -12,15 +12,18 @@ import Layout from "./Layout.jsx";
 import Home from "./pages/Home.jsx";
 import AboutUs from "./pages/AboutUs.jsx";
 import ContactUs from "./pages/ContactUs.jsx";
+import NewsEvents from "./pages/News&Event.jsx";
+import Sustainability from "./pages/Sustainability.jsx";
+import Industry from "./pages/Industry.jsx";
 
 const router = createBrowserRouter(
   createRoutesFromElements(
     <Route path="/" element={<Layout />}>
       <Route path="" element={<Home />} />
       <Route path="/about-us" element={<AboutUs />} />
-      {/* <Route path="/industry" element={<Industry />} />
-        <Route path="/sustainability" element={<Sustainability />} />
-        <Route path="/news-&-events" element={<NewsEvents />} /> */}
+      <Route path="/industry" element={<Industry />} />
+      <Route path="/sustainability" element={<Sustainability />} />
+      <Route path="/news-&-events" element={<NewsEvents />} />
       <Route path="/contact" element={<ContactUs />} />
     </Route>
   )

@@ -1,6 +1,5 @@
 import React from "react";
 import { motion } from "framer-motion";
-import ScrollReveal from "../Reactbits/ScrollReveal";
 
 const textLines = [
   "With a rich 25-year history, Ultima Chemicals has proudly anchored itself in the heart of India, evolving into a trusted force in the realm of Specialty Chemicals.",
@@ -8,48 +7,50 @@ const textLines = [
   "With a robust global network and a diverse product range, Ultima Chemicals has emerged as a dependable partner for a multitude of industries.",
 ];
 
+const fadeInUp = (delay = 0) => ({
+  initial: { opacity: 0, y: 30 },
+  animate: {
+    opacity: 1,
+    y: 0,
+    transition: { delay, duration: 0.8, ease: "easeOut" },
+  },
+});
+
 const Hero = () => {
   return (
-    <section className="w-full mt-16">
-      {/* Hero Background */}
-      <div className="relative w-full h-[270px] md:h-[52.75rem] lg:h-[53rem] overflow-hidden">
+    <section className="w-full pt-16">
+      {/* Hero Banner */}
+      <div className="relative h-[270px] md:h-[55vh] lg:h-[60vh] overflow-hidden">
         <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage: "url('/Hero.png')",
-            filter: "blur(4px)",
-            transform: "scale(1.05)",
-          }}
+          className="absolute inset-0 bg-cover bg-center scale-105 filter blur-sm"
+          style={{ backgroundImage: "url('/Hero.png')" }}
         />
-        <div className="relative z-10 w-full h-full flex items-end justify-center bg-black/40">
+        <div className="absolute inset-0 bg-black/40 z-10" />
+        <div className="relative z-20 flex justify-center items-end h-full">
           <a
             href="/catalogue.pdf"
-            className="mb-6 bg-blue-900 hover:bg-blue-600 text-white font-semibold px-6 py-2 rounded-full shadow transition"
+            className="mb-6 bg-blue-900 hover:bg-blue-700 text-white font-medium px-6 py-2 rounded-full transition duration-300 shadow-lg"
           >
             Download Catalogue
           </a>
         </div>
       </div>
 
-      <div className="p-4 m-4">
-        <h2 className="text-xl font-semibold md:text-3xl lg:text-4xl text-center ">
+      {/* About Us Section */}
+      <div className="px-4 md:px-8 max-w-7xl mx-auto py-16">
+        <motion.h2
+          className="text-center text-3xl md:text-4xl font-semibold text-gray-800 mb-12"
+          {...fadeInUp(0.1)}
+        >
           About Us
-        </h2>
-        <div className="text-lg md:text-3xl lg:px-[23rem] lg:py-[4rem] ">
-          <ScrollReveal
-            baseOpacity={5}
-            enableBlur={true}
-            baseRotation={0}
-            blurStrength={10}
-          >
-            "With a rich 25-year history, Ultima Chemicals has proudly anchored
-            itself in the heart of India, evolving into a trusted force in the
-            realm of Specialty Chemicals.", "Our dedicated team has cultivated
-            deep connections, serving as the vital bridge between discerning
-            clients in the chemical industry and global pioneers.", "With a
-            robust global network and a diverse product range, Ultima Chemicals
-            has emerged as a dependable partner for a multitude of industries."
-          </ScrollReveal>
+        </motion.h2>
+
+        <div className="space-y-10 max-w-4xl mx-auto text-lg md:text-xl text-gray-700 leading-relaxed tracking-wide">
+          {textLines.map((line, index) => (
+            <motion.p key={index} {...fadeInUp(0.2 + index * 0.2)}>
+              {line}
+            </motion.p>
+          ))}
         </div>
       </div>
     </section>
