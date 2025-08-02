@@ -17,8 +17,11 @@ const router = createBrowserRouter(
   createRoutesFromElements(
     <Route path="/" element={<Layout />}>
       <Route path="" element={<Home />} />
-      <Route path="about" element={<AboutUs />} />
-      <Route path="contact" element={<ContactUs />} />
+      <Route path="/about-us" element={<AboutUs />} />
+      {/* <Route path="/industry" element={<Industry />} />
+        <Route path="/sustainability" element={<Sustainability />} />
+        <Route path="/news-&-events" element={<NewsEvents />} /> */}
+      <Route path="/contact" element={<ContactUs />} />
     </Route>
   )
 );
