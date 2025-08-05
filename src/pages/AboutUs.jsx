@@ -23,7 +23,7 @@ const AboutUs = () => {
       {/* Header */}
       <motion.div variants={textVariant(0.2)} className="text-center mb-12">
         <h2 className="text-4xl md:text-5xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600">
-          About Sameer Agency
+          About Gourinex
         </h2>
         <div className="flex justify-center">
           <motion.div variants={zoomIn(0.4, 0.8)}>
@@ -42,7 +42,7 @@ const AboutUs = () => {
         className="max-w-4xl mx-auto text-center mb-20"
       >
         <p className="text-xl text-gray-600 leading-relaxed">
-          At Sameer Agency, we pioneer{" "}
+          At Gourinex, we pioneer{" "}
           <span className="font-semibold text-green-600">
             specialty chemical solutions
           </span>{" "}
@@ -209,7 +209,7 @@ const AboutUs = () => {
       {/* Why Choose Us */}
       <motion.div variants={fadeIn("up", "spring", 0.4, 0.8)} className="mb-24">
         <h3 className="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
-          Why Choose Sameer Agency?
+          Why Choose Gourinex?
         </h3>
         <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12 text-lg">
           We stand as more than just a chemical company. Our relentless pursuit

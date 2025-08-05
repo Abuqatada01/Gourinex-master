@@ -58,7 +58,7 @@ const Sustainability = () => {
         variants={fadeIn("up", "spring", 0.3, 0.8)}
         className="text-center max-w-4xl mx-auto mb-20 text-gray-700 text-lg leading-relaxed"
       >
-        At Sameer Agency, sustainability isn’t just a goal—it’s a mindset. From
+        At Gourinex, sustainability isn’t just a goal—it’s a mindset. From
         sourcing raw materials to delivering our final products, we embed
         eco-conscious decisions at every step. We are committed to reducing
         carbon emissions, conserving resources, and empowering a healthier

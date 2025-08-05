@@ -35,7 +35,7 @@ const ContactUs = () => {
           className="bg-gradient-to-br from-white via-green-50 to-sky-100 rounded-2xl p-8 shadow-xl border-white"
         >
           <h2 className="text-2xl font-semibold text-gray-800 mb-6">
-            Sameer Agency Chemicals Pvt. Ltd.
+            Gourinex Chemicals Pvt. Ltd.
           </h2>
 
           <div className="space-y-6 text-sm text-gray-700">

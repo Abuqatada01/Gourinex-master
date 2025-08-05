@@ -24,7 +24,7 @@ const events = [
 
 const news = [
   {
-    title: "Sameer Agency Wins Sustainability Award",
+    title: "Gourinex Wins Sustainability Award",
     date: "Jul 20, 2025",
     location: "Tokyo, Japan",
     desc: "Recognized globally for our commitment to green chemistry innovation.",
@@ -61,7 +61,7 @@ const NewsEvents = () => {
         </h1>
         <p className="text-lg max-w-2xl mx-auto mt-4 z-10 relative">
           Stay updated with the latest milestones, innovations, and industry
-          events by Sameer Agency.
+          events by Gourinex.
         </p>
       </motion.div>
 
