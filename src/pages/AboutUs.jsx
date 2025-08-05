@@ -284,28 +284,32 @@ const AboutUs = () => {
         <h3 className="text-3xl font-bold text-center mb-12 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
           By The Numbers
         </h3>
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 justify-items-center">
           {[
             { count: "1,900+", label: "Happy Customers", delay: 0.1 },
             { count: "550+", label: "Products", delay: 0.2 },
             { count: "1,900+", label: "Projects", delay: 0.3 },
             { count: "25+", label: "Years Experience", delay: 0.4 },
             { count: "50+", label: "Countries Served", delay: 0.5 },
-          ].map((stat, index) => (
+            { count: "25+", label: "Years Experience", delay: 0.4 },
+            { count: "50+", label: "Countries Served", delay: 0.5 },
+          ].map((stat) => (
             <motion.div
               key={stat.label}
               variants={fadeIn("up", "spring", stat.delay, 0.8)}
-              className="text-center"
+              className="text-center flex flex-col justify-center items-center w-full"
             >
               <motion.div
-                className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600 mb-2"
+                className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600 mb-2"
                 initial={{ scale: 0 }}
                 whileInView={{ scale: 1 }}
                 transition={{ type: "spring", delay: stat.delay }}
               >
                 {stat.count}
               </motion.div>
-              <div className="text-gray-600 font-medium">{stat.label}</div>
+              <div className="text-gray-600 text-md font-medium">
+                {stat.label}
+              </div>
             </motion.div>
           ))}
         </div>
