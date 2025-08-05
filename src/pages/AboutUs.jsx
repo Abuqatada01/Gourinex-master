@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React, { useEffect, useId } from "react";
 import { Users, Target, Globe, Award, Lightbulb, Shield } from "lucide-react";
 import { motion } from "framer-motion";
 import {
@@ -12,6 +12,7 @@ const AboutUs = () => {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, []);
+  const Id = useId();
   return (
     <motion.section
       initial="hidden"
@@ -25,7 +26,7 @@ const AboutUs = () => {
         variants={textVariant(0.2)}
         className="text-center flex flex-col justify-center items-center "
       >
-        <h2 className="text-4xl md:text-5xl font-bold  text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600">
+        <h2 className="text-4xl my-3 md:text-5xl font-bold  text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600">
           About Company
         </h2>
         <div className="">
@@ -284,20 +285,20 @@ const AboutUs = () => {
         <h3 className="text-3xl font-bold text-center mb-12 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
           By The Numbers
         </h3>
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-8 justify-items-center">
+        <div className="flex items-center overflow-scroll justify-evenly gap-4 md:flex-wrap ">
           {[
             { count: "1,900+", label: "Happy Customers", delay: 0.1 },
             { count: "550+", label: "Products", delay: 0.2 },
             { count: "1,900+", label: "Projects", delay: 0.3 },
             { count: "25+", label: "Years Experience", delay: 0.4 },
             { count: "50+", label: "Countries Served", delay: 0.5 },
-            { count: "25+", label: "Years Experience", delay: 0.4 },
-            { count: "50+", label: "Countries Served", delay: 0.5 },
-          ].map((stat) => (
+            { count: "25+", label: "Years Working", delay: 0.4 },
+            { count: "50+", label: "Countries serve", delay: 0.5 },
+          ].map((stat, index) => (
             <motion.div
               key={stat.label}
               variants={fadeIn("up", "spring", stat.delay, 0.8)}
-              className="text-center flex flex-col justify-center items-center w-full"
+              className="text-center w-[4rem] flex flex-col justify-center items-center "
             >
               <motion.div
                 className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600 mb-2"

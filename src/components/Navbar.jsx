@@ -71,15 +71,30 @@ const Navbar = () => {
                     />
                   </button>
                   {isIndustryOpen && (
-                    <div className="absolute top-full left-0 mt-2 w-72 bg-white border shadow-lg z-50">
-                      <ul className="p-3 space-y-2 text-sm">
-                        {industryOptions.map((item) => (
+                    <div className="absolute top-full left-0 mt-2 w-[28rem] bg-white border border-green-900 shadow-lg z-50 p-4 rounded flex gap-6">
+                      <ul className="space-y-2 text-sm w-1/2">
+                        {industryOptions.slice(0, 5).map((item) => (
                           <li key={item}>
                             <Link
                               to={`/industry/${item
                                 .toLowerCase()
                                 .replace(/[^a-z0-9]+/g, "-")}`}
-                              className="block hover:text-green-900 transition px-3 py-1"
+                              className="block hover:text-green-900 transition px-2 py-1"
+                              onClick={() => setIsIndustryOpen(false)}
+                            >
+                              {item}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                      <ul className="space-y-2 text-sm w-1/2">
+                        {industryOptions.slice(5).map((item) => (
+                          <li key={item}>
+                            <Link
+                              to={`/industry/${item
+                                .toLowerCase()
+                                .replace(/[^a-z0-9]+/g, "-")}`}
+                              className="block hover:text-green-900 transition px-2 py-1"
                               onClick={() => setIsIndustryOpen(false)}
                             >
                               {item}
