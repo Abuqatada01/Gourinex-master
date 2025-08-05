@@ -51,7 +51,7 @@ const Navbar = () => {
       <nav className="w-full fixed top-0 left-0 z-50 bg-white text-black shadow-md">
         <div className="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
           <Link to="/">
-            <h1 className="text-2xl font-bold text-black">Gourinex</h1>
+            <h1 className="text-2xl font-bold text-black">Sameer Agency</h1>
           </Link>
 
           {/* Desktop Navigation */}
@@ -61,7 +61,11 @@ const Navbar = () => {
                 <div key={link} className="relative industry-dropdown">
                   <button
                     onClick={() => setIsIndustryOpen(!isIndustryOpen)}
+<<<<<<< HEAD
                     className="text-sm font-semibold flex items-center gap-1 text-black cursor-pointer hover:text-blue-900 transition"
+=======
+                    className="text-sm font-semibold flex items-center gap-1 text-black cursor-pointer hover:text-green-900 transition"
+>>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                   >
                     Industry{" "}
                     <ChevronDown
@@ -79,7 +83,11 @@ const Navbar = () => {
                               to={`/industry/${item
                                 .toLowerCase()
                                 .replace(/[^a-z0-9]+/g, "-")}`}
+<<<<<<< HEAD
                               className="block hover:text-blue-900 transition px-3 py-1"
+=======
+                              className="block hover:text-green-900 transition px-3 py-1"
+>>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                               onClick={() => setIsIndustryOpen(false)}
                             >
                               {item}
@@ -96,23 +104,30 @@ const Navbar = () => {
                   to={`/${link.toLowerCase().replace(/ /g, "-")}`}
                   className="relative text-sm font-semibold group"
                 >
+<<<<<<< HEAD
                   <span className="group-hover:text-blue-900 transition">
                     {link}
                   </span>
                   <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-900 transition-all duration-300 group-hover:w-full"></span>
+=======
+                  <span className="group-hover:text-green-900 transition">
+                    {link}
+                  </span>
+                  <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-green-900 transition-all duration-300 group-hover:w-full"></span>
+>>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                 </Link>
               )
             )}
             <Link
               to="/contact"
-              className="ml-4 px-5 py-1.5 bg-blue-900 text-white rounded-full text-sm font-semibold hover:bg-white hover:text-blue-900 border border-blue-900 transition"
+              className="ml-4 px-5 py-1.5 bg-green-900 text-white rounded-full text-sm font-semibold hover:bg-white hover:text-green-900 border border-green-900 transition"
             >
               Contact us
             </Link>
           </div>
 
           {/* Mobile Menu Icon */}
-          <div className="md:hidden text-blue-900">
+          <div className="md:hidden text-green-900">
             <Menu
               onClick={() => setOpen(true)}
               size={28}
@@ -132,8 +147,8 @@ const Navbar = () => {
               transition={{ type: "spring", stiffness: 260, damping: 30 }}
             >
               <div className="flex justify-between items-center mb-8">
-                <h2 className="text-xl font-semibold text-blue-900">
-                  Gourinex
+                <h2 className="text-xl font-semibold text-green-900">
+                  Sameer Agency
                 </h2>
                 <X
                   onClick={() => setOpen(false)}
@@ -152,7 +167,11 @@ const Navbar = () => {
                           setMobileIndustryOpen(!mobileIndustryOpen)
                         }
                       >
+<<<<<<< HEAD
                         <span className="hover:text-blue-900 transition">
+=======
+                        <span className="hover:text-green-900 transition">
+>>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                           Industry
                         </span>
                         <ChevronDown
@@ -175,7 +194,11 @@ const Navbar = () => {
                                   to={`/industry/${item
                                     .toLowerCase()
                                     .replace(/[^a-z0-9]+/g, "-")}`}
+<<<<<<< HEAD
                                   className="block hover:text-blue-900"
+=======
+                                  className="block hover:text-green-900"
+>>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                                   onClick={() => setOpen(false)}
                                 >
                                   {item}
@@ -191,7 +214,11 @@ const Navbar = () => {
                       key={link}
                       to={`/${link.toLowerCase().replace(/ /g, "-")}`}
                       onClick={() => setOpen(false)}
+<<<<<<< HEAD
                       className="hover:text-blue-900 transition"
+=======
+                      className="hover:text-green-900 transition"
+>>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                     >
                       {link}
                     </Link>
@@ -202,7 +229,7 @@ const Navbar = () => {
               <Link
                 to="/contact"
                 onClick={() => setOpen(false)}
-                className="mt-10 block w-full bg-blue-900 text-white rounded-full py-3 font-semibold hover:bg-blue-800 transition text-center"
+                className="mt-10 block w-full bg-green-900 text-white rounded-full py-3 font-semibold hover:bg-green-800 transition text-center"
               >
                 Contact us
               </Link>
@@ -215,7 +242,7 @@ const Navbar = () => {
       {showScroll && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-blue-900 text-white shadow-lg hover:bg-blue-800 transition duration-300"
+          className="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-green-900 text-white shadow-lg hover:bg-green-800 transition duration-300"
         >
           <ArrowUp className="w-5 h-5" />
         </button>

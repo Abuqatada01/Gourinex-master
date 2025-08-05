@@ -41,7 +41,7 @@ const Certificates = () => {
 
   return (
     <section className="py-16 px-4 max-w-7xl mx-auto" id="certificates">
-      <h2 className="text-3xl font-bold text-center mb-8 text-blue-900">
+      <h2 className="text-3xl font-bold text-center mb-8 text-green-900">
         Certificates
       </h2>
 
@@ -49,13 +49,13 @@ const Certificates = () => {
         {/* Scroll Buttons */}
         <button
           onClick={() => scroll("left")}
-          className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white p-2 shadow-md rounded-full hover:bg-blue-100"
+          className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white p-2 shadow-md rounded-full hover:bg-green-100"
         >
           <ChevronLeft size={24} />
         </button>
         <button
           onClick={() => scroll("right")}
-          className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white p-2 shadow-md rounded-full hover:bg-blue-100"
+          className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white p-2 shadow-md rounded-full hover:bg-green-100"
         >
           <ChevronRight size={24} />
         </button>
@@ -68,15 +68,15 @@ const Certificates = () => {
           {certificates.map((cert, index) => (
             <div
               key={index}
-              className="flex-shrink-0   bg-white rounded-full  hover:shadow-lg transition group flex flex-col items-center justify-center p-4
-              w-[80px] h-[80px] sm:w-[140px] sm:h-[140px] md:w-[160px] md:h-[160px] lg:w-[220px] lg:h-[220px]"
+              className="md:flex-shrink-0 bg-white rounded-lg hover:shadow-md transition group flex flex-col items-center justify-center p-2
+  w-[100px] h-[100px] sm:w-[120px] sm:h-[120px] md:w-[140px] md:h-[140px]"
             >
               <img
                 src={cert.image}
                 alt={cert.title}
-                className="w-full h-auto object-contain rounded-full mb-2 group-hover:scale-105 transition"
+                className="w-10 h-10 sm:w-12 sm:h-12 md:w-16 md:h-16 object-contain mb-1 group-hover:scale-105 transition"
               />
-              <h3 className="text-xs sm:text-sm font-semibold text-center text-gray-700 group-hover:text-blue-900">
+              <h3 className="text-[10px] sm:text-xs text-center text-gray-700 group-hover:text-green-900 font-medium">
                 {cert.title}
               </h3>
             </div>

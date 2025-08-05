@@ -22,8 +22,8 @@ const AboutUs = () => {
     >
       {/* Header */}
       <motion.div variants={textVariant(0.2)} className="text-center mb-12">
-        <h2 className="text-4xl md:text-5xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-green-600">
-          About Gourinex
+        <h2 className="text-4xl md:text-5xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600">
+          About Sameer Agency
         </h2>
         <div className="flex justify-center">
           <motion.div variants={zoomIn(0.4, 0.8)}>
@@ -42,8 +42,8 @@ const AboutUs = () => {
         className="max-w-4xl mx-auto text-center mb-20"
       >
         <p className="text-xl text-gray-600 leading-relaxed">
-          At Gourinex, we pioneer{" "}
-          <span className="font-semibold text-blue-600">
+          At Sameer Agency, we pioneer{" "}
+          <span className="font-semibold text-green-600">
             specialty chemical solutions
           </span>{" "}
           that power industries while maintaining our commitment to{" "}
@@ -59,14 +59,14 @@ const AboutUs = () => {
         {/* Mission Card */}
         <motion.div
           variants={fadeIn("right", "spring", 0.2, 0.8)}
-          className="relative bg-gradient-to-br from-blue-50 via-white to-white p-8 rounded-2xl shadow-xl border border-blue-100 hover:shadow-2xl transition-all duration-500 group overflow-hidden"
+          className="relative bg-gradient-to-br from-green-50 via-white to-white p-8 rounded-2xl shadow-xl border border-green-100 hover:shadow-2xl transition-all duration-500 group overflow-hidden"
         >
-          <div className="absolute -right-6 -top-6 w-24 h-24 bg-blue-200 rounded-full opacity-20 group-hover:opacity-30 transition-all duration-700"></div>
+          <div className="absolute -right-6 -top-6 w-24 h-24 bg-green-200 rounded-full opacity-20 group-hover:opacity-30 transition-all duration-700"></div>
           <div className="relative z-10">
             <div className="flex items-center mb-6">
-              <div className="bg-gradient-to-br from-blue-100 to-blue-200 p-3 rounded-lg mr-4 shadow-sm">
+              <div className="bg-gradient-to-br from-green-100 to-green-200 p-3 rounded-lg mr-4 shadow-sm">
                 <svg
-                  className="w-6 h-6 text-blue-600"
+                  className="w-6 h-6 text-green-600"
                   fill="none"
                   stroke="currentColor"
                   viewBox="0 0 24 24"
@@ -85,12 +85,12 @@ const AboutUs = () => {
             <p className="text-gray-600">
               To be the most trusted partner in specialty chemicals by
               delivering
-              <span className="font-medium text-blue-600">
+              <span className="font-medium text-green-600">
                 {" "}
                 exceptional quality products
               </span>{" "}
               through ethical business practices, innovative solutions, and{" "}
-              <span className="font-medium text-blue-600">
+              <span className="font-medium text-green-600">
                 unparalleled customer care
               </span>
               that builds lasting relationships.
@@ -145,11 +145,11 @@ const AboutUs = () => {
 
       {/* Core Values */}
       <motion.div variants={fadeIn("up", "spring", 0.4, 0.8)} className="mb-24">
-        <h3 className="text-3xl font-bold text-center mb-6 bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
+        <h3 className="text-3xl font-bold text-center mb-6 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
           Our Core Values
         </h3>
         <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto text-lg">
-          <strong className="text-blue-600">THRIVE</strong> reflects our
+          <strong className="text-green-600">THRIVE</strong> reflects our
           unwavering commitment to not just survive, but to
           <span className="font-medium text-green-600">
             {" "}
@@ -163,7 +163,7 @@ const AboutUs = () => {
             {
               title: "Teamwork",
               icon: <Users size={28} />,
-              color: "from-blue-100 to-blue-200",
+              color: "from-green-100 to-green-200",
             },
             {
               title: "Honesty",
@@ -208,8 +208,8 @@ const AboutUs = () => {
 
       {/* Why Choose Us */}
       <motion.div variants={fadeIn("up", "spring", 0.4, 0.8)} className="mb-24">
-        <h3 className="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
-          Why Choose Gourinex?
+        <h3 className="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
+          Why Choose Sameer Agency?
         </h3>
         <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12 text-lg">
           We stand as more than just a chemical company. Our relentless pursuit
@@ -222,7 +222,7 @@ const AboutUs = () => {
             {
               title: "Collaborative Approach",
               desc: "We work closely with clients to tailor chemical solutions to their specific needs and goals.",
-              icon: <Users className="text-blue-600" size={24} />,
+              icon: <Users className="text-green-600" size={24} />,
             },
             {
               title: "Scientific Expertise",
@@ -273,9 +273,9 @@ const AboutUs = () => {
       {/* Stats */}
       <motion.div
         variants={fadeIn("up", "spring", 0.4, 0.8)}
-        className="bg-gradient-to-r from-blue-50 to-green-50 rounded-3xl p-8 md:p-12 shadow-inner"
+        className="bg-gradient-to-r from-green-50 to-green-50 rounded-3xl p-8 md:p-12 shadow-inner"
       >
-        <h3 className="text-3xl font-bold text-center mb-12 bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
+        <h3 className="text-3xl font-bold text-center mb-12 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
           By The Numbers
         </h3>
         <div className="grid grid-cols-2 md:grid-cols-5 gap-8">
@@ -292,7 +292,7 @@ const AboutUs = () => {
               className="text-center"
             >
               <motion.div
-                className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-green-600 mb-2"
+                className="text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600 mb-2"
                 initial={{ scale: 0 }}
                 whileInView={{ scale: 1 }}
                 transition={{ type: "spring", delay: stat.delay }}

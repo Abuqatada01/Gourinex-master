@@ -24,7 +24,7 @@ const events = [
 
 const news = [
   {
-    title: "Gourinex Wins Sustainability Award",
+    title: "Sameer Agency Wins Sustainability Award",
     date: "Jul 20, 2025",
     location: "Tokyo, Japan",
     desc: "Recognized globally for our commitment to green chemistry innovation.",
@@ -53,7 +53,7 @@ const NewsEvents = () => {
       {/* Banner */}
       <motion.div
         variants={fadeIn("down", "spring", 0.2, 0.8)}
-        className="rounded-3xl bg-gradient-to-r from-blue-600 to-green-600 text-white text-center py-20 px-6 mb-20 shadow-2xl relative overflow-hidden"
+        className="rounded-3xl bg-gradient-to-r from-green-600 to-green-600 text-white text-center py-20 px-6 mb-20 shadow-2xl relative overflow-hidden"
       >
         <div className="absolute inset-0 opacity-20 bg-[url('/molecule.png')] bg-cover bg-center blur-sm"></div>
         <h1 className="text-5xl font-extrabold z-10 relative tracking-tight drop-shadow-lg">
@@ -61,13 +61,13 @@ const NewsEvents = () => {
         </h1>
         <p className="text-lg max-w-2xl mx-auto mt-4 z-10 relative">
           Stay updated with the latest milestones, innovations, and industry
-          events by Gourinex.
+          events by Sameer Agency.
         </p>
       </motion.div>
 
       {/* Events Section */}
       <motion.div variants={textVariant(0.2)} className="mb-24">
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-green-600">
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 bg-clip-text text-transparent bg-gradient-to-r from-green-600 to-green-600">
           Upcoming Events
         </h2>
         <div className="space-y-20">
@@ -100,7 +100,7 @@ const NewsEvents = () => {
                 <p className="text-gray-600">{item.desc}</p>
                 <a
                   href="#"
-                  className="text-blue-600 font-medium hover:underline text-sm"
+                  className="text-green-600 font-medium hover:underline text-sm"
                 >
                   Learn More →
                 </a>
@@ -112,7 +112,7 @@ const NewsEvents = () => {
 
       {/* News Section */}
       <motion.div variants={textVariant(0.2)}>
-        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-green-600">
+        <h2 className="text-3xl md:text-4xl font-bold text-center mb-12 bg-clip-text text-transparent bg-gradient-to-r from-green-600 to-green-600">
           Latest News
         </h2>
         <div className="space-y-20">
@@ -145,7 +145,7 @@ const NewsEvents = () => {
                 <p className="text-gray-600">{item.desc}</p>
                 <a
                   href="#"
-                  className="text-blue-600 font-medium hover:underline text-sm"
+                  className="text-green-600 font-medium hover:underline text-sm"
                 >
                   Read More →
                 </a>
