@@ -1,5 +1,5 @@
 {
-  "name": "Sameer Agency",
+  "name": "sameer-agency",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -32,5 +32,18 @@
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^16.3.0",
     "vite": "^7.0.4"
-  }
+  },
+  "description": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.",
+  "main": "eslint.config.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Abuqatada01/Sameer-Agency.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Abuqatada01/Sameer-Agency.git"
+  },
+  "homepage": "https://github.com/Abuqatada01/Sameer-Agency.git"
 }
