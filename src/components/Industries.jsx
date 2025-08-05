@@ -3,32 +3,42 @@ import IndustryCard from "./IndustryCard";
 
 const industries = [
   {
-    title: "ADDITIVE MANUFACTURING",
+    title: "Textile, Pretreatment & Finishing",
     description: "Advanced solutions for Additive Manufacturing",
   },
   {
-    title: "ADHESIVES & SEALANTS",
+    title: "Detergent & Cleaning Chemicals",
     description: "Enhanced adhesion and sealing solutions",
   },
-  { title: "AEROSPACE", description: "Solutions for aerospace applications" },
+
   {
-    title: "AGRICULTURE",
+    title: "Agrochemical Formulation Aids",
     description: "Smart and sustainable agriculture products",
   },
   {
-    title: "ANIMAL NUTRITION & HEALTH",
+    title: "Personal Care & Cosmetic Bases",
     description: "Solving the global food challenge",
   },
   {
-    title: "AUTOMOTIVE & TRANSPORTATION",
+    title: "Industrial & Institutional Cleaning (I&I)",
     description: "Driving innovation in transportation",
   },
-  { title: "BATTERY", description: "Innovative battery solutions" },
   {
-    title: "BUILDING, CONSTRUCTION & INFRASTRUCTURE",
+    title: "Paints, Inks & Coatings",
+    description: "Innovative battery solutions",
+  },
+  {
+    title: "Water Treatment",
     description: "Chemical solutions for sustainable construction",
   },
-  { title: "CATALYSTS", description: "Making a difference with catalysts" },
+  {
+    title: "Oilfield & Lubricant Additives",
+    description: "Making a difference with catalysts",
+  },
+  {
+    title: "Leather, Paper & Pulp",
+    description: "Making a difference with catalysts",
+  },
 ];
 
 const Industries = () => {

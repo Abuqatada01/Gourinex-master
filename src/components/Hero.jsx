@@ -1,11 +1,4 @@
-import React from "react";
 import { motion } from "framer-motion";
-
-const textLines = [
-  "With a rich 25-year history, Ultima Chemicals has proudly anchored itself in the heart of India, evolving into a trusted force in the realm of Specialty Chemicals.",
-  "Our dedicated team has cultivated deep connections, serving as the vital bridge between discerning clients in the chemical industry and global pioneers.",
-  "With a robust global network and a diverse product range, Ultima Chemicals has emerged as a dependable partner for a multitude of industries.",
-];
 
 const fadeInUp = (delay = 0) => ({
   initial: { opacity: 0, y: 30 },
@@ -18,42 +11,60 @@ const fadeInUp = (delay = 0) => ({
 
 const Hero = () => {
   return (
-    <section className="w-full pt-16">
-      {/* Hero Banner */}
-      <div className="relative h-[270px] md:h-[55vh] lg:h-[60vh] overflow-hidden">
-        <div
-          className="absolute inset-0 bg-cover bg-center scale-105 filter blur-sm"
-          style={{ backgroundImage: "url('/Hero.png')" }}
-        />
-        <div className="absolute inset-0 bg-black/40 z-10" />
-        <div className="relative z-20 flex justify-center items-end h-full">
-          <a
-            href="/catalogue.pdf"
-            className="mb-6 bg-blue-900 hover:bg-blue-700 text-white font-medium px-6 py-2 rounded-full transition duration-300 shadow-lg"
-          >
-            Download Catalogue
-          </a>
+    <section className="w-full font-[Montserrat] bg-white">
+      {/* HERO SECTION */}
+      <div className="flex flex-col lg:flex-row items-stretch min-h-[70vh] md:min-h-[80vh] lg:min-h-[90vh]">
+        {/* Left: Video or Image */}
+        <div className="w-full lg:w-1/2 h-[300px] sm:h-[400px] lg:h-auto">
+          <iframe
+            src="https://player.cloudinary.com/embed/?cloud_name=dg2kkpito&public_id=videoplayback_3_fh0mws&profile=cld-default&autoplay=true&muted=true&controls=false&loop=true"
+            className="w-full h-full object-cover"
+            allow="autoplay "
+            allowFullScreen
+            title="Watch Product Video"
+          ></iframe>
+        </div>
+
+        {/* Right: Text */}
+        <div className="w-full lg:w-1/2 flex flex-col justify-center items-start px-6 sm:px-10 lg:px-16 py-10 lg:py-0 bg-white">
+          <div className="w-full max-w-lg ml-auto">
+            <div className="border-t-2 border-black w-fit pr-4 ml-auto">
+              <h2 className="text-sm text-black font-semibold tracking-wider mt-2 text-right">
+                NEXT-GEN PURITY
+              </h2>
+            </div>
+            <p className="mt-4 text-right text-base md:text-lg lg:text-xl font-medium text-gray-800">
+              Empowering industries with specialty chemicals <br />
+              built on purity and performance.
+            </p>
+          </div>
         </div>
       </div>
 
-      {/* About Us Section */}
+      {/* ABOUT US SECTION */}
       <div className="px-4 sm:px-6 md:px-10 lg:px-16 xl:px-24 max-w-7xl mx-auto py-16">
         <motion.h2
-          className="text-center text-2xl sm:text-3xl md:text-4xl font-bold text-gray-800 mb-12"
+          className="text-center text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-12"
           {...fadeInUp(0.1)}
         >
           About Us
         </motion.h2>
 
-        <div className="space-y-8 md:space-y-10 max-w-4xl mx-auto text-base sm:text-lg md:text-xl text-gray-700 leading-relaxed tracking-wide text-justify">
-          <motion.p {...fadeInUp(0.2 + 3 * 0.2)}>
-            With a rich 25-year history, Ultima Chemicals has proudly anchored
-            itself in the heart of India, evolving into a trusted force in the
-            realm of Specialty Chemicals. Our dedicated team has cultivated deep
-            connections, serving as the vital bridge between discerning clients
-            in the chemical industry and global pioneers. With a robust global
-            network and a diverse product range, Ultima Chemicals has emerged as
-            a dependable partner for a multitude of industries.
+        <div className="space-y-8 md:space-y-10 max-w-4xl mx-auto text-base sm:text-lg md:text-xl text-gray-700 leading-relaxed text-justify">
+          <motion.p {...fadeInUp(0.2)}>
+            Trusted by Industry Leaders Across 10+ Sectors, Sameer Agency
+            Industries Pvt Ltd is a fast-growing Indian manufacturer of
+            high-performance specialty chemicals, serving both global and
+            domestic markets. Our diverse portfolio supports industries
+            including textile processing, agrochemicals, detergents, industrial
+            cleaning, and coatings.
+          </motion.p>
+          <motion.p {...fadeInUp(0.3)}>
+            Our commitment to innovation drives us to deliver cutting-edge
+            products and customized solutions tailored to the unique needs of
+            our clients. Backed by deep application expertise and a focus on
+            next-gen purity, we enable industries to achieve measurable
+            improvements in performance, quality, and scalability.
           </motion.p>
         </div>
       </div>

@@ -45,7 +45,7 @@ const Sustainability = () => {
       {/* Banner */}
       <motion.div
         variants={fadeIn("down", "spring", 0.2, 0.8)}
-        className="rounded-3xl bg-gradient-to-r from-green-600 to-blue-600 text-white text-center py-20 px-6 mb-16 shadow-xl"
+        className="rounded-3xl bg-gradient-to-r from-green-600 to-green-600 text-white text-center py-20 px-6 mb-16 shadow-xl"
       >
         <h1 className="text-4xl md:text-5xl font-bold">Sustainability</h1>
         <p className="mt-4 text-lg max-w-2xl mx-auto">
@@ -58,7 +58,7 @@ const Sustainability = () => {
         variants={fadeIn("up", "spring", 0.3, 0.8)}
         className="text-center max-w-4xl mx-auto mb-20 text-gray-700 text-lg leading-relaxed"
       >
-        At Gourinex, sustainability isn’t just a goal—it’s a mindset. From
+        At Sameer Agency, sustainability isn’t just a goal—it’s a mindset. From
         sourcing raw materials to delivering our final products, we embed
         eco-conscious decisions at every step. We are committed to reducing
         carbon emissions, conserving resources, and empowering a healthier
@@ -67,7 +67,7 @@ const Sustainability = () => {
 
       {/* Topic Heading */}
       <motion.div variants={textVariant(0.2)} className="mb-8 text-center">
-        <h2 className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-600 to-green-600">
+        <h2 className="text-3xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-green-600 to-green-600">
           Our Focus Areas
         </h2>
       </motion.div>

@@ -7,20 +7,20 @@ const Footer = () => {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-10">
         {/* Left: Logo and Socials */}
         <div>
-          <h2 className="text-2xl font-bold mb-4">Gourinex</h2>
+          <h2 className="text-2xl font-bold mb-4">Sameer Agency</h2>
           <div className="flex space-x-4 mb-4">
-            <a href="#" className="hover:text-blue-400">
+            <a href="#" className="hover:text-green-400">
               <Facebook size={20} />
             </a>
             <a href="#" className="hover:text-pink-400">
               <Instagram size={20} />
             </a>
-            <a href="#" className="hover:text-blue-500">
+            <a href="#" className="hover:text-green-500">
               <Linkedin size={20} />
             </a>
           </div>
           <p className="text-xs text-gray-400 mt-6">
-            © {new Date().getFullYear()} Gourinex Chemicals. All rights
+            © {new Date().getFullYear()} Sameer Agency Chemicals. All rights
             reserved.
           </p>
         </div>
@@ -47,8 +47,11 @@ const Footer = () => {
           <ul className="text-sm text-gray-300 space-y-2">
             <li>
               Email:{" "}
-              <a href="mailto:info@gourinex.com" className="hover:text-white">
-                info@gourinex.com
+              <a
+                href="mailto:info@Sameer Agency.com"
+                className="hover:text-white"
+              >
+                info@Sameer Agency.com
               </a>
             </li>
             <li>

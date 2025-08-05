@@ -15,7 +15,7 @@ export default function Industry() {
   return (
     <section className="bg-white text-gray-800">
       {/* Banner */}
-      <div className="bg-gradient-to-r from-blue-600 to-green-600 text-white py-20 text-center rounded-b-3xl shadow-xl">
+      <div className="bg-gradient-to-r from-green-600 to-green-600 text-white py-20 text-center rounded-b-3xl shadow-xl">
         <h1 className="text-5xl font-bold mb-4">Pharmaceutical Industry</h1>
         <p className="text-lg max-w-xl mx-auto">
           Empowering innovation in healthcare with our reliable specialty
@@ -26,18 +26,18 @@ export default function Industry() {
       {/* Introduction */}
       <div className="max-w-5xl mx-auto px-4 py-16 text-center">
         <p className="text-gray-600 text-lg leading-relaxed">
-          Gourinex offers high-purity chemicals that meet pharmaceutical-grade
-          standards, used globally for drug formulation and stabilization. Our
-          industry-focused solutions prioritize safety, quality, and efficiency,
-          supporting modern medical advancements.
+          Sameer Agency offers high-purity chemicals that meet
+          pharmaceutical-grade standards, used globally for drug formulation and
+          stabilization. Our industry-focused solutions prioritize safety,
+          quality, and efficiency, supporting modern medical advancements.
         </p>
       </div>
 
       {/* Info Cards */}
       <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 px-4 pb-20">
         {/* Left: Product Info */}
-        <div className="bg-gradient-to-br from-blue-50 to-white p-8 rounded-2xl shadow-md border border-blue-100 space-y-6">
-          <h3 className="text-xl font-semibold text-blue-700 flex items-center gap-2">
+        <div className="bg-gradient-to-br from-green-50 to-white p-8 rounded-2xl shadow-md border border-green-100 space-y-6">
+          <h3 className="text-xl font-semibold text-green-700 flex items-center gap-2">
             <Package className="w-5 h-5" /> Product Info
           </h3>
           <InfoItem icon={User} label="Name" value="PharmaShield 27" />
@@ -69,7 +69,7 @@ export default function Industry() {
 
       {/* CTA Box */}
       <div className="max-w-4xl mx-auto px-4 pb-20">
-        <div className="bg-gradient-to-r from-blue-100 to-green-100 p-10 text-center rounded-xl shadow-inner border border-gray-200">
+        <div className="bg-gradient-to-r from-green-100 to-green-100 p-10 text-center rounded-xl shadow-inner border border-gray-200">
           <h4 className="text-2xl font-semibold text-gray-700 mb-2">
             Client Data
           </h4>
