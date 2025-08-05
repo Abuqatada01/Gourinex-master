@@ -66,7 +66,7 @@ const Certificates = () => {
 
   return (
     <section
-      className="w-full lg:w-[85%] mx-auto px-4 sm:px-6 py-16"
+      className="w-full lg:w-[85%] mx-auto mt-[-3rem] px-4 sm:px-6 py-16"
       id="certificates"
     >
       <h2 className="text-3xl font-bold text-center mb-8 text-green-900">
