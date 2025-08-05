@@ -52,20 +52,12 @@ const Hero = () => {
 
         <div className="space-y-8 md:space-y-10 max-w-4xl mx-auto text-base sm:text-lg md:text-xl text-gray-700 leading-relaxed text-justify">
           <motion.p {...fadeInUp(0.2)}>
-<<<<<<< HEAD
-            Trusted by Industry Leaders Across 10+ Sectors, Gourinex Industries
-            Pvt Ltd is a fast-growing Indian manufacturer of high-performance
-            specialty chemicals, serving both global and domestic markets. Our
-            diverse portfolio supports industries including textile processing,
-            agrochemicals, detergents, industrial cleaning, and coatings.
-=======
             Trusted by Industry Leaders Across 10+ Sectors, Sameer Agency
             Industries Pvt Ltd is a fast-growing Indian manufacturer of
             high-performance specialty chemicals, serving both global and
             domestic markets. Our diverse portfolio supports industries
             including textile processing, agrochemicals, detergents, industrial
             cleaning, and coatings.
->>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
           </motion.p>
           <motion.p {...fadeInUp(0.3)}>
             Our commitment to innovation drives us to deliver cutting-edge

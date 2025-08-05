@@ -61,11 +61,7 @@ const Navbar = () => {
                 <div key={link} className="relative industry-dropdown">
                   <button
                     onClick={() => setIsIndustryOpen(!isIndustryOpen)}
-<<<<<<< HEAD
-                    className="text-sm font-semibold flex items-center gap-1 text-black cursor-pointer hover:text-blue-900 transition"
-=======
                     className="text-sm font-semibold flex items-center gap-1 text-black cursor-pointer hover:text-green-900 transition"
->>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                   >
                     Industry{" "}
                     <ChevronDown
@@ -83,11 +79,7 @@ const Navbar = () => {
                               to={`/industry/${item
                                 .toLowerCase()
                                 .replace(/[^a-z0-9]+/g, "-")}`}
-<<<<<<< HEAD
-                              className="block hover:text-blue-900 transition px-3 py-1"
-=======
                               className="block hover:text-green-900 transition px-3 py-1"
->>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                               onClick={() => setIsIndustryOpen(false)}
                             >
                               {item}
@@ -104,17 +96,10 @@ const Navbar = () => {
                   to={`/${link.toLowerCase().replace(/ /g, "-")}`}
                   className="relative text-sm font-semibold group"
                 >
-<<<<<<< HEAD
-                  <span className="group-hover:text-blue-900 transition">
-                    {link}
-                  </span>
-                  <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-900 transition-all duration-300 group-hover:w-full"></span>
-=======
                   <span className="group-hover:text-green-900 transition">
                     {link}
                   </span>
                   <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-green-900 transition-all duration-300 group-hover:w-full"></span>
->>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                 </Link>
               )
             )}
@@ -167,11 +152,7 @@ const Navbar = () => {
                           setMobileIndustryOpen(!mobileIndustryOpen)
                         }
                       >
-<<<<<<< HEAD
-                        <span className="hover:text-blue-900 transition">
-=======
                         <span className="hover:text-green-900 transition">
->>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                           Industry
                         </span>
                         <ChevronDown
@@ -194,11 +175,7 @@ const Navbar = () => {
                                   to={`/industry/${item
                                     .toLowerCase()
                                     .replace(/[^a-z0-9]+/g, "-")}`}
-<<<<<<< HEAD
-                                  className="block hover:text-blue-900"
-=======
                                   className="block hover:text-green-900"
->>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                                   onClick={() => setOpen(false)}
                                 >
                                   {item}
@@ -214,11 +191,7 @@ const Navbar = () => {
                       key={link}
                       to={`/${link.toLowerCase().replace(/ /g, "-")}`}
                       onClick={() => setOpen(false)}
-<<<<<<< HEAD
-                      className="hover:text-blue-900 transition"
-=======
                       className="hover:text-green-900 transition"
->>>>>>> 7f032407c13d22437db37939fba16a29ecadaff6
                     >
                       {link}
                     </Link>
