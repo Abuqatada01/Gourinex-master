@@ -18,19 +18,25 @@ const AboutUs = () => {
       whileInView="show"
       viewport={{ once: true }}
       variants={staggerContainer(0.1, 0.2)}
-      className="max-w-7xl mx-auto px-4 py-20 text-gray-800"
+      className="w-full lg:w-[85%] mx-auto px-4 sm:px-6 py-16"
     >
       {/* Header */}
-      <motion.div variants={textVariant(0.2)} className="text-center mb-12">
-        <h2 className="text-4xl md:text-5xl font-bold mb-6 text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600">
-          About Gourinex
+      <motion.div
+        variants={textVariant(0.2)}
+        className="text-center flex flex-col justify-center items-center "
+      >
+        <h2 className="text-4xl md:text-5xl font-bold  text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600">
+          About Company
         </h2>
-        <div className="flex justify-center">
+        <div className="">
           <motion.div variants={zoomIn(0.4, 0.8)}>
-            <img
-              src="/molecule.png"
-              alt="Molecule"
-              className="w-48 md:w-60 mb-8"
+            <video
+              src="/aboutBanner.mp4"
+              autoPlay
+              muted
+              loop
+              playsInline
+              className=" w-[85%] mx-auto rounded-lg shadow-md"
             />
           </motion.div>
         </div>

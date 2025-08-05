@@ -43,7 +43,10 @@ const industries = [
 
 const Industries = () => {
   return (
-    <section id="industry" className="max-w-6xl mx-auto px-4 py-16">
+    <section
+      id="industry"
+      className="w-full lg:w-[85%] mx-auto px-4 sm:px-6 py-16"
+    >
       <h2 className="text-4xl font-semibold text-center mb-10">Industries</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
         {industries.map((item, index) => (

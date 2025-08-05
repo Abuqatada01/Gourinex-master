@@ -37,10 +37,38 @@ const Certificates = () => {
       image:
         "https://framerusercontent.com/images/wuIvDlfUmGT6cF04yxDKivCTT9M.svg",
     },
+    {
+      title: "ISO 9001:2015",
+      image:
+        "https://framerusercontent.com/images/lxW9DDbhqUGGCCNK26yVzS3Mbg.svg",
+    },
+    {
+      title: "Quality Assurance",
+      image:
+        "https://framerusercontent.com/images/SdvDNIau7J6AKbLda2fuHYFBlWA.svg",
+    },
+    {
+      title: "Environmental Compliance",
+      image:
+        "https://framerusercontent.com/images/lxW9DDbhqUGGCCNK26yVzS3Mbg.svg",
+    },
+    {
+      title: "Safety Certification",
+      image:
+        "https://framerusercontent.com/images/92NhjrWa1rwyYyXyb6XSz8RrhKI.svg",
+    },
+    {
+      title: "Innovation Award",
+      image:
+        "https://framerusercontent.com/images/wuIvDlfUmGT6cF04yxDKivCTT9M.svg",
+    },
   ];
 
   return (
-    <section className="py-16 px-4 max-w-7xl mx-auto" id="certificates">
+    <section
+      className="w-full lg:w-[85%] mx-auto px-4 sm:px-6 py-16"
+      id="certificates"
+    >
       <h2 className="text-3xl font-bold text-center mb-8 text-green-900">
         Certificates
       </h2>
