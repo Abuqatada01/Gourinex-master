@@ -1,41 +1,61 @@
 import React from "react";
 import IndustryCard from "./IndustryCard";
+import {
+  Box,
+  BrushCleaning,
+  BrushIcon,
+  CarFront,
+  GlassWaterIcon,
+  PaintBucket,
+  School2Icon,
+  ShirtIcon,
+  TreePalm,
+} from "lucide-react";
 
 const industries = [
   {
+    icon: ShirtIcon,
     title: "Textile, Pretreatment & Finishing",
     description: "Advanced solutions for Additive Manufacturing",
   },
   {
+    icon: BrushCleaning,
     title: "Detergent & Cleaning Chemicals",
     description: "Enhanced adhesion and sealing solutions",
   },
 
   {
+    icon: TreePalm,
     title: "Agrochemical Formulation Aids",
     description: "Smart and sustainable agriculture products",
   },
   {
+    icon: BrushIcon,
     title: "Personal Care & Cosmetic Bases",
     description: "Solving the global food challenge",
   },
   {
-    title: "Industrial & Institutional Cleaning (I&I)",
+    icon: School2Icon,
+    title: "Industrial & Institutional Cleaning",
     description: "Driving innovation in transportation",
   },
   {
+    icon: PaintBucket,
     title: "Paints, Inks & Coatings",
     description: "Innovative battery solutions",
   },
   {
+    icon: GlassWaterIcon,
     title: "Water Treatment",
     description: "Chemical solutions for sustainable construction",
   },
   {
+    icon: CarFront,
     title: "Oilfield & Lubricant Additives",
     description: "Making a difference with catalysts",
   },
   {
+    icon: Box,
     title: "Leather, Paper & Pulp",
     description: "Making a difference with catalysts",
   },
@@ -45,16 +65,12 @@ const Industries = () => {
   return (
     <section
       id="industry"
-      className="w-full lg:w-[85%] mx-auto px-4 mt-[-3rem] sm:px-6 py-16"
+      className="w-full lg:w-[85%] mx-auto px-4 mt-[-3rem] lg:mx-[10rem] sm:px-6 py-16"
     >
       <h2 className="text-4xl font-semibold text-center mb-10">Industries</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
         {industries.map((item, index) => (
-          <IndustryCard
-            key={index}
-            title={item.title}
-            description={item.description}
-          />
+          <IndustryCard key={index} {...item} />
         ))}
       </div>
     </section>

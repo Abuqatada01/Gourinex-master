@@ -111,7 +111,7 @@ const Sustainability = () => {
                     </p>
                   </div>
 
-                  <button className="mt-4 px-4 py-1.5 text-sm rounded-full bg-green-900 text-white hover:bg-white hover:text-black hover:border-green-900 hover:border-2 transition duration-300 ease-in-out group-hover:scale-[1.03]">
+                  <button className="mt-4 px-2 py-1.5 w-[6rem] text-sm rounded-full bg-green-900 text-white hover:bg-white hover:text-black hover:border-green-900 hover:border-2 transition duration-300 ease-in-out group-hover:scale-[1.03]">
                     Know more
                   </button>
                 </div>
