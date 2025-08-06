@@ -3,7 +3,7 @@ import { ChevronRight, ShirtIcon } from "lucide-react";
 
 const IndustryCard = ({ icon: Icon, title, description }) => {
   return (
-    <div className="group  flex-col justify-center  max-w-[28rem] h-auto lg:h-[11rem]  from-gray-100 to-gray-200 hover:from-white hover:to-white border border-gray-200 hover:border-green-900 p-3 shadow-sm hover:shadow-lg transition-all duration-300 cursor-pointer transform hover:scale-[1.015] flex items-start gap-4">
+    <div className="group  flex-col justify-center  max-w-[28rem] 2xl:w-[28rem] lg:w-[23rem] h-auto lg:h-[11rem]  from-gray-100 to-gray-200 hover:from-white hover:to-white border border-gray-200 hover:border-green-900 p-3 shadow-sm hover:shadow-lg transition-all duration-300 cursor-pointer transform hover:scale-[1.015] flex items-start gap-4">
       <div className="flex justify-around gap-2.5 items-center mt-1 text-green-900">
         <Icon
           size={40}
