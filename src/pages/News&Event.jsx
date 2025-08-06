@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import { motion } from "framer-motion";
 import { Calendar, MapPin } from "lucide-react";
 import { fadeIn, staggerContainer, textVariant } from "../Reactbits/motion";
@@ -42,6 +42,10 @@ const news = [
 ];
 
 const NewsEvents = () => {
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, []);
+
   return (
     <motion.section
       initial="hidden"

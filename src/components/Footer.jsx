@@ -1,6 +1,6 @@
 import React from "react";
 import { Facebook, Instagram, Linkedin } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link, Links } from "react-router-dom";
 
 const Footer = () => {
   return (
@@ -17,12 +17,12 @@ const Footer = () => {
               technologies or how our services can help you?
             </p>
           </div>
-          <a
-            href="#"
+          <Link
+            to="/contact"
             className="mt-6 md:mt-0 bg-green-400 hover:bg-green-500 text-black font-semibold py-2 px-6 rounded transition"
           >
             CONTACT US
-          </a>
+          </Link>
         </div>
       </div>
 

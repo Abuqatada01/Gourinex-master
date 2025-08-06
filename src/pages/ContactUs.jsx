@@ -1,8 +1,13 @@
 import { motion } from "framer-motion";
 import { fadeIn, staggerContainer } from "../Reactbits/motion";
 import { MapPin, Phone, Mail, Clock } from "lucide-react";
+import { useEffect } from "react";
 
 const ContactUs = () => {
+  useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  }, []);
+
   return (
     <motion.section
       initial="hidden"

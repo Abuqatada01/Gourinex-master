@@ -92,7 +92,7 @@ const Sustainability = () => {
       <motion.div variants={fadeIn("down", "spring", 0.2, 0.8)}>
         <img
           className="w-full h-auto lg:h-[45rem] object-cover rounded-xl"
-          src="https://i.pinimg.com/736x/06/52/a3/0652a389ade108163dad702a0590439a.jpg"
+          src="/Sustain.jpg"
           alt="Sustainability Banner"
         />
       </motion.div>
