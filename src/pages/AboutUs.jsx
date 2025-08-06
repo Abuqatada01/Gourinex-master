@@ -19,29 +19,30 @@ const AboutUs = () => {
       whileInView="show"
       viewport={{ once: true }}
       variants={staggerContainer(0.1, 0.2)}
-      className="w-full lg:w-[85%] mx-auto px-4  sm:px-6 py-16"
+      className="w-full flex flex-col justify-center   mx-auto lg:p-0 px-4  sm:px-6 py-16"
     >
-      {/* Header */}
-      <motion.div
-        variants={textVariant(0.2)}
-        className="text-center flex flex-col justify-center items-center "
-      >
-        <h2 className="text-4xl my-3 md:text-5xl font-bold  text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600">
-          About Company
-        </h2>
-        <div className="">
-          <motion.div variants={zoomIn(0.4, 0.8)}>
-            <video
-              src="/aboutBanner.mp4"
-              autoPlay
-              muted
-              loop
-              playsInline
-              className=" w-[85%] mx-auto rounded-lg shadow-md"
-            />
-          </motion.div>
+      <div className="relative w-full  mx-auto h-full sm:h-[400px] md:h-[500px] rounded-lg overflow-hidden shadow-lg mb-12">
+        <img
+          src="/gourinexbanner.jpg"
+          alt="About Gourinex"
+          className="w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-center px-6">
+          <motion.h2
+            variants={zoomIn(0.4, 0.8)}
+            className="text-white text-3xl md:text-5xl font-bold mb-2"
+          >
+            About Gourinex
+          </motion.h2>
+          {/* <motion.p
+            variants={fadeIn("up", "spring", 0.5, 0.8)}
+            className="text-gray-100 text-sm md:text-lg max-w-2xl"
+          >
+            Pioneering specialty chemical solutions that empower industries and
+            protect our planet.
+          </motion.p> */}
         </div>
-      </motion.div>
+      </div>
 
       {/* Intro */}
       <motion.div
@@ -62,7 +63,7 @@ const AboutUs = () => {
       </motion.div>
 
       {/* Mission & Vision */}
-      <div className="grid md:grid-cols-2 gap-8 mb-24">
+      <div className="grid md:grid-cols-2 gap-8 px-8 mb-24">
         {/* Mission Card */}
         <motion.div
           variants={fadeIn("right", "spring", 0.2, 0.8)}
@@ -151,8 +152,11 @@ const AboutUs = () => {
       </div>
 
       {/* Core Values */}
-      <motion.div variants={fadeIn("up", "spring", 0.4, 0.8)} className="mb-24">
-        <h3 className="text-3xl font-bold text-center mb-6 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
+      <motion.div
+        variants={fadeIn("up", "spring", 0.4, 0.8)}
+        className="mb-24 px-8  "
+      >
+        <h3 className="text-3xl  font-bold text-center mb-6 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
           Our Core Values
         </h3>
         <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto text-lg">
@@ -214,8 +218,11 @@ const AboutUs = () => {
       </motion.div>
 
       {/* Why Choose Us */}
-      <motion.div variants={fadeIn("up", "spring", 0.4, 0.8)} className="mb-24">
-        <h3 className="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
+      <motion.div
+        variants={fadeIn("up", "spring", 0.4, 0.8)}
+        className="mb-24 px-8 "
+      >
+        <h3 className="text-3xl font-bold text-center   mb-8 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
           Why Choose Gourinex?
         </h3>
         <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12 text-lg">
@@ -280,7 +287,7 @@ const AboutUs = () => {
       {/* Stats */}
       <motion.div
         variants={fadeIn("up", "spring", 0.4, 0.8)}
-        className="bg-gradient-to-r from-green-50 to-green-50 rounded-3xl p-8 md:p-12 shadow-inner"
+        className="bg-gradient-to-r px-8 lg:mb-6 from-green-50 to-green-50 rounded-3xl p-8 md:p-12 shadow-inner"
       >
         <h3 className="text-3xl font-bold text-center mb-12 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
           By The Numbers

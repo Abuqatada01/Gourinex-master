@@ -3,9 +3,9 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const slides = [
-  { video: "https://www.w3schools.com/html/mov_bbb.mp4" },
-  { video: "https://www.w3schools.com/html/movie.mp4" },
-  { video: "https://www.w3schools.com/html/mov_bbb.mp4" },
+  { video: "/gourinexbanner.jpg" },
+  { video: "/gourinexbanner.jpg" },
+  { video: "/gourinexbanner.jpg" },
 ];
 
 const Hero = () => {
@@ -30,7 +30,7 @@ const Hero = () => {
       {/* Carousel */}
       <div className="relative w-full h-[270px] md:h-[600px] overflow-hidden">
         <AnimatePresence mode="wait">
-          <motion.video
+          <motion.img
             key={currentSlide}
             src={slides[currentSlide].video}
             autoPlay
@@ -43,6 +43,10 @@ const Hero = () => {
             exit={{ opacity: 0, x: -100 }}
             transition={{ duration: 0.6 }}
           />
+          {/* <img
+            src="/gourinexbanner.jpg"
+            className="absolute inset-0 w-full h-full object-cover"
+          /> */}
         </AnimatePresence>
 
         {/* Controls */}
@@ -62,7 +66,7 @@ const Hero = () => {
         {/* Download Button */}
         <a
           href="/catalogue.pdf"
-          className="absolute bottom-4 right-4 z-20 bg-green-900 hover:bg-green-600 text-white font-semibold px-6 py-2 rounded-full shadow transition"
+          className="absolute top-6 right-4 z-20 bg-green-900 hover:bg-green-600 text-white font-semibold px-6 py-2 rounded-full shadow transition"
         >
           Download Catalogue
         </a>
