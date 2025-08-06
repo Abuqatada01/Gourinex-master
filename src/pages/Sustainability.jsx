@@ -1,6 +1,11 @@
 import React, { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
-import { fadeIn, staggerContainer, textVariant } from "../Reactbits/motion";
+import {
+  fadeIn,
+  zoomIn,
+  staggerContainer,
+  textVariant,
+} from "../Reactbits/motion";
 import {
   Leaf,
   ShieldCheck,
@@ -10,6 +15,7 @@ import {
   Sparkle,
 } from "lucide-react";
 import { AnimatePresence } from "framer-motion";
+
 const sustainabilityTopics = [
   {
     title: "ENVIRONMENT",
@@ -89,13 +95,28 @@ const Sustainability = () => {
       className="w-full mx-auto py-20 min-h-screen px-4 sm:px-6 lg:px-12"
     >
       {/* Banner */}
-      <motion.div variants={fadeIn("down", "spring", 0.2, 0.8)}>
+      <div className="relative w-full   h-full sm:h-[400px] md:h-[500px]  overflow-hidden shadow-lg mb-12">
         <img
-          className="w-full h-auto lg:h-[45rem] object-cover rounded-xl"
-          src="/Sustain.jpg"
-          alt="Sustainability Banner"
+          src="/gourinexbanner.jpg"
+          alt="About Gourinex"
+          className="w-full h-full object-cover"
         />
-      </motion.div>
+        <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-center px-6">
+          <motion.h2
+            variants={zoomIn(0.4, 0.8)}
+            className="text-white text-3xl md:text-5xl font-bold mb-2"
+          >
+            Sustainabilty
+          </motion.h2>
+          {/* <motion.p
+            variants={fadeIn("up", "spring", 0.5, 0.8)}
+            className="text-gray-100 text-sm md:text-lg max-w-2xl"
+          >
+            Pioneering specialty chemical solutions that empower industries and
+            protect our planet.
+          </motion.p> */}
+        </div>
+      </div>
 
       {/* Intro */}
       <motion.div

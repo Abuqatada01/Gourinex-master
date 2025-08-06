@@ -21,7 +21,7 @@ const AboutUs = () => {
       variants={staggerContainer(0.1, 0.2)}
       className="w-full flex flex-col justify-center   mx-auto lg:p-0 px-4  sm:px-6 py-16"
     >
-      <div className="relative w-full  mx-auto h-full sm:h-[400px] md:h-[500px] rounded-lg overflow-hidden shadow-lg mb-12">
+      <div className="relative w-full  mx-auto h-full sm:h-[400px] md:h-[500px]  overflow-hidden shadow-lg mb-12">
         <img
           src="/gourinexbanner.jpg"
           alt="About Gourinex"
