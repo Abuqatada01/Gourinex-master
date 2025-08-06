@@ -3,13 +3,15 @@ import { Facebook, Instagram, Linkedin } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white flex flex-col justify-center items-center ">
-      {/* Get in Touch Section */}
-      <div className="bg-gray-700  text-white px-6 py-12 w-[90%] ">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+    <footer className="relative lg:m-0 bg-black text-white  mt-[3.5rem] ">
+      {/* Get in Touch Section - overlapping on black footer */}
+      <div className="absolute lg:py-[4rem] lg:px-[5rem] mt-4 -top-24 left-1/2 transform -translate-x-1/2 w-[90%] lg:h-[15rem] bg-gray-700 px-6 py-10 md:py-12  lg:my-0 rounded-sm shadow-md">
+        <div className=" mx-auto flex  md:flex-row  lg:justify-around items-center text-center md:text-left">
           <div>
-            <h2 className="text-3xl font-bold mb-2">GET IN TOUCH</h2>
-            <p className="text-sm text-gray-200 max-w-xl">
+            <h2 className="text-3xl lg:text-5xl font-bold mb-2">
+              GET IN TOUCH
+            </h2>
+            <p className="text-sm lg:text-lg text-gray-200 max-w-xl">
               Do you want to know more about our innovative, proprietary
               technologies or how our services can help you?
             </p>
@@ -23,12 +25,18 @@ const Footer = () => {
         </div>
       </div>
 
+      {/* Spacer for overlap */}
+      <div className="pt-32" />
+
       {/* Main Footer */}
-      <div className="px-6 py-12 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-5 gap-8">
+      <div className="px-6 py-12 flex flex-wrap lg:flex-nowrap md:flex-nowrap justify-start items-baseline  mx-auto gap-2">
         {/* Logo & Address */}
         <div className="md:col-span-2">
-          <h2 className="text-2xl font-bold text-blue-300">GOURINEX</h2>
-          <p className="mt-2 text-sm">
+          <h2 className="text-2xl font-bold">
+            <span className="text-blue-400">GORI</span>
+            <span className="text-yellow-400">NEX</span>
+          </h2>
+          <p className="mt-2 text-sm w-[18rem] ">
             4th Floor, Tower C, Embassy 247 Park, Gandhi Nagar, Vikhroli West,
             Mumbai 400083, Maharashtra, India
           </p>
@@ -50,59 +58,76 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Footer Columns */}
-        <div>
-          <h4 className="font-bold mb-3">COMPANY</h4>
-          <ul className="space-y-1 text-sm text-gray-400">
-            <li>
-              <a href="#" className="hover:text-white">
-                About
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-white">
-                Contact
-              </a>
-            </li>
-          </ul>
-        </div>
+        <div className="flex justify-evenly flex-wrap lg:flex-nowrap items-center w-full ">
+          {/* Footer Columns */}
+          <div>
+            <h4 className="font-bold  mb-3">COMPANY</h4>
+            <ul className="space-y-1 text-sm text-gray-400">
+              <li>
+                <a href="#" className="hover:text-white">
+                  About
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-white">
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </div>
 
-        <div>
-          <h4 className="font-bold mb-3">CORE</h4>
-          <ul className="space-y-1 text-sm text-gray-400">
-            <li>
-              <a href="#" className="hover:text-white">
-                Updates
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-white">
-                Events
-              </a>
-            </li>
-          </ul>
-        </div>
+          <div>
+            <h4 className="font-bold mb-3">CORE</h4>
+            <ul className="space-y-1 text-sm text-gray-400">
+              <li>
+                <a href="#" className="hover:text-white">
+                  Events
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-white">
+                  News
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h4 className="font-bold mb-3">Updates</h4>
+            <ul className="space-y-1 text-sm text-gray-400">
+              <li>
+                <a href="#" className="hover:text-white">
+                  Events
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-white">
+                  News
+                </a>
+              </li>
+            </ul>
+          </div>
 
-        <div>
-          <h4 className="font-bold mb-3">LEGAL</h4>
-          <ul className="space-y-1 text-sm text-gray-400">
-            <li>
-              <a href="#" className="hover:text-white">
-                Privacy Policy
-              </a>
-            </li>
-            <li>
-              <a href="#" className="hover:text-white">
-                Terms of Service
-              </a>
-            </li>
-          </ul>
+          <div>
+            <h4 className="font-bold mb-3">LEGAL</h4>
+            <ul className="space-y-1 text-sm text-gray-400">
+              <li>
+                <a href="#" className="hover:text-white">
+                  Privacy Policy
+                </a>
+              </li>
+              <li>
+                <a href="#" className="hover:text-white">
+                  Terms of Service
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
 
       {/* Bottom Line */}
       <div className="border-t border-gray-700 py-4 text-center text-xs text-gray-500">
-        ©2025 Gourinex. All Rights Reserved. Designed By Greens Media
+        ©2025. GouriNex. All Rights Reserved. Designed By Greens Media
       </div>
     </footer>
   );

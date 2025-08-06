@@ -69,7 +69,7 @@ const Hero = () => {
       </div>
 
       {/* About Us */}
-      <div className="w-full lg:w-[85%] mx-auto px-4 mt-[-2rem] sm:px-6 py-16">
+      <div className="w-full lg:w-[85%] mx-auto px-4 mt-[0rem] sm:px-6 py-16">
         <motion.h2
           className="text-center text-3xl sm:text-4xl font-bold text-gray-900 mb-4"
           {...fadeInUp(0.1)}

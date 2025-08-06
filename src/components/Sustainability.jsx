@@ -62,7 +62,7 @@ const Sustainability = () => {
   return (
     <section
       id="sustainability"
-      className="w-full lg:w-[90%] mx-auto mt-[-4rem] px-4 sm:px-6 py-16"
+      className="w-full lg:mb-[4rem] lg:w-[90%] mx-auto mt-[-4rem] px-4 sm:px-6 py-16"
     >
       <h2 className="text-3xl font-bold text-center text-green-900 mb-10">
         Sustainability
