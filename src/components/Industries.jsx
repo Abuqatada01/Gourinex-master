@@ -65,7 +65,7 @@ const Industries = () => {
   return (
     <section
       id="industry"
-      className="w-full lg:w-[85%] mx-auto px-4 mt-[-4rem] lg:mx-[10rem] sm:px-6 py-16"
+      className="w-full  flex flex-col justify-center items-center mt-[-4rem]  sm:px-6 py-16"
     >
       <h2 className="text-4xl font-semibold text-center mb-10">Industries</h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
