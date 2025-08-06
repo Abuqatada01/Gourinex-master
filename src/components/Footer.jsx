@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 
 const Footer = () => {
   return (
-    <footer className="relative lg:m-0 bg-black text-white  mt-[3.5rem] ">
+    <footer className="relative lg:m-0  bg-black text-white lg:mt-[6rem] mt-[3.5rem] ">
       {/* Get in Touch Section - overlapping on black footer */}
       <div className="absolute lg:py-[4rem] lg:px-[5rem] mt-4 -top-24 left-1/2 transform -translate-x-1/2 w-[90%] lg:h-[15rem] bg-gray-700 px-6 py-10 md:py-12  lg:my-0 rounded-sm shadow-md">
         <div className=" mx-auto flex  md:flex-row  lg:justify-around items-center text-center md:text-left">

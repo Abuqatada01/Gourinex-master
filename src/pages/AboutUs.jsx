@@ -19,7 +19,7 @@ const AboutUs = () => {
       whileInView="show"
       viewport={{ once: true }}
       variants={staggerContainer(0.1, 0.2)}
-      className="w-full lg:w-[85%] mx-auto px-4 sm:px-6 py-16"
+      className="w-full lg:w-[85%] mx-auto px-4  sm:px-6 py-16"
     >
       {/* Header */}
       <motion.div
