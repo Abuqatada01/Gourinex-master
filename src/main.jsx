@@ -15,6 +15,8 @@ import ContactUs from "./pages/ContactUs.jsx";
 import NewsEvents from "./pages/News&Event.jsx";
 import Sustainability from "./pages/Sustainability.jsx";
 import Industry from "./pages/Industry.jsx";
+import IndustriesCards from "./components/IndustriesCards.jsx";
+import IndustryDetail from "./pages/IndustryDetail.jsx";
 
 const router = createBrowserRouter(
   createRoutesFromElements(
@@ -25,6 +27,8 @@ const router = createBrowserRouter(
       <Route path="/sustainability" element={<Sustainability />} />
       <Route path="/news-&-events" element={<NewsEvents />} />
       <Route path="/contact" element={<ContactUs />} />
+      <Route path="/industrys" element={<IndustriesCards />} />
+      <Route path="/industry/:slug" element={<IndustryDetail />} />
     </Route>
   )
 );

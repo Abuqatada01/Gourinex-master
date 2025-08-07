@@ -130,7 +130,7 @@ const ContactUs = () => {
         {/* Map */}
         <motion.div
           variants={fadeIn("up", "spring", 0.6, 0.8)}
-          className="mt-1 overflow-hidden md:h-[74vh]  md:w-[32.5rem] lg:h-[80vh] lg:w-[45%] rounded-xl shadow border border-gray-200"
+          className="mt-1 overflow-hidden md:h-[74vh]  md:w-[32.5rem] lg:h-[82vh] lg:w-[45%] rounded-xl shadow border border-gray-200"
         >
           <iframe
             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.2338274708184!2d72.8594064747383!3d19.14377744911788!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b61f5f700015%3A0xc684a3012f7e87e3!2sUltima%20Speciality%20Chemicals%20Pvt.%20Ltd.!5e0!3m2!1sen!2sin!4v1691144223344!5m2!1sen!2sin"

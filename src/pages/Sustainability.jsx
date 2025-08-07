@@ -22,15 +22,15 @@ const sustainabilityTopics = [
     icon: Leaf,
     thought: "Protecting our planet is not optional—it's essential.",
     summary:
-      "We implement eco-design, reduce emissions, and use renewable resources to lessen our footprint.",
-    more: `Our initiatives include sustainable packaging, energy-efficient processes, and continuous R&D to find safer alternatives to traditional chemicals. We're committed to minimizing water consumption, optimizing logistics, and supporting reforestation and conservation projects. We assess lifecycle impacts and report transparently on our environmental KPIs.`,
+      "We implement eco-design, reduce emissions, and use renewable resources to lessen .",
+    more: `Our initiatives include sustainable packaging, energy-efficient processes, and continuous R&D to find safer alternatives to traditional chemicals. We're committed to minimizing water consumption, optimizing logistics, and supporting reforestation and conservation projects. We assess lifecycle impacts and report transparently on our environmental KPIs.Lorem ipsum dolor sit amet consectetur adipisicing elit. Rerum molestiae placeat fuga consequuntur voluptatum reprehenderit odio magnam nostrum corrupti magni expedita ipsum, soluta ad alias quis, nemo ea amet recusandae.`,
   },
   {
     title: "HEALTH, SAFETY & PRODUCT STEWARDSHIP",
     icon: ShieldCheck,
     thought: "Safety and wellness drive our innovation.",
     summary:
-      "From production to end-use, we prioritize human and environmental safety.",
+      "From production to end-use, we prioritize human and environmental safety and security.",
     more: `We train our teams extensively on safety protocols, maintain strict handling and transport procedures, and provide detailed product documentation. Our stewardship model ensures customer guidance, regulatory alignment, and periodic review of all ingredients used in manufacturing.`,
   },
   {
@@ -62,7 +62,7 @@ const sustainabilityTopics = [
     icon: Sparkle,
     thought: "We’re shaping the future responsibly.",
     summary:
-      "Sustainability isn't a department—it's how we operate across all dimensions.",
+      "Sustainability isn't a department—it's how we operate across all dimensions and dimensions.",
     more: `From design to delivery, we embed sustainability principles in every decision. We work with local communities, collaborate with green tech partners, and invest in scalable solutions that build a future where business and nature thrive together.`,
   },
 ];
