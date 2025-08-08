@@ -26,10 +26,10 @@ export default function Industry() {
       {/* Introduction */}
       <div className="max-w-5xl mx-auto px-4 py-16 text-center">
         <p className="text-gray-600 text-lg leading-relaxed">
-          Gourinex offers high-purity chemicals that meet pharmaceutical-grade
-          standards, used globally for drug formulation and stabilization. Our
-          industry-focused solutions prioritize safety, quality, and efficiency,
-          supporting modern medical advancements.
+          Sameer Agency offers high-purity chemicals that meet
+          pharmaceutical-grade standards, used globally for drug formulation and
+          stabilization. Our industry-focused solutions prioritize safety,
+          quality, and efficiency, supporting modern medical advancements.
         </p>
       </div>
 

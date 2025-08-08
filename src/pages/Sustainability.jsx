@@ -145,8 +145,8 @@ const Sustainability = () => {
       <section className="text-center bg-white shadow-sm">
         <div className="relative w-full mx-auto sm:h-[400px] md:h-[500px] overflow-hidden">
           <img
-            src="/gourinexbanner.jpg"
-            alt="About Gourinex"
+            src="/Sameer Agencybanner.jpg"
+            alt="About Sameer Agency"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/50 flex flex-col justify-center items-center text-center px-6">
@@ -165,8 +165,8 @@ const Sustainability = () => {
       {/* Intro Paragraph */}
       <section className="max-w-4xl mx-auto px-6 lg:px-20 py-10 text-center">
         <p className="text-lg text-gray-700 leading-relaxed">
-          At Gourinex, sustainability is at the heart of everything we do. Our
-          commitment extends from protecting the environment to ensuring the
+          At Sameer Agency, sustainability is at the heart of everything we do.
+          Our commitment extends from protecting the environment to ensuring the
           highest safety and quality standards in our products.
         </p>
       </section>

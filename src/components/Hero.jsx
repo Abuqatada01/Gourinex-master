@@ -3,9 +3,9 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const slides = [
-  { video: "/gourinexbanner.jpg" },
-  { video: "/gourinexbanner.jpg" },
-  { video: "/gourinexbanner.jpg" },
+  { video: "/Sameer Agencybanner.jpg" },
+  { video: "/Sameer Agencybanner.jpg" },
+  { video: "/Sameer Agencybanner.jpg" },
 ];
 
 const Hero = () => {
@@ -44,7 +44,7 @@ const Hero = () => {
             transition={{ duration: 0.6 }}
           />
           {/* <img
-            src="/gourinexbanner.jpg"
+            src="/Sameer Agencybanner.jpg"
             className="absolute inset-0 w-full h-full object-cover"
           /> */}
         </AnimatePresence>
@@ -83,16 +83,17 @@ const Hero = () => {
 
         <div className="space-y-6 text-base sm:text-lg text-gray-700 leading-relaxed text-justify">
           <motion.p {...fadeInUp(0.2)}>
-            Trusted by Industry Leaders Across 10+ Sectors, Gourinex Industries
-            Pvt Ltd is a fast-growing Indian manufacturer of high-performance
-            specialty chemicals, serving both global and domestic markets. Our
-            diverse portfolio supports industries including textile processing,
-            agrochemicals, detergents, industrial cleaning, and coatings.
-            Trusted by Industry Leaders Across 10+ Sectors, Gourinex Industries
-            Pvt Ltd is a fast-growing Indian manufacturer of high-performance
-            specialty chemicals, serving both global and domestic markets. Our
-            diverse portfolio supports industries including textile processing,
-            agrochemicals, detergents, industrial cleaning, and coatings.
+            Trusted by Industry Leaders Across 10+ Sectors, Sameer Agency
+            Industries Pvt Ltd is a fast-growing Indian manufacturer of
+            high-performance specialty chemicals, serving both global and
+            domestic markets. Our diverse portfolio supports industries
+            including textile processing, agrochemicals, detergents, industrial
+            cleaning, and coatings. Trusted by Industry Leaders Across 10+
+            Sectors, Sameer Agency Industries Pvt Ltd is a fast-growing Indian
+            manufacturer of high-performance specialty chemicals, serving both
+            global and domestic markets. Our diverse portfolio supports
+            industries including textile processing, agrochemicals, detergents,
+            industrial cleaning, and coatings.
           </motion.p>
           <motion.p {...fadeInUp(0.3)}>
             Our commitment to innovation drives us to deliver cutting-edge
