@@ -34,7 +34,7 @@ const IndustryDetail = () => {
       {/* Hero Image */}
       <div className="w-full h-64 md:h-96 overflow-hidden mb-6">
         <img
-          src={industry.image || "/Sameer Agencybanner.jpg"}
+          src={industry.image || "/gourinexbanner.jpg"}
           alt={industry.industry}
           className="w-full h-full object-cover"
         />

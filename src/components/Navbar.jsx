@@ -148,7 +148,7 @@ const Navbar = () => {
             >
               <div className="flex justify-between items-center mb-8">
                 <h2 className="text-xl font-semibold text-green-900">
-                  Sameer Agency
+                  Gourinex
                 </h2>
                 <X
                   onClick={() => setOpen(false)}

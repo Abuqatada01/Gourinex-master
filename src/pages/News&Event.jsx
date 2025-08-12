@@ -12,8 +12,8 @@ export default function Index() {
         {/* Hero Section */}
         <div className="relative w-full h-[250px] sm:h-[400px] lg:h-[550px] overflow-hidden shadow-lg mb-16">
           <img
-            src="/Sameer Agencybanner.jpg"
-            alt="About Sameer Agency"
+            src="/gourinexbanner.jpg"
+            alt="About Gourinex"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-center px-6">
@@ -21,7 +21,7 @@ export default function Index() {
               variants={zoomIn(0.4, 0.8)}
               className="text-white text-3xl sm:text-5xl lg:text-6xl font-bold mb-2 drop-shadow-lg"
             >
-              About Sameer Agency
+              About Gourinex
             </motion.h2>
           </div>
         </div>
