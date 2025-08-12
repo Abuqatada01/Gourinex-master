@@ -106,11 +106,11 @@ const IndustryDetail = () => {
   };
 
   return (
-    <div className="bg-gray-50 min-h-screen text-gray-800 font-sans">
+    <div className="bg-gray-50 w-full min-h-screen text-gray-800 font-sans">
       {/* Hero Section */}
       <section className="relative w-full h-72 md:h-96 overflow-hidden">
         <img
-          src={industry.image || "/gourinexbanner.jpg"}
+          src={"/gourinexbanner.jpg"}
           alt={industry.industry}
           className="w-full h-full object-cover"
         />
@@ -122,7 +122,7 @@ const IndustryDetail = () => {
       </section>
 
       {/* Description Section */}
-      <section className="max-w-5xl mx-auto px-4 py-12">
+      <section className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-3 py-12">
         <p className="text-gray-700 text-lg leading-relaxed text-center">
           {industry.description ||
             "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."}
@@ -130,7 +130,7 @@ const IndustryDetail = () => {
       </section>
 
       {/* Products Section */}
-      <section className="max-w-5xl mx-auto px-4 pb-16">
+      <section className=" mx-auto lg:mx-[5rem] 2xl:mx-[6rem] px-4 pb-16">
         <h2 className="text-3xl font-bold text-center text-gray-800 mb-8">
           Featured Products
         </h2>

@@ -73,7 +73,7 @@ const AboutUs = () => {
         </p>
       </motion.div>
 
-      <div className="mx-2 lg:mx-[2rem] 2xl:mx-[4rem] ">
+      <div className=" lg:mx-[2rem] 2xl:mx-[4rem] ">
         {/* Mission & Vision */}
         <div className="grid md:grid-cols-2 gap-8 px-8 mb-24">
           {/* Mission Card */}
