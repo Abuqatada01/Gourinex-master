@@ -73,7 +73,7 @@ const AboutUs = () => {
         </p>
       </motion.div>
 
-      <div className=" lg:mx-[2rem] 2xl:mx-[4rem] ">
+      <div className=" lg:mx-[2.5rem] 2xl:mx-[4rem] ">
         {/* Mission & Vision */}
         <div className="grid md:grid-cols-2 gap-8 px-8 mb-24">
           {/* Mission Card */}
@@ -301,7 +301,7 @@ const AboutUs = () => {
       {/* Stats */}
       <motion.div
         variants={fadeIn("up", "spring", 0.4, 0.8)}
-        className="bg-gradient-to-r lg:w-[90%] lg:mx-[4rem] 2xl:mx-[6rem] flex flex-col just  px-8 lg:mb-6 from-green-50 to-green-50 rounded-3xl p-8 md:p-12 shadow-inner"
+        className="bg-gradient-to-r lg:w-[90%] lg:mx-[4.5rem] 2xl:mx-[6rem] flex flex-col just  px-8 lg:mb-6 from-green-50 to-green-50 rounded-3xl p-8 md:p-12 shadow-inner"
       >
         <h3 className="text-3xl font-bold text-center mb-12 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
           By The Numbers
