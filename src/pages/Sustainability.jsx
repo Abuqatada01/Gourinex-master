@@ -346,10 +346,10 @@ const Sustainability = () => {
       <div className="container mx-auto px-4 lg:px-8 py-12 space-y-8">
         {sustainabilitySections.map((section, index) => (
           <motion.div
-            variants={fadeIn("up", "spring", 0.1, 0.6)}
+            variants={fadeIn("up", "spring", 0.1, 0.2)}
             initial="hidden"
             whileInView="show"
-            viewport={{ once: true, amount: 0.25 }}
+            viewport={{ once: true, amount: 0.1 }}
             key={index}
             className="bg-white rounded-lg shadow-sm p-6 lg:p-8 border border-gray-200"
           >
