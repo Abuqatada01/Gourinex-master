@@ -51,7 +51,7 @@ const Navbar = () => {
       <nav className="w-full fixed top-0 left-0 z-50 bg-white text-black shadow-md">
         <div className="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
           <Link to="/">
-            <h1 className="text-2xl font-bold text-black">Sameer Agency</h1>
+            <h1 className="text-2xl font-bold text-black">Gourinex</h1>
           </Link>
 
           {/* Desktop Navigation */}
