@@ -19,9 +19,9 @@ const AboutUs = () => {
       whileInView="show"
       viewport={{ once: true }}
       variants={staggerContainer(0.1, 0.2)}
-      className="w-full flex flex-col justify-center   mx-auto lg:p-0 px-4  sm:px-6 py-16"
+      className="w-full flex flex-col justify-center   mx-auto lg:p-0 px-4  sm:px-6 py-16"
     >
-      <div className="relative w-full  mx-auto h-full sm:h-[400px] md:h-[500px]  overflow-hidden shadow-lg mb-12">
+      <div className="relative w-full  mx-auto h-full sm:h-[400px] md:h-[500px]  overflow-hidden shadow-lg mb-12">
         <img
           src="/gourinexbanner.jpg"
           alt="About Gourinex"
@@ -168,19 +168,23 @@ const AboutUs = () => {
         {/* Core Values */}
         <motion.div
           variants={fadeIn("up", "spring", 0.4, 0.8)}
-          className="mb-24 px-8  "
+          className="mb-24 px-8 "
         >
-          <h3 className="text-3xl  font-bold text-center mb-6 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
+          <h3 className="text-3xl font-bold text-center mb-6 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
             Our Core Values
           </h3>
-          <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto text-lg">
-            <strong className="text-green-600">THRIVE</strong> reflects our
-            unwavering commitment to not just survive, but to
+          <p className="text-center text-gray-600 mb-12  mx-auto text-lg">
+            <strong className="text-green-600">THRIVE </strong>
+            reflects our unwavering commitment to not just survive, but to
+            reflects our unwavering commitment to not just survive, but to
+            reflects our unwavering commitment to not just survive, but to
+            reflects our unwavering commitment to not just survive, but to
             <span className="font-medium text-green-600">
               {" "}
               flourish, adapt, and grow
             </span>
-            , ensuring our enduring success and positive impact.
+            , ensuring our enduring success and positive impact. , ensuring our
+            enduring success and positive impact.
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
@@ -236,13 +240,16 @@ const AboutUs = () => {
           variants={fadeIn("up", "spring", 0.4, 0.8)}
           className="mb-24 px-8 "
         >
-          <h3 className="text-3xl font-bold text-center   mb-8 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
+          <h3 className="text-3xl font-bold text-center   mb-8 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
             Why Choose Gourinex?
           </h3>
-          <p className="text-center text-gray-600 max-w-3xl mx-auto mb-12 text-lg">
+          <p className="text-center text-gray-600  mx-auto mb-12 text-lg">
             We stand as more than just a chemical company. Our relentless
             pursuit of excellence, commitment to innovation, and unwavering
-            dedication to client success set us apart.
+            dedication to client success set us apart. We stand as more than
+            just a chemical company. Our relentless pursuit of excellence,
+            commitment to innovation, and unwavering dedication to client
+            success set us apart.
           </p>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -301,35 +308,33 @@ const AboutUs = () => {
       {/* Stats */}
       <motion.div
         variants={fadeIn("up", "spring", 0.4, 0.8)}
-        className="bg-gradient-to-r lg:w-[90%] lg:mx-[4.5rem] 2xl:mx-[6rem] flex flex-col just  px-8 lg:mb-6 from-green-50 to-green-50 rounded-3xl p-8 md:p-12 shadow-inner"
+        className="bg-gradient-to-r lg:w-[90%] lg:mx-[4.5rem] 2xl:mx-[6rem] flex flex-col justify-center px-8 lg:mb-6 from-green-50 to-green-50 rounded-3xl p-8 md:p-12 shadow-inner"
       >
         <h3 className="text-3xl font-bold text-center mb-12 bg-gradient-to-r from-green-600 to-green-600 bg-clip-text text-transparent">
           By The Numbers
         </h3>
-        <div className="flex items-center overflow-scroll justify-evenly gap-4 md:flex-wrap ">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8">
           {[
             { count: "1,900+", label: "Happy Customers", delay: 0.1 },
             { count: "550+", label: "Products", delay: 0.2 },
             { count: "1,900+", label: "Projects", delay: 0.3 },
             { count: "25+", label: "Years Experience", delay: 0.4 },
             { count: "50+", label: "Countries Served", delay: 0.5 },
-            { count: "25+", label: "Years Working", delay: 0.4 },
-            { count: "50+", label: "Countries serve", delay: 0.5 },
           ].map((stat, index) => (
             <motion.div
               key={stat.label}
               variants={fadeIn("up", "spring", stat.delay, 0.8)}
-              className="text-center w-[4rem] flex flex-col justify-center items-center "
+              className="text-center flex flex-col justify-center items-center"
             >
               <motion.div
-                className="text-xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600 mb-2"
+                className="text-3xl sm:text-4xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-green-600 mb-2"
                 initial={{ scale: 0 }}
                 whileInView={{ scale: 1 }}
                 transition={{ type: "spring", delay: stat.delay }}
               >
                 {stat.count}
               </motion.div>
-              <div className="text-gray-600 text-md font-medium">
+              <div className="text-gray-600 text-sm md:text-md font-medium">
                 {stat.label}
               </div>
             </motion.div>
