@@ -34,7 +34,7 @@ export default function Index() {
 
           <div className="flex flex-col lg:flex-row gap-10">
             {/* Event Card 1 */}
-            <div className="flex-1 bg-white border border-gray-200 rounded-[12px] p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-lg transition-all">
+            <div className="flex-1 bg-white border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300">
               <div className="flex-1">
                 <p className="text-base lg:text-lg text-black leading-relaxed">
                   Lorem Ipsum is simply dummy text of the printing and
@@ -45,7 +45,7 @@ export default function Index() {
                   since the 1500s...
                 </p>
               </div>
-              <div className="w-full sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-[12px] overflow-hidden">
+              <div className="w-full sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-xl overflow-hidden">
                 <img
                   src="/green_power.jpg"
                   alt="Event Image"
@@ -55,8 +55,8 @@ export default function Index() {
             </div>
 
             {/* Event Card 2 */}
-            <div className="flex-1 bg-event-green border border-gray-200 rounded-[12px] p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-lg transition-all">
-              <div className="w-full sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-[12px] overflow-hidden">
+            <div className="flex-1 bg-event-green border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300">
+              <div className="w-full sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-xl overflow-hidden">
                 <img
                   src="/green_power.jpg"
                   alt="Event Image"
@@ -84,17 +84,23 @@ export default function Index() {
           </h2>
 
           {/* News Row 1 */}
-          <div className="flex flex-col lg:flex-row gap-10 mb-10">
-            <div className="w-full lg:w-[350px] xl:w-[400px] h-[220px] lg:h-[280px] rounded-[12px] overflow-hidden shadow-md">
+          <div className="flex flex-col lg:flex-row gap-10 mb-10 p-6 rounded-2xl border border-gray-200 bg-white shadow-md hover:shadow-xl transition-all duration-300">
+            <div className="w-full lg:w-[45%] xl:w-[50%] h-[300px] sm:h-[400px] lg:h-[300px] xl:h-[350px] rounded-xl overflow-hidden">
               <img
                 src="/green_power.jpg"
                 alt="News Image"
                 className="w-full h-full object-cover"
               />
             </div>
-            <div className="flex-1 bg-white border border-gray-200 rounded-[12px] p-6 min-h-[200px] lg:min-h-[280px] flex items-center shadow-md hover:shadow-lg transition-all">
-              <div className="w-full max-h-[13rem] lg:max-h-[14rem] overflow-y-auto pr-2">
-                <p className="text-base lg:text-lg text-black leading-relaxed">
+            <div className="flex-1 flex items-start">
+              <div className="w-full ">
+                <h3 className="font-semibold text-lg">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Cumque, nesciunt dolore, vitae ab, accusamus non debitis
+                  dolorum ut eligendi ex rem! Perspiciatis soluta nihil ex
+                  consequuntur corrupti ab neque quam.
+                </h3>
+                <p className="text-base lg:text-lg h-[15rem] overflow-scroll text-black leading-relaxed">
                   Lorem ipsum dolor sit amet consectetur, adipisicing elit.
                   Adipisci earum illo atque autem non saepe tempora! Laborum
                   quis, odit illum tenetur dicta perferendis, a eaque voluptas
@@ -139,10 +145,16 @@ export default function Index() {
           </div>
 
           {/* News Row 2 */}
-          <div className="flex flex-col lg:flex-row gap-10">
-            <div className="flex-1 bg-white border border-gray-200 rounded-[12px] p-6 min-h-[200px] lg:min-h-[280px] flex items-center shadow-md hover:shadow-lg transition-all order-2 lg:order-1">
-              <div className="w-full max-h-[13rem] lg:max-h-[14rem] overflow-y-auto pr-2">
-                <p className="text-base lg:text-lg text-black leading-relaxed">
+          <div className="flex flex-col lg:flex-row gap-10 p-6 rounded-2xl border border-gray-200 bg-white shadow-md hover:shadow-xl transition-all duration-300">
+            <div className="flex-1 flex items-center order-2 lg:order-1">
+              <div className="w-full ">
+                <h3 className="font-semibold text-lg">
+                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                  Cumque, nesciunt dolore, vitae ab, accusamus non debitis
+                  dolorum ut eligendi ex rem! Perspiciatis soluta nihil ex
+                  consequuntur corrupti ab neque quam.
+                </h3>
+                <p className="text-base lg:text-lg h-[15rem] overflow-scroll text-black leading-relaxed">
                   Lorem ipsum dolor sit amet consectetur, adipisicing elit.
                   Adipisci earum illo atque autem non saepe tempora! Laborum
                   quis, odit illum tenetur dicta perferendis, a eaque voluptas
@@ -184,7 +196,7 @@ export default function Index() {
                 </p>
               </div>
             </div>
-            <div className="w-full lg:w-[350px] xl:w-[400px] h-[220px] lg:h-[280px] rounded-[12px] overflow-hidden shadow-md order-1 lg:order-2">
+            <div className="w-full lg:w-[45%] xl:w-[50%] h-[300px] sm:h-[400px] lg:h-[300px] xl:h-[350px] rounded-xl overflow-hidden order-1 lg:order-2">
               <img
                 src="/green_power.jpg"
                 alt="News Image"
