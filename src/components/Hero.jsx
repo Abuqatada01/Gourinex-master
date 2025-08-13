@@ -2,11 +2,7 @@ import React, { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
-const slides = [
-  { video: "/gourinexbanner.jpg" },
-  { video: "/gourinexbanner.jpg" },
-  { video: "/gourinexbanner.jpg" },
-];
+const slides = [{ video: "/hero1.mp4" }, { video: "/hero2.mp4" }];
 
 const Hero = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -30,14 +26,14 @@ const Hero = () => {
       {/* Carousel */}
       <div className="relative w-full h-[270px] md:h-[600px] overflow-hidden">
         <AnimatePresence mode="wait">
-          <motion.img
+          <motion.video
             key={currentSlide}
             src={slides[currentSlide].video}
             autoPlay
             loop
             muted
             playsInline
-            className="absolute inset-0 w-full h-full object-cover"
+            className="absolute inset-0 w-full h-[90vh] object-cover"
             initial={{ opacity: 0, x: 100 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: -100 }}

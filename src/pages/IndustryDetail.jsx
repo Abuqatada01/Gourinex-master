@@ -131,14 +131,14 @@ const IndustryDetail = () => {
 
       {/* Products Section */}
       <section className=" mx-auto lg:mx-[5rem] 2xl:mx-[6rem] px-4 pb-16">
-        <h2 className="text-3xl font-bold text-center text-gray-800 mb-8">
+        <h2 className="text-5xl font-semibold text-center text-gray-800 mb-8">
           Featured Products
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {industry.cards.map((card, index) => (
             <motion.div
               key={index}
-              className="bg-white rounded-lg shadow-sm border border-gray-100 p-6 flex flex-col justify-between"
+              className="bg-[#F5F8F6] rounded-lg shadow-sm border border-gray-100 p-6 flex flex-col justify-between"
               whileHover={{
                 y: -4,
                 boxShadow:
@@ -150,14 +150,14 @@ const IndustryDetail = () => {
                 <div className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold inline-block mb-4">
                   {card.category}
                 </div>
-                <h3 className="text-xl font-bold text-gray-800 mb-2">
+                <h3 className="text-2xl font-semibold text-gray-800 mb-2">
                   {card.name}
                 </h3>
                 <div className="space-y-2 text-sm text-gray-600">
-                  <p>
+                  <p className="text-md lg:text-lg ">
                     <strong>Formula:</strong> {card.formula}
                   </p>
-                  <p>
+                  <p className=" text-md lg:text-lg ">
                     <strong>Details:</strong> {card.productDetails}
                   </p>
                 </div>
@@ -165,7 +165,7 @@ const IndustryDetail = () => {
               <div className="mt-6">
                 <button
                   onClick={() => handleShowTDS(card)}
-                  className="w-full bg-green-700 text-white py-2 rounded-md hover:bg-green-800 transition-colors font-medium"
+                  className="w-full bg-green-900 text-white py-2 rounded-md hover:bg-green-800 transition-colors font-medium"
                 >
                   View TDS
                 </button>

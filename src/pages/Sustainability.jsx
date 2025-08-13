@@ -226,7 +226,7 @@ const Modal = ({ topic, onClose }) => {
         animate={{ y: 0, opacity: 1 }}
         exit={{ y: 20, opacity: 0 }}
         transition={{ duration: 0.2 }}
-        className="bg-white rounded-lg max-w-xl w-full p-6 relative shadow-2xl"
+        className="bg-[#F5F8F6] rounded-lg max-w-xl w-full p-6 relative shadow-2xl"
       >
         <button
           onClick={onClose}
@@ -235,8 +235,12 @@ const Modal = ({ topic, onClose }) => {
         >
           <X size={20} />
         </button>
-        <h2 className="text-2xl font-bold text-gray-800 mb-2">{topic.title}</h2>
-        <p className="text-gray-600 leading-snug">{topic.long}</p>
+        <h2 className="text-4xl font-semibold text-gray-800 mb-2">
+          {topic.title}
+        </h2>
+        <p className="text-gray-600 text-lg lg:text-xl leading-snug">
+          {topic.long}
+        </p>
       </motion.div>
     </motion.div>
   );
@@ -281,7 +285,7 @@ const ScrollableRow = ({ topics, onCardClick }) => {
             // transition={{ type: "tween", duration: 0.1 }}
             // key={i}
             onClick={() => onCardClick(topic)}
-            className="w-64 flex-shrink-0 bg-white rounded-lg border border-gray-200 snap-start p-4 cursor-pointer transform transition-all duration-200"
+            className="w-64 flex-shrink-0 bg-[#F5F8F6] rounded-lg border shadow-lg border-green-900 snap-start p-4 cursor-pointer transform transition-all duration-200"
           >
             <h3 className="text-lg lg:text-xl font-semibold text-gray-800 mb-2">
               {topic.title}
@@ -351,17 +355,17 @@ const Sustainability = () => {
             whileInView="show"
             viewport={{ once: true, amount: 0.1 }}
             key={index}
-            className="bg-white rounded-lg shadow-sm p-6 lg:p-8 border border-gray-200"
+            className="bg-[#F5F8F6] rounded-lg shadow-sm p-6 lg:p-8 border border-gray-200"
           >
             <div className="mb-4">
-              <h2 className="text-2xl font-bold text-gray-800">
+              <h2 className="text-4xl font-semibold text-green-900">
                 {section.title}
               </h2>
-              <p className="text-gray-500 mt-1 italic text-base">
+              <p className="text-gray-500 lg:text-lg mt-1 italic text-base">
                 {section.TagLine}
               </p>
             </div>
-            <p className="text-gray-600 leading-snug text-base">
+            <p className="text-gray-600 lg:text-lg leading-snug text-base">
               {section.description}
             </p>
 
