@@ -33,7 +33,7 @@ const Hero = () => {
             loop
             muted
             playsInline
-            className="absolute inset-0 w-full h-[90vh] object-cover"
+            className="absolute inset-0 w-full mt-[10px] h-[90vh] object-cover"
             initial={{ opacity: 0, x: 100 }}
             animate={{ opacity: 1, x: 0 }}
             exit={{ opacity: 0, x: -100 }}
