@@ -1,6 +1,15 @@
 import { motion, useAnimation, useInView } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
-import { Users, Target, Globe, Award, Lightbulb, Shield } from "lucide-react";
+import {
+  Users,
+  Target,
+  Globe,
+  Award,
+  Lightbulb,
+  Shield,
+  ShieldCheck,
+  ThumbsUp,
+} from "lucide-react";
 
 // Counter Component
 function Counter({ end, label, delay }) {
@@ -62,7 +71,26 @@ const AboutUs = () => {
   useEffect(() => {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, []);
-
+  const values = [
+    {
+      title: "Care",
+      desc: "Our commitment to care includes care of all our stakeholders – our employees, our customers, our suppliers, our community and our environment.",
+      icon: <ShieldCheck className="w-10 h-10 mb-4" />,
+      color: "bg-orange-500 text-white",
+    },
+    {
+      title: "Integrity",
+      desc: "We will always practice the highest ethical and moral standards.",
+      icon: <Users className="w-10 h-10 mb-4" />,
+      color: "bg-teal-800 text-white",
+    },
+    {
+      title: "Excellence",
+      desc: "We will delight our stakeholders continuously.",
+      icon: <ThumbsUp className="w-10 h-10 mb-4" />,
+      color: "bg-gray-400 text-white",
+    },
+  ];
   return (
     <section className="font-sans text-gray-800">
       {/* Top Banner */}
@@ -158,33 +186,18 @@ const AboutUs = () => {
       {/* Core Values */}
       <FadeInWhenVisible>
         <div className="bg-gray-50 py-12">
-          <div className="max-w-6xl mx-auto px-4">
-            <p className="text-center mb-8 lg:text-xl text-gray-700">
-              <strong className="text-green-900 lg:text-xl font-semibold">
-                THRIVE
-              </strong>{" "}
-              we believe in unwavering commitment to our robust, adept, and
-              ever-growing, ever-evolving successful and consistent goals.
-            </p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-6 text-center">
-              {[
-                { letter: "T", title: "Teamwork", icon: <Users /> },
-                { letter: "H", title: "Honesty", icon: <Shield /> },
-                { letter: "R", title: "Reliance", icon: <Target /> },
-                { letter: "I", title: "Integrity", icon: <Lightbulb /> },
-                { letter: "V", title: "Versatility", icon: <Globe /> },
-                { letter: "E", title: "Excellence", icon: <Award /> },
-              ].map((val, i) => (
-                <FadeInWhenVisible key={i} delay={i * 0.05}>
-                  <div className="flex flex-col items-center bg-[#F5F8F6] p-4 rounded-lg shadow-sm">
-                    <div className="text-green-900 text-3xl lg:text-4xl font-semibold mb-2">
-                      {val.letter}
-                    </div>
-                    <div className="text-gray-700 lg:text-lg font-semibold">
-                      {val.title}
-                    </div>
-                  </div>
-                </FadeInWhenVisible>
+          <div className="max-w-6xl mx-auto px-4 text-center">
+            <h2 className="text-3xl font-bold text-gray-800 mb-10">Values</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+              {values.map((val, i) => (
+                <div
+                  key={i}
+                  className={`${val.color} rounded-lg p-8 flex flex-col items-center justify-center shadow-md`}
+                >
+                  {val.icon}
+                  <h3 className="text-xl font-bold mb-2">{val.title}</h3>
+                  <p className="text-sm">{val.desc}</p>
+                </div>
               ))}
             </div>
           </div>
