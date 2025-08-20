@@ -9,7 +9,10 @@ import {
   Shield,
   ShieldCheck,
   ThumbsUp,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
+import { title } from "framer-motion/client";
 
 // Counter Component
 function Counter({ end, label, delay }) {
@@ -45,8 +48,8 @@ function Counter({ end, label, delay }) {
       animate={inView ? { opacity: 1, y: 0 } : {}}
       transition={{ duration: 0.5, delay }}
     >
-      <div className="text-3xl font-semibold text-green-900">{count}</div>
-      <div className="text-gray-500 text-sm mt-1">{label}</div>
+      <div className="text-3xl font-semibold white-text">{count}</div>
+      <div className="white-text text-sm mt-1">{label}</div>
     </motion.div>
   );
 }
@@ -91,8 +94,25 @@ const AboutUs = () => {
       color: "bg-gray-400 text-white",
     },
   ];
+  const slides = [
+    {
+      title: "Mission",
+      desc: "We believe creativity has the power to change the world. Through innovative solutions and ethical practices, we deliver exceptional results that inspire action and build lasting impact.",
+      img: "/green_power.jpg",
+    },
+    {
+      title: "Vision",
+      desc: "To redefine industry standards by becoming a global leader in sustainable innovation, empowering employees, and protecting the environment for future generations.",
+      img: "/green_power.jpg",
+    },
+  ];
+  const [current, setCurrent] = useState(0);
+
+  const nextSlide = () => setCurrent((prev) => (prev + 1) % slides.length);
+  const prevSlide = () =>
+    setCurrent((prev) => (prev - 1 + slides.length) % slides.length);
   return (
-    <section className="font-sans text-gray-800">
+    <section className="font-sans primary-bg white-text">
       {/* Top Banner */}
       <FadeInWhenVisible>
         <div className="relative w-full h-72 md:h-96 overflow-hidden">
@@ -107,89 +127,90 @@ const AboutUs = () => {
       {/* Intro */}
       <FadeInWhenVisible delay={0.1}>
         <div className="mx-auto text-center px-4 lg:mx-[5rem] py-8">
-          <p className="text-gray-600 text-lg">
+          <p className="white-text text-lg lg:text-xl">
             At Gourinex, we pioneer{" "}
-            <span className="font-semibold text-green-900">
+            <span className="font-semibold accent-text">
               specialty chemical solutions
             </span>{" "}
             that power industries while maintaining our commitment to{" "}
-            <span className="font-semibold text-green-900">sustainability</span>{" "}
+            <span className="font-semibold accent-text">sustainability</span>{" "}
             and <span className="font-semibold">innovation</span>. Our
             foundation is built on values that drive every decision we make.
           </p>
         </div>
       </FadeInWhenVisible>
 
-      <FadeInWhenVisible delay={0.2}>
+      {/* <FadeInWhenVisible delay={0.2}>
         <h2 className="text-center text-5xl mt-2 mb-4">Vision & Mission</h2>
-      </FadeInWhenVisible>
+      </FadeInWhenVisible> */}
 
       {/* Mission & Vision */}
-      <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-6 px-4 py-12">
-        {[
-          {
-            icon: <Target size={20} className="text-green-900" />,
-            title: "Mission",
-            desc: (
-              <>
-                To be the most trusted partner in specialty chemicals by
-                delivering{" "}
-                <span className="font-medium text-green-900">
-                  exceptional quality products
-                </span>{" "}
-                through ethical business practices, innovative solutions, and{" "}
-                <span className="font-medium text-green-900">
-                  unparalleled customer care
-                </span>
-                .
-              </>
-            ),
-          },
-          {
-            icon: <Globe size={20} className="text-green-900" />,
-            title: "Vision",
-            desc: (
-              <>
-                To{" "}
-                <span className="font-medium text-green-900">
-                  redefine industry standards
-                </span>{" "}
-                by becoming the global leader in specialty chemicals through{" "}
-                <span className="font-medium text-green-900">
-                  sustainable innovation
-                </span>
-                , employee empowerment, and{" "}
-                <span className="font-medium text-green-900">
-                  environmental stewardship
-                </span>
-                .
-              </>
-            ),
-          },
-        ].map((item, i) => (
-          <FadeInWhenVisible key={i} delay={i * 0.1}>
-            <div className="bg-[#F5F8F6] rounded-2xl p-8 relative">
-              <div className="absolute -top-5 left-6 bg-white p-3 rounded-full shadow-md">
-                {item.icon}
-              </div>
-              <h3 className="text-xl lg:text-4xl font-normal text-green-900 mb-2">
-                {item.title}
-              </h3>
-              <p className="text-gray-600 text-sm lg:text-xl leading-relaxed">
-                {item.desc}
-              </p>
-            </div>
-          </FadeInWhenVisible>
-        ))}
-      </div>
+      <section className="w-full py-16 px-6 lg:px-20">
+        {/* Heading */}
+        <div className="mb-10 text-center lg:text-left">
+          <p className="italic lg:text-2xl white-text">(01 Mission & Values)</p>
+          <h2 className="text-4xl lg:text-6xl font-bold mt-2">
+            Creative power for good.
+          </h2>
+
+          <hr className="mt-6 border-gray-300" />
+        </div>
+
+        {/* Slide content */}
+        <div className="grid md:grid-cols-2 gap-8 items-center max-w-6xl mx-auto">
+          {/* Image */}
+          <div>
+            <img
+              src={slides[current].img}
+              alt={slides[current].title}
+              className="w-full rounded-2xl shadow-lg object-cover"
+            />
+          </div>
+
+          {/* Text */}
+          <div>
+            <h3 className="text-3xl lg:text-5xl font-semibold mb-4">
+              {slides[current].title}.
+            </h3>
+            <p className="text-lg lg:text-xl leading-relaxed">
+              {slides[current].desc}
+            </p>
+          </div>
+        </div>
+
+        {/* Controls */}
+        <div className="flex justify-end items-center gap-3 mt-6 pr-4">
+          <button
+            onClick={prevSlide}
+            className="p-2 bg-gray-300 rounded-full white-bg primary-text hover:bg-gray-400"
+          >
+            <ChevronLeft className="w-5 h-5" />
+          </button>
+          <button
+            onClick={nextSlide}
+            className="p-2 white-bg primary-text rounded-full hover:bg-gray-800"
+          >
+            <ChevronRight className="w-5 h-5" />
+          </button>
+        </div>
+      </section>
 
       {/* Core Values */}
       <FadeInWhenVisible>
-        <div className="bg-gray-50 py-12">
+        <div className="secondary-bg py-12">
           <div className="max-w-6xl mx-auto px-4 text-center">
-            <h2 className="text-3xl font-bold text-gray-800 mb-10">
-              core Values
+            <h2 className="text-3xl lg:text-5xl font-bold white-text mb-10">
+              Core Values
             </h2>
+            <FadeInWhenVisible delay={0.1}>
+              <div className="mx-auto text-center px-4 lg:mx-[5rem] py-8">
+                <p className="white-text text-lg lg:text-xl ">
+                  At Gourinex Industries Pvt. Ltd., our foundation is built on
+                  values that drive performance, guide relationships, and uphold
+                  responsibility — both to our customers and the world.
+                </p>
+              </div>
+            </FadeInWhenVisible>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {values.map((val, i) => (
                 <div
@@ -209,50 +230,79 @@ const AboutUs = () => {
       {/* Why Us */}
       <FadeInWhenVisible>
         <div className="max-w-6xl mx-auto px-4 py-12">
-          <h3 className="text-center text-2xl font-bold mb-8">Why Us?</h3>
-          <div className="grid md:grid-cols-2 gap-6">
-            {[
-              {
-                title: "Collaborative Approach",
-                desc: "We work hand-in-hand with our clients to co-create solutions tailored to your needs.",
-              },
-              {
-                title: "Expertise Matters",
-                desc: "With seasoned experts, we dissect complex challenges and provide informed recommendations.",
-              },
-              {
-                title: "Custom Solutions",
-                desc: "We understand one size doesn’t fit all and deliver optimized solutions.",
-              },
-              {
-                title: "Global Impact",
-                desc: "Our network enables meaningful impact on industries and communities worldwide.",
-              },
-              {
-                title: "Unwavering Quality",
-                desc: "We ensure products consistently meet or exceed expectations.",
-              },
-              {
-                title: "Your Success",
-                desc: "Our mission is to help you thrive in your endeavors.",
-              },
-            ].map((item, i) => (
-              <FadeInWhenVisible key={i} delay={i * 0.05}>
-                <div className="bg-[#F5F8F6] border-green-100 text-green-900 p-6 rounded-lg shadow-sm">
-                  <h4 className="font-semibold lg:text-2xl mb-2">
-                    {item.title}
-                  </h4>
-                  <p className="text-sm lg:text-lg">{item.desc}</p>
-                </div>
-              </FadeInWhenVisible>
-            ))}
+          <h3 className="text-center lg:text-5xl text-2xl font-bold">
+            Why Gourinex?
+          </h3>
+
+          <div className="mx-auto text-center px-4 lg:mx-[5rem] py-8">
+            <p className="white-text text-lg lg:text-xl">
+              Delivering Trust. Backed by Science. At Gourinex Industries, we go
+              beyond chemistry — we build value through performance,
+              partnerships, and purpose.
+            </p>
+          </div>
+
+          {/* Bento Grid */}
+          <div className="grid md:grid-cols-3 gap-6">
+            {/* Right column with 2 larger cards */}
+            <div className="md:col-span-2 grid grid-rows-2 gap-6">
+              {[
+                {
+                  title: "State of the Art",
+                  desc: "Our plants and formulation units are equipped with modern automation systems and in-house testing labs, ensuring high throughput with uncompromised quality.",
+                },
+                {
+                  title: "Partner-Oriented",
+                  desc: "We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier — we’re your long-term ally.",
+                },
+                {
+                  title: "Agile & Customizable Solutions",
+                  desc: "Our modular manufacturing and robust R&D allow us to quickly adapt to diverse market needs — from textile pretreatment agents to agrochemical emulsifiers and cosmetic bases.",
+                },
+              ].map((item, i) => (
+                <FadeInWhenVisible key={i} delay={i * 0.05}>
+                  <div className="tertiary-bg border-green-100 white-text p-6 rounded-lg shadow-sm h-full">
+                    <h4 className="font-semibold lg:text-2xl mb-2">
+                      {item.title}
+                    </h4>
+                    <p className="text-sm lg:text-lg">{item.desc}</p>
+                  </div>
+                </FadeInWhenVisible>
+              ))}
+            </div>
+            {/* Left column with 3 stacked cards */}
+            <div className="flex flex-col gap-6 md:row-span-2">
+              {[
+                {
+                  title: "Deep Technical",
+                  desc: "Backed by years of experience and strong industry references, we bring expert process chemistry, scale-up capability, and market-relevant formulations to the table.",
+                },
+
+                {
+                  title: "Responsible",
+                  desc: "We operate with a long-term environmental vision, investing in eco-friendly technologies such as: Reducing CO₂ Emission, Effluent recycling, Green Chemistry, ISO-compliant practices.",
+                },
+              ].map((item, i) => (
+                <FadeInWhenVisible key={i} delay={i * 0.05}>
+                  <div className="tertiary-bg border-green-100 white-text p-6 rounded-lg shadow-sm h-full">
+                    <h4 className="font-semibold lg:text-2xl mb-2">
+                      {item.title}
+                    </h4>
+                    <p className="text-sm lg:text-lg">{item.desc}</p>
+                  </div>
+                </FadeInWhenVisible>
+              ))}
+            </div>
           </div>
         </div>
       </FadeInWhenVisible>
 
       {/* Number Counters */}
-      <div className="bg-white py-12">
-        <div className="max-w-6xl mx-auto px-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-7 gap-y-10 text-center">
+      <div className="secondary-bg white-text py-12">
+        <h3 className="text-center lg:text-5xl text-2xl font-bold mb-8">
+          The Numbers Reflect Our Purpose
+        </h3>
+        <div className="max-w-6xl white-text mx-auto px-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-7 gap-y-10 text-center">
           {[
             { count: "1900+", label: "Happy Customers" },
             { count: "550+", label: "Products" },

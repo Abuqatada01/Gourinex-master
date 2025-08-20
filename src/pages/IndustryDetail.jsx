@@ -41,15 +41,15 @@ const Modal = ({ show, onClose, data }) => {
           >
             <button
               onClick={onClose}
-              className="absolute top-3 right-3 text-gray-500 hover:text-black transition-colors"
+              className="absolute top-3 right-3 white-text hover:text-black transition-colors"
               aria-label="Close modal"
             >
               <X size={20} />
             </button>
-            <h3 className="text-xl font-bold text-gray-800 mb-4">
+            <h3 className="text-xl font-bold white-text mb-4">
               {data.name || "TDS Information"}
             </h3>
-            <div className="space-y-3 text-sm text-gray-700 mb-6">
+            <div className="space-y-3 text-sm white-text mb-6">
               <p>
                 <strong>Companies:</strong> {data.companies || "N/A"}
               </p>
@@ -62,7 +62,7 @@ const Modal = ({ show, onClose, data }) => {
             </div>
             <button
               onClick={handleDownload}
-              className="w-full bg-green-700 text-white py-2 rounded-md hover:bg-green-800 transition-colors font-medium"
+              className="w-full bg-green-700 white-text py-2 rounded-md hover:bg-green-800 transition-colors font-medium"
             >
               Download TDS
             </button>
@@ -106,7 +106,7 @@ const IndustryDetail = () => {
   };
 
   return (
-    <div className="bg-gray-50 w-full min-h-screen text-gray-800 font-sans">
+    <div className="primary-bg w-full min-h-screen white-text font-sans">
       {/* Hero Section */}
       <section className="relative w-full h-72 md:h-96 overflow-hidden">
         <img
@@ -115,7 +115,7 @@ const IndustryDetail = () => {
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/60 flex items-center justify-center">
-          <h1 className="text-white text-3xl md:text-5xl font-bold text-center tracking-tight px-4">
+          <h1 className="white-text text-3xl md:text-5xl font-bold text-center tracking-tight px-4">
             {industry.industry}
           </h1>
         </div>
@@ -123,7 +123,7 @@ const IndustryDetail = () => {
 
       {/* Description Section */}
       <section className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-3 py-12">
-        <p className="text-gray-700 text-lg leading-relaxed text-center">
+        <p className="white-text text-lg leading-relaxed text-center">
           {industry.description ||
             "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."}
         </p>
@@ -131,14 +131,14 @@ const IndustryDetail = () => {
 
       {/* Products Section */}
       <section className=" mx-auto lg:mx-[5rem] 2xl:mx-[6rem] px-4 pb-16">
-        <h2 className="text-5xl font-semibold text-center text-gray-800 mb-8">
+        <h2 className="text-5xl font-semibold text-center white-text mb-8">
           Featured Products
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {industry.cards.map((card, index) => (
             <motion.div
               key={index}
-              className="bg-[#F5F8F6] rounded-lg shadow-sm border border-gray-100 p-6 flex flex-col justify-between"
+              className="tertiary-bg rounded-lg shadow-sm border border-gray-100 p-6 flex flex-col justify-between"
               whileHover={{
                 y: -4,
                 boxShadow:
@@ -147,13 +147,13 @@ const IndustryDetail = () => {
               transition={{ duration: 0.2 }}
             >
               <div>
-                <div className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-semibold inline-block mb-4">
+                <div className="secondary-bg accent-text px-3 py-1 rounded-full text-xs font-semibold inline-block mb-4">
                   {card.category}
                 </div>
-                <h3 className="text-2xl font-semibold text-gray-800 mb-2">
+                <h3 className="text-2xl font-semibold white-text mb-2">
                   {card.name}
                 </h3>
-                <div className="space-y-2 text-sm text-gray-600">
+                <div className="space-y-2 text-sm white-text">
                   <p className="text-md lg:text-lg ">
                     <strong>Formula:</strong> {card.formula}
                   </p>
@@ -165,7 +165,7 @@ const IndustryDetail = () => {
               <div className="mt-6">
                 <button
                   onClick={() => handleShowTDS(card)}
-                  className="w-full bg-green-900 text-white py-2 rounded-md hover:bg-green-800 transition-colors font-medium"
+                  className="w-full accent-bg primary-text py-2 rounded-md hover:bg-green-800 transition-colors font-medium"
                 >
                   View TDS
                 </button>

@@ -4,6 +4,7 @@
 html {
   scroll-behavior: smooth;
   /* color: #EFF3DF !important; */
+  background-color: #1f3624;
 }
 
 ::-webkit-scrollbar {
@@ -11,13 +12,13 @@ html {
 }
 
 /* div {
-  background-color: #133019;
+  background-color: #1f3624;
   color: #EFF3DF;
 } */
 
 /* * {
   color: #EFF3DF !important;
-  background-color: #133019;
+  background-color: #1f3624;
 } */
 
 :root {
@@ -27,7 +28,7 @@ html {
 
   color-scheme: light dark;
   /* color: #EFF3DF !important;
-  background-color: #1e3523; */
+  background-color: #1f3624; */
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -52,7 +53,7 @@ html {
   }
 }
 
-.primary-bg {
+/* .primary-bg {
   background-color: #ffffff;
 }
 
@@ -98,22 +99,22 @@ html {
 
 .gray-text {
   color: #E6E6E6;
-}
+} */
 
-/* .primary-bg {
-  background-color: #1e3523;
+.primary-bg {
+  background-color: #1f3624;
 }
 
 .primary-text {
-  color: #1e3523;
+  color: #1f3624;
 }
 
 .secondary-bg {
-  background-color: #223828;
+  background-color: #2b4731;
 }
 
 .secondary-text {
-  color: #223828;
+  color: #2b4731;
 }
 
 .tertiary-bg {
@@ -146,11 +147,11 @@ html {
 
 .gray-text {
   color: #E6E6E6;
-} */
+}
 
 /* brand: {
-                    dark: "#1e3523",   // Primary Dark Green
-                    green: "#223828",  // Secondary Green
+                    dark: "#1f3624",   // Primary Dark Green
+                    green: "#2b4731",  // Secondary Green
                     lightgreen: "#35503a",  // Secondary Green
                     accent: "#D9F82E", // Neon Yellow Accent
                     white: "#EFF3DF",  // Neutral White
