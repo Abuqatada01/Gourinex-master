@@ -1,16 +1,37 @@
-import React, { useState } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
-const slides = [{ video: "/hero1.mp4" }, { video: "/hero2.mp4" }];
+const slides = [
+  {
+    id: 1,
+    image: "/hero1.mp4",
+    title: "NEXT-GEN PURITY",
+    desc: "Empowering industries with specialty chemicals built on purity and performance.",
+  },
+  {
+    id: 2,
+    image: "/hero2.mp4",
+    title: "SUSTAINABILITY",
+    desc: "Advancing industries with eco-conscious, high-performance chemical solutions.",
+  },
+  {
+    id: 3,
+    image: "/hero3.mp4",
+    title: "INNOVATION",
+    desc: "Innovating with purpose — for cleaner processes, smarter solutions, and future-ready industries.",
+  },
+];
 
 const Hero = () => {
-  const [currentSlide, setCurrentSlide] = useState(0);
+  const [current, setCurrent] = useState(0);
 
-  const handlePrev = () =>
-    setCurrentSlide((prev) => (prev === 0 ? slides.length - 1 : prev - 1));
-  const handleNext = () =>
-    setCurrentSlide((prev) => (prev === slides.length - 1 ? 0 : prev + 1));
+  // Auto-slide every 5 seconds
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrent((prev) => (prev === slides.length - 1 ? 0 : prev + 1));
+    }, 5000);
+    return () => clearInterval(interval);
+  }, []);
 
   const fadeInUp = (delay = 0) => ({
     initial: { opacity: 0, y: 30 },
@@ -19,90 +40,66 @@ const Hero = () => {
       y: 0,
       transition: { delay, duration: 0.8, ease: "easeOut" },
     },
+    exit: { opacity: 0, y: -30, transition: { duration: 0.6 } },
   });
 
   return (
-    <section className="w-full mt-16 relative">
-      {/* Carousel */}
-      <div className="relative w-full h-[270px] md:h-[600px] overflow-hidden">
+    <section className="bg-brand-green mt-6 py-16 px-6 lg:px-12">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
+        {/* Left Image with animation */}
         <AnimatePresence mode="wait">
-          <motion.video
-            key={currentSlide}
-            src={slides[currentSlide].video}
-            autoPlay
-            loop
-            muted
-            playsInline
-            className="absolute inset-0 w-full mt-[10px] h-[90vh] object-cover"
-            initial={{ opacity: 0, x: 100 }}
+          <motion.div
+            key={slides[current].id}
+            initial={{ opacity: 0, x: -50 }}
             animate={{ opacity: 1, x: 0 }}
-            exit={{ opacity: 0, x: -100 }}
-            transition={{ duration: 0.6 }}
-          />
-          {/* <img
-            src="/gourinexbanner.jpg"
-            className="absolute inset-0 w-full h-full object-cover"
-          /> */}
+            exit={{ opacity: 0, x: 50 }}
+            transition={{ duration: 0.8 }}
+          >
+            <video
+              src={slides[current].image}
+              alt="Hero banner"
+              className="rounded-xl shadow-lg"
+            />
+          </motion.div>
         </AnimatePresence>
 
-        {/* Controls */}
-        <button
-          onClick={handlePrev}
-          className="absolute left-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white p-2 rounded-full shadow-md z-10"
-        >
-          <ChevronLeft />
-        </button>
-        <button
-          onClick={handleNext}
-          className="absolute right-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-white p-2 rounded-full shadow-md z-10"
-        >
-          <ChevronRight />
-        </button>
+        {/* Right Content */}
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={slides[current].id + "-text"}
+            {...fadeInUp(0.2)}
+            className="space-y-6"
+          >
+            <span className="text-sm uppercase tracking-wide text-brand-accent">
+              Gourinex
+            </span>
+            <h1 className="text-3xl md:text-5xl font-bold leading-tight">
+              {slides[current].title}
+            </h1>
+            <p className="text-lg text-gray-200">{slides[current].desc}</p>
 
-        {/* Download Button */}
-        <a
-          href="/catalogue.pdf"
-          className="absolute top-6 right-4 z-20 bg-green-900 hover:bg-green-600 text-white font-semibold px-6 py-2 rounded-full shadow transition"
-        >
-          Download Catalogue
-        </a>
+            {/* CTA Button */}
+            <a
+              href="#"
+              className="inline-flex items-center px-6 py-3 bg-[#D9F82E] text-[#133019] font-semibold rounded-full shadow-md hover:bg-lime-300 transition"
+            >
+              Know Us More →
+            </a>
+          </motion.div>
+        </AnimatePresence>
       </div>
 
-      {/* About Us */}
-      <div className="w-full lg:w-[85%] mx-auto px-4 mt-[0rem] sm:px-6 py-16">
-        <motion.h2
-          className="text-center text-3xl sm:text-4xl font-bold text-gray-900 mb-4"
-          {...fadeInUp(0.1)}
-        >
-          About Us
-        </motion.h2>
-
-        <div className="space-y-6 text-base sm:text-lg text-gray-700 leading-relaxed text-justify">
-          <motion.p {...fadeInUp(0.2)}>
-            Trusted by Industry Leaders Across 10+ Sectors, Gourinex Industries
-            Pvt Ltd is a fast-growing Indian manufacturer of high-performance
-            specialty chemicals, serving both global and domestic markets. Our
-            diverse portfolio supports industries including textile processing,
-            agrochemicals, detergents, industrial cleaning, and coatings.
-            Trusted by Industry Leaders Across 10+ Sectors, Gourinex Industries
-            Pvt Ltd is a fast-growing Indian manufacturer of high-performance
-            specialty chemicals, serving both global and domestic markets. Our
-            diverse portfolio supports industries including textile processing,
-            agrochemicals, detergents, industrial cleaning, and coatings.
-          </motion.p>
-          <motion.p {...fadeInUp(0.3)}>
-            Our commitment to innovation drives us to deliver cutting-edge
-            products and customized solutions tailored to the unique needs of
-            our clients. Backed by deep application expertise and a focus on
-            next-gen purity, we enable industries to achieve measurable
-            improvements in performance, quality, and scalability. Our
-            commitment to innovation drives us to deliver cutting-edge products
-            and customized solutions tailored to the unique needs of our
-            clients. Backed by deep application expertise and a focus on
-            next-gen purity, we enable industries to achieve measurable
-            improvements in performance, quality, and scalability.
-          </motion.p>
-        </div>
+      {/* Dots Indicator */}
+      <div className="flex justify-center mt-8 space-x-2">
+        {slides.map((_, index) => (
+          <button
+            key={index}
+            onClick={() => setCurrent(index)}
+            className={`w-3 h-3 rounded-full transition ${
+              current === index ? "bg-[#D9F82E]" : "bg-gray-400"
+            }`}
+          ></button>
+        ))}
       </div>
     </section>
   );

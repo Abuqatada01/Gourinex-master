@@ -65,9 +65,11 @@ const Industries = () => {
   return (
     <section
       id="industry"
-      className="w-full  flex flex-col justify-center items-center mt-[-4rem]  sm:px-6 py-16"
+      className="w-full  flex flex-col justify-center items-center mt-[-4rem] lg:mt-4 sm:px-6 py-16"
     >
-      <h2 className="text-4xl font-semibold text-center mb-10">Industries</h2>
+      <h2 className="text-4xl lg:text-5xl font-bold text-center mb-10">
+        Industries
+      </h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
         {industries.map((item, index) => (
           <IndustryCard key={index} {...item} />

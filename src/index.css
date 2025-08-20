@@ -3,20 +3,31 @@
 
 html {
   scroll-behavior: smooth;
+  color: #EFF3DF !important;
 }
 
 ::-webkit-scrollbar {
   display: none;
 }
 
-/* :root {
+/* div {
+  background-color: #133019;
+  color: #EFF3DF;
+} */
+
+/* * {
+  color: #EFF3DF !important;
+  background-color: #133019;
+} */
+
+:root {
   font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
   color-scheme: light dark;
-  color: rgba(255, 255, 255, 0.87);
-  background-color: #242424;
+  color: #EFF3DF !important;
+  background-color: #1e3523;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -24,6 +35,24 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
+.scroll-track {
+  display: flex;
+  animation: scroll-left 40s linear infinite;
+  /* adjust 40s speed */
+}
+
+@keyframes scroll-left {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+    /* move half, since list is duplicated */
+  }
+}
+
+/* 
 a {
   font-weight: 500;
   color: #646cff;

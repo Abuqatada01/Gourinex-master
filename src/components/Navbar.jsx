@@ -48,10 +48,12 @@ const Navbar = () => {
 
   return (
     <>
-      <nav className="w-full fixed top-0 left-0 z-50 bg-white text-black shadow-md">
+      <nav className="w-full fixed top-0 text-[#EFF3DF] left-0 z-50 bg-[#1e3523]  shadow-md">
         <div className="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
           <Link to="/">
-            <h1 className="text-2xl font-bold text-black">Gourinex</h1>
+            <h1 className="text-2xl lg:text-3xl font-bold text-[#EFF3DF]">
+              Gourinex
+            </h1>
           </Link>
 
           {/* Desktop Navigation */}
@@ -61,7 +63,7 @@ const Navbar = () => {
                 <div key={link} className="relative industry-dropdown">
                   <button
                     onClick={() => setIsIndustryOpen(!isIndustryOpen)}
-                    className="text-sm font-semibold flex items-center gap-1 text-black cursor-pointer hover:text-green-900 transition"
+                    className="text-sm lg:text-lg font-semibold flex items-center gap-1 text-[#D9F82E] cursor-pointer hover:text-green-900 transition"
                   >
                     Industry{" "}
                     <ChevronDown
@@ -71,8 +73,8 @@ const Navbar = () => {
                     />
                   </button>
                   {isIndustryOpen && (
-                    <div className="absolute top-full left-0 mt-2 w-[28rem] bg-white border border-green-900 shadow-lg z-50 p-4 rounded flex gap-6">
-                      <ul className="space-y-2 text-sm w-1/2">
+                    <div className="absolute top-full left-0 mt-2 w-[28rem] bg-[#35503a] border border-[#ffffff7c] shadow-lg z-50 p-4 rounded flex gap-6">
+                      <ul className="space-y-2 text-sm lg:text-lg w-1/2">
                         {industryOptions.slice(0, 5).map((item) => (
                           <li key={item}>
                             <Link
@@ -87,7 +89,7 @@ const Navbar = () => {
                           </li>
                         ))}
                       </ul>
-                      <ul className="space-y-2 text-sm w-1/2">
+                      <ul className="space-y-2 text-sm lg:text-lg w-1/2">
                         {industryOptions.slice(5).map((item) => (
                           <li key={item}>
                             <Link
@@ -109,7 +111,7 @@ const Navbar = () => {
                 <Link
                   key={link}
                   to={`/${link.toLowerCase().replace(/ /g, "-")}`}
-                  className="relative text-sm font-semibold group"
+                  className="relative text-sm lg:text-lg font-semibold group"
                 >
                   <span className="group-hover:text-green-900 transition">
                     {link}
@@ -120,7 +122,7 @@ const Navbar = () => {
             )}
             <Link
               to="/contact"
-              className="ml-4 px-5 py-1.5 bg-green-900 text-white rounded-full text-sm font-semibold hover:bg-white hover:text-green-900 border border-green-900 transition"
+              className="ml-4 px-5 py-1.5 bg-[#D9F82E] text-[#1e3523] rounded-full text-sm lg:text-lg font-bold hover:bg-white hover:text-green-900 border border-green-900 transition"
             >
               Contact us
             </Link>

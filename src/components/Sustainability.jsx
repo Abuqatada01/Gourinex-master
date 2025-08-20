@@ -1,5 +1,5 @@
 import React, { useRef } from "react";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const Sustainability = () => {
@@ -48,23 +48,23 @@ const Sustainability = () => {
       description:
         "Advanced processes that reduce water usage and improve water recycling.",
       image:
-        "https://tse1.mm.bing.net/th/id/OIP.MFvqRswlrxhI7DWnCjV-YAHaE8?pid=Api&P=0&h=180",
+        "https://tse4.mm.bing.net/th/id/OIP.2Ayncn2k7VSvl1zFhRGlXwHaE8?pid=Api&P=0&h=180",
     },
     {
       title: "Carbon Footprint Reduction",
       description:
         "We work on lowering emissions through efficient transport and systems.",
       image:
-        "https://tse1.mm.bing.net/th/id/OIP.DmFwDKWy2sqSYJmcZxVp_gHaE7?pid=Api&P=0&h=180",
+        "https://tse3.mm.bing.net/th/id/OIP.Cj4KJVdMJOdUB5nubSnSiQHaE7?pid=Api&P=0&h=180",
     },
   ];
 
   return (
     <section
       id="sustainability"
-      className="w-full lg:mb-[4rem] lg:w-[90%] mx-auto mt-[-4rem] px-4 sm:px-6 py-16"
+      className="w-full bg-[#223828] lg:mb-[4rem]  mx-auto mt-[-4rem] px-4 sm:px-6 py-16"
     >
-      <h2 className="text-3xl font-bold text-center text-green-900 mb-10">
+      <h2 className="text-3xl lg:text-5xl font-bold text-center text-[#EFF3DF] mb-10">
         Sustainability
       </h2>
 
@@ -72,13 +72,13 @@ const Sustainability = () => {
         {/* Scroll buttons */}
         <button
           onClick={() => scroll("left")}
-          className="absolute left-0 top-1/2 -translate-y-1/2 z-10 bg-white p-2 shadow-md rounded-full hover:bg-green-100"
+          className="absolute left-0 top-1/2 -translate-y-1/2 z-10  p-2 shadow-md rounded-full hover:bg-green-100"
         >
           <ChevronLeft size={24} />
         </button>
         <button
           onClick={() => scroll("right")}
-          className="absolute right-0 top-1/2 -translate-y-1/2 z-10 bg-white p-2 shadow-md rounded-full hover:bg-green-100"
+          className="absolute right-0 top-1/2 -translate-y-1/2 z-10  p-2 shadow-md rounded-full hover:bg-green-100"
         >
           <ChevronRight size={24} />
         </button>
@@ -90,34 +90,38 @@ const Sustainability = () => {
         >
           {data.map((item, index) => (
             <Link to="/sustainability" key={index}>
-              <div className="group relative w-[250px] sm:w-[280px] md:w-[300px] bg-white shadow-lg hover:shadow-2xl transition duration-300 rounded-xl overflow-hidden flex-shrink-0 border border-gray-100">
-                {/* Image full bleed */}
-                <div className="h-40 overflow-hidden">
+              <div className="group w-[280px] border border-[#ffffff64] md:w-[300px] bg-[#35503a] text-[#EFF3DF] rounded-2xl shadow-md overflow-hidden flex-shrink-0 hover:shadow-xl transition duration-300">
+                {/* Image */}
+                <div className="h-50 w-full overflow-hidden">
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
 
                 {/* Content */}
-                <div className="p-4 flex flex-col h-[180px] justify-between">
+                <div className="p-2 px-4 flex flex-col justify-between h-[200px]">
                   <div>
-                    <h3 className="text-lg font-semibold text-gray-800 group-hover:text-green-800 transition duration-300">
+                    <h3 className="text-lg lg:text-2xl font-semibold mb-2">
                       {item.title}
                     </h3>
-                    <p className="text-sm text-gray-600 mt-1 line-clamp-3">
+                    <p className="text-sm lg:text-lg opacity-80 leading-relaxed">
                       {item.description}
                     </p>
                   </div>
 
-                  <button className="mt-2 absolute bottom-4 right-25   px-2 py-1 w-[6rem] text-sm rounded-full bg-green-900 text-white hover:bg-white hover:text-black hover:border-green-900 hover:border-2 transition duration-300 ease-in-out group-hover:scale-[1.03]">
-                    Know more
-                  </button>
+                  {/* Button */}
+                  <div className="mt-4 mb-4 ">
+                    <button className="flex items-center text-sm lg:text-lg underline font-semibold hover:underline">
+                      Read More
+                      <ArrowUpRight
+                        size={40}
+                        className="ml-1 text-[#1e3523] bg-[#D9F82E] rounded-3xl p-2 "
+                      />
+                    </button>
+                  </div>
                 </div>
-
-                {/* Subtle glow on hover */}
-                <div className="absolute inset-0 pointer-events-none group-hover:shadow-[0_0_20px_4px_rgba(34,197,94,0.15)] transition duration-300 rounded-xl" />
               </div>
             </Link>
           ))}
