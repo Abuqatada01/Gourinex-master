@@ -73,20 +73,20 @@ const AboutUs = () => {
   }, []);
   const values = [
     {
-      title: "Care",
-      desc: "Our commitment to care includes care of all our stakeholders – our employees, our customers, our suppliers, our community and our environment.",
+      title: "Integrity",
+      desc: "We conduct our business with transparency and honesty, upholding the highest ethical standards in every transaction and partnership.",
       icon: <ShieldCheck className="w-10 h-10 mb-4" />,
       color: "bg-orange-500 text-white",
     },
     {
-      title: "Integrity",
-      desc: "We will always practice the highest ethical and moral standards.",
+      title: "Customer Centricity",
+      desc: "Our customers are at the heart of everything we do. We deliver tailored chemical solutions that solve real challenges across various industrial sectors.",
       icon: <Users className="w-10 h-10 mb-4" />,
       color: "bg-teal-800 text-white",
     },
     {
-      title: "Excellence",
-      desc: "We will delight our stakeholders continuously.",
+      title: "Quality Assurance",
+      desc: "Every batch is rigorously tested and validated to deliver consistency, performance, and safety that exceeds industry standards.",
       icon: <ThumbsUp className="w-10 h-10 mb-4" />,
       color: "bg-gray-400 text-white",
     },
