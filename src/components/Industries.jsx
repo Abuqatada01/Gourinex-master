@@ -67,7 +67,7 @@ const Industries = () => {
       id="industry"
       className="w-full  flex flex-col primary-bg justify-center items-center mt-[-4rem] lg:mt-4 sm:px-6 py-16"
     >
-      <h2 className="text-4xl primary-text lg:text-5xl font-bold text-center mb-10">
+      <h2 className="text-4xl white-text lg:text-5xl font-bold text-center mb-10">
         Industries
       </h2>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
