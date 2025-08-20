@@ -3,7 +3,7 @@
 
 html {
   scroll-behavior: smooth;
-  color: #EFF3DF !important;
+  /* color: #EFF3DF !important; */
 }
 
 ::-webkit-scrollbar {
@@ -26,8 +26,8 @@ html {
   font-weight: 400;
 
   color-scheme: light dark;
-  color: #EFF3DF !important;
-  background-color: #1e3523;
+  /* color: #EFF3DF !important;
+  background-color: #1e3523; */
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -52,6 +52,110 @@ html {
   }
 }
 
+.primary-bg {
+  background-color: #ffffff;
+}
+
+.primary-text {
+  color: #101010;
+}
+
+.secondary-bg {
+  background-color: white;
+}
+
+.secondary-text {
+  color: black;
+}
+
+.tertiary-bg {
+  background-color: #ebf0ec;
+}
+
+.tertiary-text {
+  color: #35503a;
+}
+
+.accent-bg {
+  background-color: #D9F82E;
+}
+
+.accent-text {
+  color: #d8fd04;
+}
+
+.white-bg {
+  background-color: #EFF3DF;
+}
+
+.white-text {
+  color: #000000;
+}
+
+.gray-bg {
+  background-color: #E6E6E6;
+}
+
+.gray-text {
+  color: #E6E6E6;
+}
+
+/* .primary-bg {
+  background-color: #1e3523;
+}
+
+.primary-text {
+  color: #1e3523;
+}
+
+.secondary-bg {
+  background-color: #223828;
+}
+
+.secondary-text {
+  color: #223828;
+}
+
+.tertiary-bg {
+  background-color: #35503a;
+}
+
+.tertiary-text {
+  color: #35503a;
+}
+
+.accent-bg {
+  background-color: #D9F82E;
+}
+
+.accent-text {
+  color: #D9F82E;
+}
+
+.white-bg {
+  background-color: #EFF3DF;
+}
+
+.white-text {
+  color: #EFF3DF;
+}
+
+.gray-bg {
+  background-color: #E6E6E6;
+}
+
+.gray-text {
+  color: #E6E6E6;
+} */
+
+/* brand: {
+                    dark: "#1e3523",   // Primary Dark Green
+                    green: "#223828",  // Secondary Green
+                    lightgreen: "#35503a",  // Secondary Green
+                    accent: "#D9F82E", // Neon Yellow Accent
+                    white: "#EFF3DF",  // Neutral White
+                    gray: "#E6E6E6",   // Light Gray
+                }, */
 /* 
 a {
   font-weight: 500;

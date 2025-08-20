@@ -44,7 +44,7 @@ const Hero = () => {
   });
 
   return (
-    <section className="bg-brand-green mt-6 py-16 px-6 lg:px-12">
+    <section className=" mt-6 primary-bg white-text py-16 px-6 lg:px-12">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
         {/* Left Image with animation */}
         <AnimatePresence mode="wait">
@@ -70,18 +70,18 @@ const Hero = () => {
             {...fadeInUp(0.2)}
             className="space-y-6"
           >
-            <span className="text-sm uppercase tracking-wide text-brand-accent">
+            <span className="text-sm uppercase tracking-wide tertiary-text">
               Gourinex
             </span>
             <h1 className="text-3xl md:text-5xl font-bold leading-tight">
               {slides[current].title}
             </h1>
-            <p className="text-lg text-gray-200">{slides[current].desc}</p>
+            <p className="text-lg white-text">{slides[current].desc}</p>
 
             {/* CTA Button */}
             <a
               href="#"
-              className="inline-flex items-center px-6 py-3 bg-[#D9F82E] text-[#133019] font-semibold rounded-full shadow-md hover:bg-lime-300 transition"
+              className="inline-flex items-center px-6 py-3 accent-bg primary-text font-semibold rounded-full shadow-md hover:bg-lime-300 transition"
             >
               Know Us More →
             </a>
@@ -96,7 +96,7 @@ const Hero = () => {
             key={index}
             onClick={() => setCurrent(index)}
             className={`w-3 h-3 rounded-full transition ${
-              current === index ? "bg-[#D9F82E]" : "bg-gray-400"
+              current === index ? "accent-bg" : "bg-gray-400"
             }`}
           ></button>
         ))}

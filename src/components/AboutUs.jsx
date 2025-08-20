@@ -14,7 +14,7 @@ const AboutUs = () => {
   });
 
   return (
-    <section className="bg-[#223828] text-[#EFF3DF] py-20 px-6 lg:px-12">
+    <section className="secondary-bg white-text py-20 px-6 lg:px-12">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Left Content */}
         <motion.div {...fadeInUp(0.1)} className="space-y-6 ">
@@ -42,7 +42,7 @@ const AboutUs = () => {
             <h4 className="text-xl font-semibold mb-2">
               Peaceful Mind Journey.
             </h4>
-            <p className="text-[#EFF3DF] leading-relaxed">
+            <p className="white-text leading-relaxed">
               Gourinex Industries Pvt. Ltd. is a next-generation manufacturer of
               specialty chemical solutions, engineered for performance-driven
               industries across textile, agrochemicals, detergents, industrial
@@ -53,7 +53,7 @@ const AboutUs = () => {
               stabilizers, and wetting systems tailored to specific industrial
               needs.
             </p>
-            <Link to="/about-us" className="text-[#D9F82E]">
+            <Link to="/about-us" className="accent-text">
               Read More
             </Link>
           </div>

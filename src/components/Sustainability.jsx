@@ -51,7 +51,7 @@ const Sustainability = () => {
         "https://tse4.mm.bing.net/th/id/OIP.2Ayncn2k7VSvl1zFhRGlXwHaE8?pid=Api&P=0&h=180",
     },
     {
-      title: "Carbon Footprint Reduction",
+      title: "Carbon Footprint ",
       description:
         "We work on lowering emissions through efficient transport and systems.",
       image:
@@ -62,9 +62,9 @@ const Sustainability = () => {
   return (
     <section
       id="sustainability"
-      className="w-full bg-[#223828] lg:mb-[4rem]  mx-auto mt-[-4rem] px-4 sm:px-6 py-16"
+      className="w-full secondary-bg lg:mb-[4rem]  mx-auto mt-[-4rem] px-4 sm:px-6 py-16"
     >
-      <h2 className="text-3xl lg:text-5xl font-bold text-center text-[#EFF3DF] mb-10">
+      <h2 className="text-3xl lg:text-5xl font-bold text-center white-text mb-10">
         Sustainability
       </h2>
 
@@ -78,7 +78,7 @@ const Sustainability = () => {
         </button>
         <button
           onClick={() => scroll("right")}
-          className="absolute right-0 top-1/2 -translate-y-1/2 z-10  p-2 shadow-md rounded-full hover:bg-green-100"
+          className="absolute  right-0 top-1/2 -translate-y-1/2 z-10  p-2 shadow-md rounded-full hover:bg-green-900"
         >
           <ChevronRight size={24} />
         </button>
@@ -90,7 +90,7 @@ const Sustainability = () => {
         >
           {data.map((item, index) => (
             <Link to="/sustainability" key={index}>
-              <div className="group w-[280px] border border-[#ffffff64] md:w-[300px] bg-[#35503a] text-[#EFF3DF] rounded-2xl shadow-md overflow-hidden flex-shrink-0 hover:shadow-xl transition duration-300">
+              <div className="group w-[280px] border border-[#ffffff64] md:w-[300px] tertiary-bg white-text rounded-2xl shadow-md overflow-hidden flex-shrink-0 hover:shadow-xl transition duration-300">
                 {/* Image */}
                 <div className="h-50 w-full overflow-hidden">
                   <img
@@ -117,7 +117,7 @@ const Sustainability = () => {
                       Read More
                       <ArrowUpRight
                         size={40}
-                        className="ml-1 text-[#1e3523] bg-[#D9F82E] rounded-3xl p-2 "
+                        className="ml-1 primary-text accent-bg rounded-3xl p-2 "
                       />
                     </button>
                   </div>
