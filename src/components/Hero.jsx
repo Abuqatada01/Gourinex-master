@@ -44,7 +44,7 @@ const Hero = () => {
   });
 
   return (
-    <section className=" mt-6 primary-bg white-text py-16 px-6 lg:px-12">
+    <section className=" mt-6 primary-bg h-[80vh] white-text py-16 px-6 lg:px-12">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
         {/* Left Image with animation */}
         <AnimatePresence mode="wait">
