@@ -149,6 +149,16 @@ html {
   color: #E6E6E6;
 }
 
+.glass-div {
+  /* From https://css.glass */
+  background: rgba(160, 160, 159, 0.3);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8.5px);
+  -webkit-backdrop-filter: blur(8.5px);
+  border: 1px solid rgba(139, 139, 107, 0.74);
+}
+
 /* brand: {
                     dark: "#1f3624",   // Primary Dark Green
                     green: "#2b4731",  // Secondary Green
