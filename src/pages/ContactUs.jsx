@@ -89,7 +89,7 @@ const ContactUs = () => {
           >
             <div className="space-y-2 text-gray-800 text-sm">
               <div className="flex items-start gap-3">
-                <MapPin className="text-green-600 mt-1" size={18} />
+                <MapPin className="text-green-700 mt-1" size={18} />
                 <p>
                   601, Western Edge-I, 6th floor, Western Express Highway,{" "}
                   <br />
