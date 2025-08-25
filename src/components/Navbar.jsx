@@ -66,13 +66,19 @@ const Navbar = () => {
         initial={{ y: 0 }}
         animate={{ y: scrollDir === "down" ? -100 : 0 }}
         transition={{ duration: 0.4, ease: "easeInOut" }}
-        className="w-full fixed top-0 left-0 z-50 backdrop-blur-md tertiary-bg shadow-md"
+        className="w-full fixed top-0 left-0 z-50 border-b-[0.5px] border-white bg-[#c7e0f044] backdrop-blur-lg "
       >
         <div className="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
-          <Link to="/">
-            <h1 className="text-2xl lg:text-3xl font-bold text-[#EFF3DF]">
+          <Link to="/" className="flex items-center gap-2">
+            <img
+              src="/gourinexlogo2.png" // <-- replace with your logo path
+              alt="Gourinex Logo"
+              className="w-20 h-auto object-contain"
+            />
+            <h1 className="text-2xl border-l-[1px] pl-2 lg:text-3xl font-bold text-[#1381c4]">
               Gourinex
-            </h1>
+            </h1>{" "}
+            <hr className="text-red text-xl bg-amber-600 rotate-90 " />
           </Link>
 
           {/* Desktop Navigation */}
@@ -82,7 +88,7 @@ const Navbar = () => {
                 <div key={link} className="relative industry-dropdown">
                   <button
                     onClick={() => setIsIndustryOpen(!isIndustryOpen)}
-                    className="text-sm lg:text-lg font-semibold flex items-center gap-1 text-white cursor-pointer hover:text-green-900 transition"
+                    className="text-sm lg:text-lg font-semibold flex items-center gap-1 text-[#1381c4] cursor-pointer hover:text-blue-900 transition"
                   >
                     Industry{" "}
                     <ChevronDown
@@ -92,7 +98,7 @@ const Navbar = () => {
                     />
                   </button>
                   {isIndustryOpen && (
-                    <div className="absolute top-full left-0 mt-2 w-[28rem] bg-[#35503a]/90 backdrop-blur-lg border border-[#ffffff33] shadow-lg z-50 p-4 rounded flex gap-6">
+                    <div className="absolute top-full left-0 mt-2 w-[28rem] bg-[#1381c4]/90 backdrop-blur-[2rem] border border-[#ffffff33]  z-50 p-4 rounded-lg flex gap-6">
                       <ul className="space-y-2 text-sm lg:text-lg w-1/2">
                         {industryOptions.slice(0, 5).map((item) => (
                           <li key={item}>
@@ -100,7 +106,7 @@ const Navbar = () => {
                               to={`/industry/${item
                                 .toLowerCase()
                                 .replace(/[^a-z0-9]+/g, "-")}`}
-                              className="block hover:text-green-900 transition px-2 py-1"
+                              className="block hover:text-blue-900 transition px-2 py-1"
                               onClick={() => setIsIndustryOpen(false)}
                             >
                               {item}
@@ -115,7 +121,7 @@ const Navbar = () => {
                               to={`/industry/${item
                                 .toLowerCase()
                                 .replace(/[^a-z0-9]+/g, "-")}`}
-                              className="block hover:text-green-900 transition px-2 py-1"
+                              className="block hover:text-blue-900 transition px-2 py-1"
                               onClick={() => setIsIndustryOpen(false)}
                             >
                               {item}
@@ -132,16 +138,16 @@ const Navbar = () => {
                   to={`/${link.toLowerCase().replace(/ /g, "-")}`}
                   className="relative text-sm lg:text-lg font-semibold group"
                 >
-                  <span className="group-hover:text-green-900 transition">
+                  <span className="group-hover:text-[#1381c4] text-black transition">
                     {link}
                   </span>
-                  <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-green-900 transition-all duration-300 group-hover:w-full"></span>
+                  <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-900 transition-all duration-300 group-hover:w-full"></span>
                 </Link>
               )
             )}
             <Link
               to="/contact"
-              className="ml-4 px-5 py-1.5 bg-white text-black rounded-full text-sm lg:text-lg font-bold hover:bg-white hover:text-green-900  transition"
+              className="ml-4 px-5 py-1.5 bg-white text-black rounded-full text-sm lg:text-lg font-bold hover:bg-white hover:text-[#1381c4]  transition"
             >
               Contact us
             </Link>
@@ -168,7 +174,7 @@ const Navbar = () => {
               transition={{ type: "spring", stiffness: 260, damping: 30 }}
             >
               <div className="flex justify-between items-center mb-8">
-                <h2 className="text-xl font-semibold text-green-900">
+                <h2 className="text-xl font-semibold text-blue-900">
                   Gourinex
                 </h2>
                 <X
@@ -188,7 +194,7 @@ const Navbar = () => {
                           setMobileIndustryOpen(!mobileIndustryOpen)
                         }
                       >
-                        <span className="hover:text-green-900 transition">
+                        <span className="hover:text-blue-900 transition">
                           Industry
                         </span>
                         <ChevronDown
@@ -211,7 +217,7 @@ const Navbar = () => {
                                   to={`/industry/${item
                                     .toLowerCase()
                                     .replace(/[^a-z0-9]+/g, "-")}`}
-                                  className="block hover:text-green-900"
+                                  className="block hover:text-blue-900"
                                   onClick={() => setOpen(false)}
                                 >
                                   {item}
@@ -227,7 +233,7 @@ const Navbar = () => {
                       key={link}
                       to={`/${link.toLowerCase().replace(/ /g, "-")}`}
                       onClick={() => setOpen(false)}
-                      className="hover:text-green-900 transition"
+                      className="hover:text-blue-900 transition"
                     >
                       {link}
                     </Link>
@@ -238,7 +244,7 @@ const Navbar = () => {
               <Link
                 to="/contact"
                 onClick={() => setOpen(false)}
-                className="mt-10 block w-full bg-[#1381c4] text-white rounded-full py-3 font-semibold hover:bg-green-800 transition text-center"
+                className="mt-10 block w-full bg-[#1381c4] text-[#1381c4] rounded-full py-3 font-semibold hover:bg-blue-800 transition text-center"
               >
                 Contact us
               </Link>
@@ -251,7 +257,7 @@ const Navbar = () => {
       {showScroll && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-green-900 text-white shadow-lg hover:bg-green-800 transition duration-300"
+          className="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-blue-900 text-[#1381c4] shadow-lg hover:bg-blue-800 transition duration-300"
         >
           <ArrowUp className="w-5 h-5" />
         </button>

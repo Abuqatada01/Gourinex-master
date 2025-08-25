@@ -2,59 +2,37 @@ import React from "react";
 
 const Certificates = () => {
   const certificates = [
-    "certificate1.png",
-    "certificate2.png",
-    "certificate3.png",
-    "certificate4.png",
-    "certificate5.png",
-    "certificate2.png",
+    { src: "certificate1.png", alt: "Verified License" },
+    { src: "certificate2.png", alt: "Quality Product" },
+    { src: "certificate3.png", alt: "Satisfaction Guaranteed" },
+    { src: "certificate4.png", alt: "Pro Clean Promise" },
+    { src: "certificate5.png", alt: "Proud Partner" },
   ];
 
-  // Duplicate list for seamless infinite scroll
-  const logos = [...certificates, ...certificates];
-
   return (
-    <section className="w-full py-16 bg-gradient-to-r from-[#1381c4] via-[#46c6f0] to-[#7dd3fc]">
-      <h2 className="text-4xl lg:text-5xl font-extrabold text-white text-center mb-12 drop-shadow-lg">
-        Our Certificates
-      </h2>
+    <section className="w-full py-16 bg-gradient-to-r from-[#1381c4] via-[#46c6f0] to-[#7dd3fc] flex items-center justify-center px-6">
+      <div className="w-full max-w-6xl bg-white rounded-2xl shadow-lg flex flex-col lg:flex-row items-center justify-between gap-10 px-8 lg:px-16 py-10">
+        {/* Left Content */}
 
-      <div className="relative border-y border-white/30 h-[16rem] flex items-center overflow-hidden">
-        <div className="scroll-track flex space-x-20 animate-scroll">
-          {logos.map((logo, index) => (
+        {/* Right Content - Certificates */}
+        <div className="flex-1 flex flex-wrap lg:flex-nowrap justify-center lg:justify-center gap-10">
+          {certificates.map((cert, index) => (
             <div
               key={index}
-              className="flex-shrink-0 flex flex-col items-center justify-center group"
+              className="flex flex-col items-center justify-center transition-transform hover:scale-105"
             >
               <img
-                src={logo}
-                alt={`certificate-${index}`}
-                className="w-32 lg:w-44 h-auto object-contain opacity-80 group-hover:opacity-100 transition-transform duration-300 group-hover:scale-105 drop-shadow-md"
+                src={cert.src}
+                alt={cert.alt}
+                className="w-20 h-20 lg:w-26 lg:h-26 object-contain"
               />
-              <p className="mt-3 text-white/90 text-sm font-medium group-hover:text-white transition">
-                Certificate {index + 1}
+              <p className="mt-2 text-sm text-gray-700 font-medium text-center">
+                {cert.alt}
               </p>
             </div>
           ))}
         </div>
       </div>
-
-      {/* Gradient fade edges for smooth look */}
-      <div className="relative top-0 left-0 w-20 h-full bg-gradient-to-r from-[#1381c4] to-transparent pointer-events-none"></div>
-      <div className="relative top-0 right-0 w-20 h-full bg-gradient-to-l from-[#1381c4] to-transparent pointer-events-none"></div>
-
-      {/* Scroll Animation */}
-      <style>
-        {`
-          @keyframes scroll {
-            0% { transform: translateX(0); }
-            100% { transform: translateX(-50%); }
-          }
-          .animate-scroll {
-            animation: scroll 25s linear infinite;
-          }
-        `}
-      </style>
     </section>
   );
 };

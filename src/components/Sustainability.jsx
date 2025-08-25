@@ -101,7 +101,7 @@ const Sustainability = () => {
                 </div>
 
                 {/* Content */}
-                <div className="p-2 px-4 hover:bg-[#199b9d] transition-transform duration-500 flex flex-col justify-between h-[200px]">
+                <div className="p-2 px-4 hover:bg-[#199b9d] hover:text-white transition-transform duration-500 flex flex-col justify-between h-[200px]">
                   <div>
                     <h3 className="text-lg lg:text-2xl font-semibold mb-2">
                       {item.title}
@@ -117,7 +117,7 @@ const Sustainability = () => {
                       Read More
                       <ArrowUpRight
                         size={40}
-                        className="ml-1 text-[#1381c4] rotate-45 rounded-3xl p-2 "
+                        className="ml-1 text-[#1381c4] hover:text-white rotate-45 rounded-3xl p-2 "
                       />
                     </button>
                   </div>

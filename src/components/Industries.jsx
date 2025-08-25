@@ -16,7 +16,7 @@ const industries = [
   {
     icon: ShirtIcon,
     title: "Textile, Pretreatment & Finishing",
-    description: "Advanced solutions for Additive Manufacturing",
+    description: ["Advanced solutions for Additive Manufacturing"],
     img: "https://i.pinimg.com/736x/b8/94/72/b894726ab1f34c192b3e279c194e7650.jpg",
     iconColor: "red",
   },
