@@ -1,149 +1,315 @@
-import { useEffect } from "react";
-import { motion } from "framer-motion";
-import { MapPin, Phone, Mail } from "lucide-react";
-import { fadeIn, staggerContainer } from "../Reactbits/motion";
-import CheckboxDropdown from "../components/CheckBoxDropdown";
-
+import React, { useState } from "react";
+import ProductMultiSelect from "../components/ProductMultiSelect";
 const ContactUs = () => {
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }, []);
+  const [selectedProducts, setSelectedProducts] = useState([]);
 
   return (
-    <motion.section
-      initial="hidden"
-      whileInView="show"
-      viewport={{ once: true }}
-      variants={staggerContainer(0.1, 0.2)}
-      className=" w-full  px-4 py-20"
-    >
-      {/* Header */}
-      <div className="text-center  mb-12">
-        <motion.h1
-          variants={fadeIn("up", "spring", 0.2, 0.8)}
-          className="text-4xl md:text-5xl font-bold text-green-800"
-        >
-          Ultima Speciality Chemicals Pvt. Ltd.
-        </motion.h1>
+    <div className="min-h-screen bg-gray-50">
+      {/* Hero Banner */}
+      <div className="relative h-[60vh] mt-5 lg:mt-[5.5rem] w-full">
+        <div
+          className="absolute inset-0 bg-cover bg-center"
+          style={{
+            backgroundImage:
+              "url('https://images.unsplash.com/photo-1507206130118-b5907f817163?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80')",
+          }}
+        />
+        <div className="absolute inset-0 bg-black opacity-50"></div>
+        <div className="absolute inset-0 flex items-center justify-center text-center">
+          <div className="px-4">
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+              Contact Ultima Speciality Chemicals
+            </h1>
+            <p className="text-xl text-white max-w-2xl mx-auto">
+              Get in touch with our team for any inquiries about our specialty
+              chemical solutions
+            </p>
+          </div>
+        </div>
       </div>
 
-      <div className="flex justify-center flex-wrap md:flex-nowrap lg:flex-nowrap w-full items-center gap-6">
-        <div className="flex flex-col w-auto lg:w-[45%]  gap-8 ">
-          {/* Left: Contact Info */}
-          <motion.div
-            variants={fadeIn("right", "spring", 0.4, 0.8)}
-            className="bg-white border border-gray-300 p-6 rounded-xl shadow-md space-y-6"
-          >
-            <div className="space-y-2 text-gray-800 text-sm">
-              <div className="flex items-start gap-3">
-                <MapPin className="text-green-600 mt-1" size={18} />
-                <p>
-                  601, Western Edge-I, 6th floor, Western Express Highway,{" "}
-                  <br />
-                  Borivali (East), Mumbai 400 066
-                </p>
-              </div>
+      {/* Main Content */}
+      <div className="max-w-7xl mx-auto px-4 py-12">
+        <h2 className="text-3xl font-bold text-center text-green-800 mb-12">
+          Our Offices
+        </h2>
 
-              <div className="flex items-center gap-3">
-                <Phone className="text-green-600" size={18} />
-                <p>022 4080 5200</p>
-              </div>
-
-              <div className="flex items-center gap-3">
-                <Mail className="text-green-600" size={18} />
-                <p>mktg@ultimachem.com</p>
-              </div>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mb-16">
+          {/* Address 1 */}
+          <div className="bg-white p-6 rounded-xl shadow-md transition-transform duration-300 hover:shadow-lg">
+            <h3 className="text-xl font-semibold text-green-700 mb-4">
+              Head Office
+            </h3>
+            <div className="flex items-start mb-4">
+              <svg
+                className="w-5 h-5 text-green-600 mt-1 mr-3 flex-shrink-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                />
+              </svg>
+              <p className="text-black">
+                601, Western Edge-I, 6th floor, Western Express Highway,
+                Borivali (East), Mumbai 400 066
+              </p>
             </div>
-          </motion.div>
-
-          {/* Right: Form */}
-          <motion.form
-            variants={fadeIn("left", "spring", 0.4, 0.8)}
-            className="bg-white border border-gray-300 p-6 rounded-xl shadow-md space-y-6"
-          >
-            <div className="grid md:grid-cols-2 gap-4">
-              <input
-                type="text"
-                placeholder="Name *"
-                required
-                className="w-full px-4 py-2 border border-gray-300 rounded"
-              />
-              <input
-                type="text"
-                placeholder="Company *"
-                required
-                className="w-full px-4 py-2 border border-gray-300 rounded"
-              />
-              <input
-                type="tel"
-                placeholder="Mobile No. *"
-                required
-                className="w-full px-4 py-2 border border-gray-300 rounded"
-              />
-              <input
-                type="email"
-                placeholder="Email *"
-                required
-                className="w-full px-4 py-2 border border-gray-300 rounded"
-              />
+            <div className="flex items-center mb-4">
+              <svg
+                className="w-5 h-5 text-green-600 mr-3"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                />
+              </svg>
+              <p className="text-black">022 4080 5200</p>
             </div>
-
-            {/* Industry Dropdown */}
-            <select
-              required
-              className="w-full px-4 py-2 border border-gray-300 rounded  text-black"
-            >
-              <option value="">Select Industry</option>
-              <option value="Pharmaceutical">Pharmaceutical</option>
-              <option value="Agriculture">Agriculture</option>
-              <option value="Manufacturing">Manufacturing</option>
-              <option value="Textile">Textile</option>
-              <option value="Other">Other</option>
-            </select>
-
-            {/* Product List Multi-select */}
-            <div>
-              <label className="text-sm font-medium text-gray-700 block mb-2">
-                Product List{" "}
-              </label>
-              <CheckboxDropdown />
+            <div className="flex items-center mb-6">
+              <svg
+                className="w-5 h-5 text-green-600 mr-3"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                />
+              </svg>
+              <p className="text-black">mktg@ultimachem.com</p>
             </div>
+            <div className="h-64 rounded-lg overflow-hidden shadow-md">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.2338274708184!2d72.8594064747383!3d19.14377744911788!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b61f5f700015%3A0xc684a3012f7e87e3!2sUltima%20Speciality%20Chemicals%20Pvt.%20Ltd.!5e0!3m2!1sen!2sin!4v1691144223344!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                title="Ultima Head Office Location"
+              ></iframe>
+            </div>
+          </div>
 
-            {/* Message */}
-            <textarea
-              rows="4"
-              placeholder="MSG *"
-              required
-              className="w-full px-4 py-2 border border-gray-300 rounded  text-black"
-            ></textarea>
-
-            {/* Button */}
-            <button
-              type="submit"
-              className="w-full bg-green-700 text-white py-3 rounded hover:bg-green-800 transition duration-300"
-            >
-              SEND
-            </button>
-          </motion.form>
+          {/* Address 2 */}
+          <div className="bg-white p-6 rounded-xl shadow-md transition-transform duration-300 hover:shadow-lg">
+            <h3 className="text-xl font-semibold text-green-700 mb-4">
+              Registered Office
+            </h3>
+            <div className="flex items-start mb-4">
+              <svg
+                className="w-5 h-5 text-green-600 mt-1 mr-3 flex-shrink-0"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"
+                />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"
+                />
+              </svg>
+              <p className="text-black">
+                1/9, Dhake Colony, 1st floor, Behind R-Mall, Mulund West, Mumbai
+                400080
+              </p>
+            </div>
+            <div className="flex items-center mb-4">
+              <svg
+                className="w-5 h-5 text-green-600 mr-3"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                />
+              </svg>
+              <p className="text-black">022 4080 5200</p>
+            </div>
+            <div className="flex items-center mb-6">
+              <svg
+                className="w-5 h-5 text-green-600 mr-3"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                />
+              </svg>
+              <p className="text-black">mktg@ultimachem.com</p>
+            </div>
+            <div className="h-64 rounded-lg overflow-hidden shadow-md">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15070.49175177628!2d72.9291089687309!3d19.16299940505829!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b7dd4d946c43%3A0xbb7dceb1aae65406!2sMulund%20West%2C%20Mumbai%2C%20Maharashtra%20400080!5e0!3m2!1sen!2sin!4v1691144849005!5m2!1sen!2sin"
+                width="100%"
+                height="100%"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                title="Ultima Registered Office Location"
+              ></iframe>
+            </div>
+          </div>
         </div>
 
-        {/* Map */}
-        <motion.div
-          variants={fadeIn("up", "spring", 0.6, 0.8)}
-          className="mt-1 overflow-hidden md:h-[74vh]  md:w-[32.5rem] lg:h-[82vh] lg:w-[45%] rounded-xl shadow border border-gray-200"
-        >
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.2338274708184!2d72.8594064747383!3d19.14377744911788!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b61f5f700015%3A0xc684a3012f7e87e3!2sUltima%20Speciality%20Chemicals%20Pvt.%20Ltd.!5e0!3m2!1sen!2sin!4v1691144223344!5m2!1sen!2sin"
-            width="100%"
-            className="h-[20rem] md:h-full lg:w-full lg:h-full "
-            style={{ border: 0 }}
-            allowFullScreen
-            loading="lazy"
-            title="Ultima Location"
-          ></iframe>
-        </motion.div>
+        {/* Contact Form */}
+        <div className="bg-white p-8 rounded-xl shadow-md max-w-8xl mx-auto">
+          <h3 className="text-2xl font-bold text-center text-green-800 mb-8">
+            Get In Touch
+          </h3>
+          <form className="space-y-6">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div>
+                <label
+                  htmlFor="name"
+                  className="block text-sm font-medium text-gray-800 mb-1"
+                >
+                  Name *
+                </label>
+                <input
+                  type="text"
+                  id="name"
+                  required
+                  className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
+                />
+              </div>
+              <div>
+                <label
+                  htmlFor="company"
+                  className="block text-sm font-medium text-gray-700 mb-1"
+                >
+                  Company *
+                </label>
+                <input
+                  type="text"
+                  id="company"
+                  required
+                  className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
+                />
+              </div>
+              <div>
+                <label
+                  htmlFor="mobile"
+                  className="block text-sm font-medium text-gray-700 mb-1"
+                >
+                  Mobile No. *
+                </label>
+                <input
+                  type="tel"
+                  id="mobile"
+                  required
+                  className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
+                />
+              </div>
+              <div>
+                <label
+                  htmlFor="email"
+                  className="block text-sm font-medium text-gray-700 mb-1"
+                >
+                  Email *
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  required
+                  className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label
+                htmlFor="industry"
+                className="block text-sm font-medium text-gray-700 mb-1"
+              >
+                Industry *
+              </label>
+              <select
+                id="industry"
+                required
+                className="w-full px-4 py-2 border text-black border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
+              >
+                <option value="">Select Industry</option>
+                <option value="Pharmaceutical">Pharmaceutical</option>
+                <option value="Agriculture">Agriculture</option>
+                <option value="Manufacturing">Manufacturing</option>
+                <option value="Textile">Textile</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div>
+              <ProductMultiSelect
+                selected={selectedProducts}
+                setSelected={setSelectedProducts}
+              />
+            </div>
+
+            <div>
+              <label
+                htmlFor="message"
+                className="block text-sm font-medium text-gray-700 mb-1"
+              >
+                Message *
+              </label>
+              <textarea
+                id="message"
+                rows="4"
+                required
+                className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              className="w-full bg-green-700 text-white py-3 rounded-md hover:bg-green-800 transition duration-300 font-semibold"
+            >
+              SEND MESSAGE
+            </button>
+          </form>
+        </div>
       </div>
-    </motion.section>
+    </div>
   );
 };
 
