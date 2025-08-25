@@ -11,9 +11,11 @@ const Certificates = () => {
 
   return (
     <section className="w-full py-16 bg-gradient-to-r from-[#1381c4] via-[#46c6f0] to-[#7dd3fc] flex items-center justify-center px-6">
-      <div className="w-full max-w-6xl bg-white rounded-2xl shadow-lg flex flex-col lg:flex-row items-center justify-between gap-10 px-8 lg:px-16 py-10">
+      <div className="w-full max-w-6xl bg-white rounded-2xl shadow-lg flex flex-col lg:flex-row items-center justify-between gap-10 px-8 lg:px-14 py-10">
         {/* Left Content */}
-
+        <h2 className="text-3xl lg:text-5xl font-bold text-center white-text ">
+          Certificates
+        </h2>
         {/* Right Content - Certificates */}
         <div className="flex-1 flex flex-wrap lg:flex-nowrap justify-center lg:justify-center gap-10">
           {certificates.map((cert, index) => (

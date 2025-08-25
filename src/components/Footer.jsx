@@ -33,7 +33,7 @@ const Footer = () => {
       <div className="px-[7rem] mb-6 flex justify-between flex-wrap lg:flex-nowrap md:flex-nowrap  items-baseline  mx-auto gap-2">
         {/* Logo & Address */}
         <div className="md:col-span-2">
-          <div className="w-[8rem] h-[8rem] p-[-4rem] flex justify-center items-center ">
+          <div className="w-[8rem] h-[6rem] p-[-4rem] flex justify-center items-center ">
             <img
               src="/gourinexlogo.png"
               alt="logo"

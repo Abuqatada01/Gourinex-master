@@ -2,6 +2,8 @@ import React, { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { fadeIn } from "../Reactbits/motion";
+import PerformanceIndicators from "../components/PerformanceIndicators";
+import ImpactStatement from "../components/ImpactStatement";
 
 // Example subtopics for "Environment"
 const sustainabilitySections = [
@@ -12,42 +14,27 @@ const sustainabilitySections = [
       "At Gourinex, sustainability is at the heart of everything we do...",
     topics: [
       {
-        title: "Biological Environment",
-        short:
-          "Forests are vast natural environments characterized by dense vegetation...",
+        title: "Water Utilisation",
+        short: "25% of treated water reused for cleaning operations",
         long: "Forests are vast natural environments characterized by dense vegetation consisting primarily of trees. They are essential for maintaining global biodiversity, providing habitat for countless species, and serving as carbon sinks. Different types of forests exist, including mangrove forests, boreal forests, temperate forests, and tropical rainforests.",
       },
       {
-        title: "Cultural Environment",
-        short:
-          "Details about cultural environment. Details about cultural environment...",
+        title: "Emission Reduction",
+        short: " Use of low carbon diesel to cut co2 emission 50% by 2027.",
         long: "This topic explores the social, technological, and institutional factors that influence human society. It includes aspects like history, language, beliefs, and economic systems, and how they interact with our environmental practices.",
       },
       {
-        title: "Physical Environment",
+        title: "Waste Management",
         short:
-          "Details about physical environment.Details about physical environment...",
+          "Waste generation reduced by 35% through optimized processing and RM efficiency initiatives",
         long: "This section focuses on the non-living components of the environment, such as land, water, and air. We detail our efforts to manage and protect these resources, including land-use policies, water conservation, and air quality initiatives.",
-      },
-      {
-        title: "Forest Environment",
-        short:
-          "Details about forest environment.Details about forest environment...",
-        long: "Our focus on forests goes beyond simple conservation. We are committed to responsible forestry, reforestation projects, and supporting certified sustainable timber practices to ensure the long-term health of forest ecosystems.",
-      },
-      {
-        title: "Urban Environment",
-        short:
-          "Details about urban environment.Details about forest environment...",
-        long: "This topic addresses the specific challenges of sustainability in urban settings, including waste management, green building standards, and promoting urban green spaces to improve quality of life and biodiversity.",
       },
     ],
   },
   {
     title: "Health, Safety & Product",
     TagLine: "Ensuring well-being and responsible products.",
-    description:
-      "Our commitment to health and safety extends to every part of our operations, from our employees to the end user of our products. We prioritize creating a secure work environment and ensuring our products are safe and reliable.",
+    description: "Our commitment to health and safety extends to every part .",
     topics: [
       {
         title: "Occupational Health & Safety",
@@ -64,23 +51,13 @@ const sustainabilitySections = [
         short: "Details about employee wellness initiatives...",
         long: "Beyond physical safety, we promote holistic employee wellness through programs that support mental health, physical fitness, and work-life balance. We believe a healthy workforce is a productive workforce.",
       },
-      {
-        title: "Emergency Preparedness & Response",
-        short: "Details about emergency procedures...",
-        long: "We maintain comprehensive plans and regular training to prepare for and respond to any emergencies, such as natural disasters, chemical spills, or other unforeseen events. The safety of our people is our top priority.",
-      },
-      {
-        title: "Hazardous Materials Management",
-        short: "Details about handling hazardous materials...",
-        long: "This topic covers the safe handling, storage, and disposal of all hazardous materials used in our operations. We follow strict protocols to protect our employees and the environment from potential harm.",
-      },
     ],
   },
   {
     title: "Compliance & Quality Framework",
     TagLine: "Adhering to standards, regulations, and best practices.",
     description:
-      "Our compliance and quality framework is the backbone of our operations, ensuring we meet or exceed all legal and industry standards. This systematic approach helps us manage risk, maintain high-quality products, and build trust with our stakeholders.",
+      "Our compliance and quality framework is the backbone of our operations.",
     topics: [
       {
         title: "Regulatory Compliance",
@@ -97,23 +74,13 @@ const sustainabilitySections = [
         short: "Details about auditing our supply chain...",
         long: "To ensure our partners meet the same high standards, we conduct regular audits of our supply chain. This helps us confirm compliance with ethical labor practices, environmental standards, and quality requirements.",
       },
-      {
-        title: "Data Privacy & Security",
-        short: "Details about data protection...",
-        long: "We are committed to protecting our customers' and employees' data. This topic outlines our policies and technologies for ensuring data privacy, security, and compliance with data protection laws like GDPR.",
-      },
-      {
-        title: "Internal Controls",
-        short: "Details about internal checks and balances...",
-        long: "We have established a system of internal controls to prevent fraud, ensure the accuracy of financial reporting, and promote operational efficiency. These controls are regularly reviewed and updated.",
-      },
     ],
   },
   {
     title: "Code of Conduct & Ethics",
     TagLine: "Guiding principles for integrity and responsibility.",
     description:
-      "Our Code of Conduct and Ethics provides a clear set of principles that guide the actions and decisions of all our employees. It establishes a culture of integrity, honesty, and accountability, which is essential for building a strong and trusted organization.",
+      "Our Code of Conduct and Ethics provides a clear set of principles that guide .",
     topics: [
       {
         title: "Ethical Business Practices",
@@ -130,121 +97,11 @@ const sustainabilitySections = [
         short: "Details on our anti-corruption policies...",
         long: "We have a zero-tolerance policy for all forms of corruption and bribery. This topic details our guidelines for gifts, hospitality, and interactions with government officials, ensuring all our actions are transparent and ethical.",
       },
-      {
-        title: "Confidentiality & Intellectual Property",
-        short: "Details on protecting sensitive information...",
-        long: "Employees are expected to protect confidential company information and intellectual property. This topic outlines the importance of confidentiality agreements and proper information handling to safeguard our assets.",
-      },
-      {
-        title: "Whistleblower Protection",
-        short: "Details on reporting misconduct...",
-        long: "We provide a safe and confidential way for employees to report any unethical or illegal behavior without fear of retaliation. This policy ensures that our ethical standards are upheld at all levels of the company.",
-      },
-    ],
-  },
-  {
-    title: "Performance Indicators & Targets",
-    TagLine: "Measuring success and driving continuous improvement.",
-    description:
-      "We use a data-driven approach to track our progress towards our strategic goals. Our key performance indicators (KPIs) and targets help us measure success, identify areas for improvement, and hold ourselves accountable for our performance.",
-    topics: [
-      {
-        title: "Financial Performance",
-        short: "Details about financial metrics...",
-        long: "This includes key financial KPIs such as revenue growth, profitability, and return on investment, which are essential for assessing our economic health.",
-      },
-      {
-        title: "Sustainability Metrics",
-        short: "Details about environmental and social targets...",
-        long: "This section focuses on our targets related to our sustainability promise, such as reducing carbon emissions, minimizing waste, and improving social responsibility.",
-      },
-      {
-        title: "Employee Engagement Metrics",
-        short: "Details about tracking employee satisfaction...",
-        long: "We measure employee satisfaction and engagement through regular surveys and feedback channels. These metrics are crucial for ensuring a positive workplace culture and high retention rates.",
-      },
-      {
-        title: "Customer Satisfaction & Quality",
-        short: "Details about customer feedback metrics...",
-        long: "This topic covers how we measure customer satisfaction, including metrics like Net Promoter Score (NPS) and customer feedback. This data helps us improve our products and services continuously.",
-      },
-      {
-        title: "Operational Efficiency Targets",
-        short: "Details about improving operational efficiency...",
-        long: "We set targets to improve operational efficiency, such as reducing energy consumption, streamlining processes, and minimizing waste. These efforts lead to cost savings and a smaller environmental footprint.",
-      },
-    ],
-  },
-  {
-    title: "Sustainability Promise",
-    TagLine: "A commitment to a better future for people and the planet.",
-    description:
-      "Our sustainability promise is our long-term commitment to a more responsible and equitable world. It outlines our dedication to integrating environmental, social, and economic considerations into all our business decisions, ensuring a positive impact for future generations.",
-    topics: [
-      {
-        title: "Environmental Stewardship",
-        short: "Details on our environmental goals...",
-        long: "This covers our initiatives to protect the natural world, including our efforts to reduce our carbon footprint, conserve water, and responsibly manage waste. It is directly tied to our broader environmental goals.",
-      },
-      {
-        title: "Social Responsibility",
-        short: "Details on our social impact...",
-        long: "This section highlights our commitment to social well-being, including fair labor practices, community engagement, and supporting diversity and inclusion within our organization and supply chain.",
-      },
-      {
-        title: "Sustainable Sourcing",
-        short: "Details on responsible sourcing...",
-        long: "We are committed to sourcing our materials from suppliers who adhere to sustainable and ethical practices. This includes certifications for fair trade, organic, and environmentally friendly products.",
-      },
-      {
-        title: "Community Engagement",
-        short: "Details on our community involvement...",
-        long: "We actively engage with the communities where we operate through partnerships, volunteering, and charitable contributions. Our goal is to be a positive force in local economic and social development.",
-      },
-      {
-        title: "Circular Economy Initiatives",
-        short: "Details on our circular economy efforts...",
-        long: "This topic explains our commitment to a circular economy, where we design our products to be reused, refurbished, or recycled. This helps us minimize waste and maximize resource efficiency.",
-      },
     ],
   },
 ];
 
 // Popup Modal Component
-const Modal = ({ topic, onClose }) => {
-  if (!topic) return null;
-
-  return (
-    <motion.div
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      exit={{ opacity: 0 }}
-      className="fixed inset-0 bg-black/70 flex justify-center items-center z-50 p-4"
-    >
-      <motion.div
-        initial={{ y: 20, opacity: 0 }}
-        animate={{ y: 0, opacity: 1 }}
-        exit={{ y: 20, opacity: 0 }}
-        transition={{ duration: 0.2 }}
-        className="bg-[#F5F8F6] rounded-lg max-w-xl w-full p-6 relative shadow-2xl"
-      >
-        <button
-          onClick={onClose}
-          className="absolute top-3 right-3 text-gray-500 hover:text-black transition-colors"
-          aria-label="Close modal"
-        >
-          <X size={20} />
-        </button>
-        <h2 className="text-4xl font-semibold text-gray-800 mb-2">
-          {topic.title}
-        </h2>
-        <p className="text-gray-600 text-lg lg:text-xl leading-snug">
-          {topic.long}
-        </p>
-      </motion.div>
-    </motion.div>
-  );
-};
 
 const ScrollableRow = ({ topics, onCardClick }) => {
   const scrollRef = useRef(null);
@@ -261,15 +118,6 @@ const ScrollableRow = ({ topics, onCardClick }) => {
 
   return (
     <div className="relative group">
-      {/* Left Button */}
-      <button
-        onClick={() => scroll("left")}
-        className="hidden md:flex absolute -left-4 top-1/2 -translate-y-1/2 bg-white/70 backdrop-blur-sm p-2 rounded-full shadow z-10 hover:bg-white transition-all opacity-0 group-hover:opacity-100"
-        aria-label="Scroll left"
-      >
-        <ChevronLeft className="w-5 h-5 text-gray-700" />
-      </button>
-
       {/* Cards */}
       <div
         ref={scrollRef}
@@ -277,34 +125,18 @@ const ScrollableRow = ({ topics, onCardClick }) => {
       >
         {topics.map((topic, i) => (
           <div
-            // variants={fadeIn("up", "spring", i * 0.05, 0.5)}
-            // initial="hidden"
-            // whileInView="show"
-            // viewport={{ once: true, amount: 0.25 }}
-            // whileHover={{ y: -2 }}
-            // transition={{ type: "tween", duration: 0.1 }}
-            // key={i}
-            onClick={() => onCardClick(topic)}
-            className="w-64 flex-shrink-0 bg-[#F5F8F6] rounded-lg border shadow-lg border-green-900 snap-start p-4 cursor-pointer transform transition-all duration-200"
+            key={i}
+            className="w-48 sm:w-40 flex-shrink-0 bg-[#F5F8F6] rounded-lg border shadow-lg border-green-900 snap-start p-3 cursor-pointer transform transition-all duration-200 hover:shadow-xl"
           >
-            <h3 className="text-lg lg:text-xl font-semibold text-gray-800 mb-2">
+            <h3 className="text-sm sm:text-md lg:text-lg font-semibold text-gray-800 mb-2">
               {topic.title}
             </h3>
-            <p className="text-gray-500 text-sm lg:text-lg line-clamp-3 leading-tight">
+            <p className="text-xs sm:text-sm lg:text-md text-gray-600">
               {topic.short}
             </p>
           </div>
         ))}
       </div>
-
-      {/* Right Button */}
-      <button
-        onClick={() => scroll("right")}
-        className="hidden md:flex absolute -right-4 top-1/2 -translate-y-1/2 bg-white/70 backdrop-blur-sm p-2 rounded-full shadow z-10 hover:bg-white transition-all opacity-0 group-hover:opacity-100"
-        aria-label="Scroll right"
-      >
-        <ChevronRight className="w-5 h-5 text-gray-700" />
-      </button>
     </div>
   );
 };
@@ -319,19 +151,19 @@ const Sustainability = () => {
   return (
     <div className="bg-gray-100 min-h-screen font-sans text-gray-800">
       {/* Header */}
-      <section className="relative h-96 flex items-center justify-center text-white overflow-hidden">
+      <section className="relative h-[40vh] sm:h-[50vh] md:h-[60vh] flex items-center justify-center text-white overflow-hidden">
         <img
           src="/gourinexbanner.jpg"
           alt="Sustainability banner"
-          className="absolute inset-0 w-full h-full object-cover"
+          className="absolute inset-0 mt-5 lg:mt-[5rem] md:mt-[5rem] w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/60"></div>
-        <div className="relative z-10 text-center px-4">
+        <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-white text-3xl md:text-5xl font-bold mb-2 tracking-tight"
+            className="text-white text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-2 tracking-tight"
           >
             Our Sustainability Commitment
           </motion.h2>
@@ -339,7 +171,7 @@ const Sustainability = () => {
             variants={fadeIn("up", "tween", 0.2, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-lg md:text-xl text-gray-200"
+            className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-200 mt-2"
           >
             Driving a responsible and equitable future for all.
           </motion.p>
@@ -347,7 +179,7 @@ const Sustainability = () => {
       </section>
 
       {/* Sections */}
-      <div className="container mx-auto px-4 lg:px-8 py-12 space-y-8">
+      <div className="container w-full mx-auto px-2 lg:px-8 py-8 md:py-8 space-y-6 md:space-y-6">
         {sustainabilitySections.map((section, index) => (
           <motion.div
             variants={fadeIn("up", "spring", 0.1, 0.2)}
@@ -355,30 +187,38 @@ const Sustainability = () => {
             whileInView="show"
             viewport={{ once: true, amount: 0.1 }}
             key={index}
-            className="bg-[#F5F8F6] rounded-lg shadow-sm p-6 lg:p-8 border border-gray-200"
+            className="bg-[#F5F8F6] w-full rounded-lg shadow-sm p-4 sm:p-6 lg:p-8 border border-gray-200"
           >
-            <div className="mb-4">
-              <h2 className="text-4xl font-semibold text-green-900">
-                {section.title}
-              </h2>
-              <p className="text-gray-500 lg:text-lg mt-1 italic text-base">
-                {section.TagLine}
-              </p>
-            </div>
-            <p className="text-gray-600 lg:text-lg leading-snug text-base">
-              {section.description}
-            </p>
+            <div className="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6">
+              <img
+                src="/green_power.jpg"
+                className="w-full md:w-2/6 max-w-md rounded-lg shadow-md"
+                alt={section.title}
+              />
+              <div className="w-full md:w-3/5">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-green-900">
+                  {section.title}
+                </h2>
+                <p className="text-gray-500 text-sm sm:text-base md:text-lg mt-1 italic">
+                  {section.TagLine}
+                </p>
 
-            <ScrollableRow
-              topics={section.topics}
-              onCardClick={setSelectedTopic}
-            />
+                <p className="text-gray-600 text-sm sm:text-base md:text-lg leading-relaxed mt-2">
+                  {section.description}
+                </p>
+
+                <ScrollableRow
+                  topics={section.topics}
+                  onCardClick={setSelectedTopic}
+                />
+              </div>
+            </div>
           </motion.div>
         ))}
       </div>
 
-      {/* Modal */}
-      <Modal topic={selectedTopic} onClose={() => setSelectedTopic(null)} />
+      <PerformanceIndicators />
+      <ImpactStatement />
     </div>
   );
 };
