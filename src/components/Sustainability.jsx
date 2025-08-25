@@ -62,23 +62,23 @@ const Sustainability = () => {
   return (
     <section
       id="sustainability"
-      className="w-full secondary-bg lg:mb-[4rem]  mx-auto mt-[-4rem] px-4 sm:px-6 py-16"
+      className="w-full flex flex-col primary-bg justify-center items-center mt-[-4rem] lg:mt-0 sm:px-6 py-16"
     >
       <h2 className="text-3xl lg:text-5xl font-bold text-center white-text mb-10">
         Sustainability
       </h2>
 
-      <div className="relative">
+      <div className="relative lg:w-[80%] lg:mx-[4rem] lg:mr-[7rem] flex justify-center items-center ">
         {/* Scroll buttons */}
         <button
           onClick={() => scroll("left")}
-          className="absolute left-0 top-1/2 -translate-y-1/2 z-10  p-2 shadow-md rounded-full hover:bg-green-100"
+          className="absolute hover:text-[#199b9d] text-white left-6 top-1/2 -translate-y-1/2 z-10  p-2 shadow-md rounded-full  hover:bg-white bg-[#199b9d]  "
         >
           <ChevronLeft size={24} />
         </button>
         <button
           onClick={() => scroll("right")}
-          className="absolute  right-0 top-1/2 -translate-y-1/2 z-10  p-2 shadow-md rounded-full hover:bg-green-900"
+          className="absolute hover:text-[#199b9d] text-white right-6 top-1/2  z-20  p-2 shadow-md rounded-full hover:bg-white bg-[#199b9d] "
         >
           <ChevronRight size={24} />
         </button>
@@ -86,22 +86,22 @@ const Sustainability = () => {
         {/* Scrollable Cards */}
         <div
           ref={scrollRef}
-          className="flex overflow-x-auto gap-6 px-10 py-4 scrollbar-hide [&::-webkit-scrollbar]:hidden"
+          className="flex justify-center lg:w-[87%] items-center overflow-x-auto gap-6 px-10 py-4 scrollbar-hide [&::-webkit-scrollbar]:hidden"
         >
           {data.map((item, index) => (
             <Link to="/sustainability" key={index}>
-              <div className="group w-[280px] border border-[#ffffff64] md:w-[300px] tertiary-bg white-text rounded-2xl shadow-md overflow-hidden flex-shrink-0 hover:shadow-xl transition duration-300">
+              <div className="group w-[280px] border border-[#ffffff64] transition-transform   hover:scale-105 md:w-[300px] primary-bg white-text rounded-2xl shadow-md overflow-hidden flex-shrink-0 hover:shadow-xl  duration-300 ">
                 {/* Image */}
                 <div className="h-50 w-full overflow-hidden">
                   <img
                     src={item.image}
                     alt={item.title}
-                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="w-full h-full object-cover transition-transform duration-500 "
                   />
                 </div>
 
                 {/* Content */}
-                <div className="p-2 px-4 flex flex-col justify-between h-[200px]">
+                <div className="p-2 px-4 hover:bg-[#199b9d] transition-transform duration-500 flex flex-col justify-between h-[200px]">
                   <div>
                     <h3 className="text-lg lg:text-2xl font-semibold mb-2">
                       {item.title}
@@ -113,11 +113,11 @@ const Sustainability = () => {
 
                   {/* Button */}
                   <div className="mt-4 mb-4 ">
-                    <button className="flex items-center text-sm lg:text-lg underline font-semibold hover:underline">
+                    <button className="flex items-center  text-sm lg:text-lg underline font-semibold hover:underline">
                       Read More
                       <ArrowUpRight
                         size={40}
-                        className="ml-1 primary-text accent-bg rounded-3xl p-2 "
+                        className="ml-1 text-[#1381c4] rotate-45 rounded-3xl p-2 "
                       />
                     </button>
                   </div>

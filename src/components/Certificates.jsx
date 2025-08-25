@@ -14,12 +14,12 @@ const Certificates = () => {
   const logos = [...certificates, ...certificates];
 
   return (
-    <section className="w-full py-10 secondary-bg ">
+    <section className="w-full lg:h- py-10 bg-[#1381c4] ">
       <h2 className="text-3xl white-text  mb-6 lg:mb-8 px-4 lg:px-[4rem] lg:text-5xl font-bold text-center">
         Certificates
       </h2>
 
-      <div className="relative secondary-bg border border-[#fff8] h-[15rem] flex items-center overflow-hidden">
+      <div className="relative bg-[#1381c4] border border-[#fff8] h-[15rem] flex items-center overflow-hidden">
         <div className="scroll-track flex space-x-20">
           {logos.map((logo, index) => (
             <div

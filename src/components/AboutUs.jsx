@@ -14,13 +14,13 @@ const AboutUs = () => {
   });
 
   return (
-    <section className="secondary-bg white-text py-20 px-6 lg:px-12">
+    <section className="primary-bg white-text py-10 px-6 lg:px-12">
       <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Left Content */}
-        <motion.div {...fadeInUp(0.1)} className="space-y-6 ">
+        <motion.div {...fadeInUp(0.1)} className="space-y-3 ">
           {/* Tag */}
-          <div className="flex items-center gap-2 text-brand-accent text-sm font-medium">
-            <Sparkles className="w-4 h-4" />
+          <div className=" items-center gap-2 mt-[-4px] primary-text text-lg font-medium block hover:text-green-900 transition ">
+            <Sparkles className="w-4 h-" />
             About Us
           </div>
 
@@ -29,13 +29,13 @@ const AboutUs = () => {
             You’re Not Alone, <br /> We’re Here.
           </h2>
 
-          {/* Years of Experience */}
+          {/* Years of Experience
           <div>
             <p className="uppercase text-sm text-gray-400">
               Years Of Experience
             </p>
             <h3 className="text-6xl font-bold text-brand-accent">17+</h3>
-          </div>
+          </div> */}
 
           {/* Description */}
           <div>

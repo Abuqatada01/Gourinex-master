@@ -1,20 +1,48 @@
 import React from "react";
 
-const IndustryCard = ({ icon: Icon, title, description }) => {
+const IndustryCard = ({
+  icon: Icon,
+  title,
+  description,
+  img,
+  iconColor = "white",
+}) => {
   return (
-    <div className="white-bg glass-div border-[0.25px] w-[22rem] lg:w-[25rem] h-[12rem] lg:h-[16rem] border-[#e9e9e984] rounded-2xl p-6 flex flex-col gap-2 shadow-md hover:shadow-lg transition">
-      {/* Icon */}
-      <div className="w-12 h-12 lg:h-16 lg:w-16 p-2 accent-bg flex items-center justify-center rounded-full ">
-        <Icon className="w-6 h-6 lg:h-12 lg:w-12 primary-text" />
+    <div className="relative w-[22rem] lg:w-[25rem] h-[14rem] lg:h-[15rem] rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition flex items-center justify-center text-center">
+      {/* Background Image with Blur */}
+      {img && (
+        <div
+          className="absolute inset-0 bg-cover bg-center filter blur-[3px] bg-black/5 scale-110"
+          style={{ backgroundImage: `url(${img})` }}
+        />
+      )}
+
+      {/* Dark Overlay for readability */}
+      <div className="absolute inset-0 bg-black/40" />
+
+      {/* Content */}
+      <div className="relative z-10 p-6 flex flex-col items-center justify-center gap-3">
+        {/* Icon */}
+        {Icon && (
+          <div className="w-12 h-12 lg:h-16 lg:w-16 p-2 border border-white flex items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
+            <Icon
+              className={`w-6 h-6 lg:h-10 lg:w-10`}
+              stroke="none"
+              fill={iconColor}
+            />
+          </div>
+        )}
+
+        {/* Title */}
+        <h3 className="text-2xl lg:text-3xl font-bold text-white drop-shadow-lg">
+          {title}
+        </h3>
+
+        {/* Description */}
+        <p className="text-md lg:text-lg text-gray-200 drop-shadow-md">
+          {description}
+        </p>
       </div>
-
-      {/* Title */}
-      <h3 className="text-xl lg:text-2xl font-semibold primary-text ">
-        {title}
-      </h3>
-
-      {/* Description */}
-      <p className="text-md lg:text-xl primary-text">{description}</p>
     </div>
   );
 };

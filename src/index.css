@@ -4,7 +4,7 @@
 html {
   scroll-behavior: smooth;
   /* color: #EFF3DF !important; */
-  background-color: #1f3624;
+  background-color: #ffffff;
 }
 
 ::-webkit-scrollbar {
@@ -102,43 +102,43 @@ html {
 } */
 
 .primary-bg {
-  background-color: #1f3624;
+  background-color: #ffff;
 }
 
 .primary-text {
-  color: #1f3624;
+  color: #1381c4;
 }
 
 .secondary-bg {
-  background-color: #2b4731;
+  background-color: #199b9d;
 }
 
 .secondary-text {
-  color: #2b4731;
+  color: #199b9d;
 }
 
 .tertiary-bg {
-  background-color: #35503a;
+  background-color: #199b9d;
 }
 
 .tertiary-text {
-  color: #35503a;
+  color: #199b9d;
 }
 
 .accent-bg {
-  background-color: #D9F82E;
+  background-color: #199b9d;
 }
 
 .accent-text {
-  color: #D9F82E;
+  color: #199b9d;
 }
 
 .white-bg {
-  background-color: #EFF3DF;
+  background-color: #ffff;
 }
 
 .white-text {
-  color: #EFF3DF;
+  color: #000000;
 }
 
 .gray-bg {

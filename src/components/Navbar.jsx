@@ -20,15 +20,29 @@ const Navbar = () => {
   const [showScroll, setShowScroll] = useState(false);
   const [mobileIndustryOpen, setMobileIndustryOpen] = useState(false);
   const [isIndustryOpen, setIsIndustryOpen] = useState(false);
+  const [scrollDir, setScrollDir] = useState("up");
+
   const links = ["About Us", "Industry", "Sustainability", "News & Events"];
 
-  // Scroll to top button
+  // Scroll tracking
   useEffect(() => {
-    const handleScroll = () => {
-      setShowScroll(window.scrollY > 200);
+    let lastScrollY = window.scrollY;
+
+    const updateScrollDir = () => {
+      const scrollY = window.scrollY;
+      if (scrollY > 200) setShowScroll(true);
+      else setShowScroll(false);
+
+      if (scrollY > lastScrollY && scrollY > 80) {
+        setScrollDir("down");
+      } else {
+        setScrollDir("up");
+      }
+      lastScrollY = scrollY > 0 ? scrollY : 0;
     };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+
+    window.addEventListener("scroll", updateScrollDir);
+    return () => window.removeEventListener("scroll", updateScrollDir);
   }, []);
 
   const scrollToTop = () => {
@@ -48,7 +62,12 @@ const Navbar = () => {
 
   return (
     <>
-      <nav className="w-full fixed top-0 text-[#EFF3DF] left-0 z-50 bg-[#1e3523]  shadow-md">
+      <motion.nav
+        initial={{ y: 0 }}
+        animate={{ y: scrollDir === "down" ? -100 : 0 }}
+        transition={{ duration: 0.4, ease: "easeInOut" }}
+        className="w-full fixed top-0 left-0 z-50 backdrop-blur-md tertiary-bg shadow-md"
+      >
         <div className="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
           <Link to="/">
             <h1 className="text-2xl lg:text-3xl font-bold text-[#EFF3DF]">
@@ -63,7 +82,7 @@ const Navbar = () => {
                 <div key={link} className="relative industry-dropdown">
                   <button
                     onClick={() => setIsIndustryOpen(!isIndustryOpen)}
-                    className="text-sm lg:text-lg font-semibold flex items-center gap-1 text-[#D9F82E] cursor-pointer hover:text-green-900 transition"
+                    className="text-sm lg:text-lg font-semibold flex items-center gap-1 text-white cursor-pointer hover:text-green-900 transition"
                   >
                     Industry{" "}
                     <ChevronDown
@@ -73,7 +92,7 @@ const Navbar = () => {
                     />
                   </button>
                   {isIndustryOpen && (
-                    <div className="absolute top-full left-0 mt-2 w-[28rem] bg-[#35503a] border border-[#ffffff7c] shadow-lg z-50 p-4 rounded flex gap-6">
+                    <div className="absolute top-full left-0 mt-2 w-[28rem] bg-[#35503a]/90 backdrop-blur-lg border border-[#ffffff33] shadow-lg z-50 p-4 rounded flex gap-6">
                       <ul className="space-y-2 text-sm lg:text-lg w-1/2">
                         {industryOptions.slice(0, 5).map((item) => (
                           <li key={item}>
@@ -122,14 +141,14 @@ const Navbar = () => {
             )}
             <Link
               to="/contact"
-              className="ml-4 px-5 py-1.5 bg-[#D9F82E] text-[#1e3523] rounded-full text-sm lg:text-lg font-bold hover:bg-white hover:text-green-900 border border-green-900 transition"
+              className="ml-4 px-5 py-1.5 bg-white text-black rounded-full text-sm lg:text-lg font-bold hover:bg-white hover:text-green-900  transition"
             >
               Contact us
             </Link>
           </div>
 
           {/* Mobile Menu Icon */}
-          <div className="md:hidden text-green-900">
+          <div className="md:hidden text-[#EFF3DF]">
             <Menu
               onClick={() => setOpen(true)}
               size={28}
@@ -138,7 +157,7 @@ const Navbar = () => {
           </div>
         </div>
 
-        {/* Mobile Slide Down Menu */}
+        {/* Mobile Menu */}
         <AnimatePresence>
           {open && (
             <motion.div
@@ -219,14 +238,14 @@ const Navbar = () => {
               <Link
                 to="/contact"
                 onClick={() => setOpen(false)}
-                className="mt-10 block w-full bg-green-900 text-white rounded-full py-3 font-semibold hover:bg-green-800 transition text-center"
+                className="mt-10 block w-full bg-[#1381c4] text-white rounded-full py-3 font-semibold hover:bg-green-800 transition text-center"
               >
                 Contact us
               </Link>
             </motion.div>
           )}
         </AnimatePresence>
-      </nav>
+      </motion.nav>
 
       {/* Scroll to Top Button */}
       {showScroll && (
