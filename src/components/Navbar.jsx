@@ -82,12 +82,12 @@ const Navbar = () => {
         initial={{ y: 0 }}
         animate={{ y: scrollDir === "down" ? -100 : 0 }}
         transition={{ duration: 0.4, ease: "easeInOut" }}
-        className="w-full fixed top-0 left-0 z-50 border-b-[0.5px] border-white bg-[#c7e0f044] backdrop-blur-lg "
+        className="w-full fixed top-0 left-0 z-50 border-b-[0.5px] border-white bg-[#ffffffbe] backdrop-blur-lg "
       >
         <div className="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
           <Link to="/" className="flex items-center gap-2">
             <img
-              src="/gourinexlogo2.png" // <-- replace with your logo path
+              src="/logo-01.png" // <-- replace with your logo path
               alt="Gourinex Logo"
               className="w-20 h-auto object-contain"
             />

@@ -114,14 +114,13 @@ const carouselData = sustainabilitySections.map((section) => ({
   image: "/green_power.jpg", // Using the same image for all for consistency
 }));
 
-// Scrollable topic cards component
 const ScrollableRow = ({ topics, onCardClick }) => (
-  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-4">
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 mt-4">
     {topics.map((topic, i) => (
       <div
         key={i}
         onClick={() => onCardClick(topic)}
-        className="bg-[#F5F8F6] rounded-lg border shadow-md border-green-900 p-4 cursor-pointer transition-transform duration-200 hover:shadow-xl hover:scale-[1.02]"
+        className="bg-[#F5F8F6] rounded-lg border shadow-md border-green-900 p-3 cursor-pointer transition-transform duration-200 hover:shadow-xl hover:scale-[1.02]"
       >
         <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-800 mb-2">
           {topic.title}
@@ -170,11 +169,11 @@ const Sustainability = () => {
   };
 
   return (
-    <div className="bg-gray-100 min-h-screen font-sans text-gray-800">
+    <div className="bg-white min-h-screen font-sans text-gray-800">
       {/* Carousel Section */}
 
       {/* Banner */}
-      <section className="relative h-[50vh] flex items-center justify-center text-white overflow-hidden">
+      <section className="relative h-[50vh]  flex items-center justify-center text-white overflow-hidden">
         <img
           src="/gourinexbanner.jpg"
           alt="Sustainability banner"
@@ -202,7 +201,7 @@ const Sustainability = () => {
       </section>
 
       {/* Main Sections */}
-      <div className="container w-full  mx-auto px-2 lg:px-8 py-8 md:py-12 space-y-6 md:space-y-8">
+      <div className="max-w-[1200px] w-full mx-auto px-4 sm:px-6 md:px-8 py-4 md:py-12 space-y-6 md:space-y-8">
         {sustainabilitySections.map((section, index) => (
           <motion.div
             id={section.link}
@@ -211,16 +210,16 @@ const Sustainability = () => {
             whileInView="show"
             viewport={{ once: true, amount: 0.1 }}
             key={index}
-            className="w-full rounded-lg p-4 sm:p-6 lg:p-8  "
+            className="w-full rounded-lg p-2 sm:p-4 md:p-6"
           >
             <div
-              className={`flex flex-col md:flex-row justify-center items-center gap-6 ${
+              className={`flex flex-col w-full md:flex-row justify-center items-center gap-4 md:gap-6 ${
                 index % 2 === 1 ? "md:flex-row-reverse" : ""
               }`}
             >
               <img
                 src="/green_power.jpg"
-                className="w-full md:w-2/6 max-w-md rounded-lg shadow-md"
+                className="w-full md:w-2/6 rounded-lg shadow-md object-cover"
                 alt={section.title}
               />
               <div className="w-full md:w-3/5">
