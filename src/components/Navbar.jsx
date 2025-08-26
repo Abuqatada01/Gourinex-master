@@ -1,18 +1,34 @@
 import React, { useState, useEffect } from "react";
-import { Menu, X, ArrowUp, ChevronDown } from "lucide-react";
+import {
+  Menu,
+  X,
+  ArrowUp,
+  ChevronDown,
+  Factory,
+  Droplet,
+  Leaf,
+  Pill,
+  ShoppingCart,
+  FlaskConical,
+  GlassWater,
+  Box,
+  CarFront,
+  PaintBucket,
+  School2Icon,
+} from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "react-router-dom";
 
 const industryOptions = [
-  "Textile, Pretreatment & Finishing",
-  "Detergent & Cleaning Chemicals",
-  "Agrochemical Formulation Aids",
-  "Personal Care & Cosmetic Bases",
-  "Industrial & Institutional Cleaning (I&I)",
-  "Paints, Inks & Coatings",
-  "Water Treatment",
-  "Oilfield & Lubricant Additives",
-  "Leather, Paper & Pulp",
+  { title: "Textile, Pretreatment & Finishing", icon: Factory },
+  { title: "Detergent & Cleaning Chemicals", icon: Droplet },
+  { title: "Agrochemical Formulation Aids", icon: Leaf },
+  { title: "Personal Care & Cosmetic Bases", icon: Pill },
+  { title: "Industrial & Institutional Cleaning ", icon: School2Icon },
+  { title: "Paints, Inks & Coatings", icon: PaintBucket },
+  { title: "Water Treatment", icon: GlassWater },
+  { title: "Oilfield & Lubricant Additives", icon: CarFront },
+  { title: "Leather, Paper & Pulp", icon: Box },
 ];
 
 const Navbar = () => {
@@ -75,9 +91,9 @@ const Navbar = () => {
               alt="Gourinex Logo"
               className="w-20 h-auto object-contain"
             />
-            <h1 className="text-2xl border-l-[1px] pl-2 lg:text-3xl font-bold text-[#1381c4]">
+            {/* <h1 className="text-2xl  pl-2 lg:text-3xl font-bold text-[#1381c4]">
               Gourinex
-            </h1>{" "}
+            </h1>{" "} */}
             <hr className="text-red text-xl bg-amber-600 rotate-90 " />
           </Link>
 
@@ -88,7 +104,7 @@ const Navbar = () => {
                 <div key={link} className="relative industry-dropdown">
                   <button
                     onClick={() => setIsIndustryOpen(!isIndustryOpen)}
-                    className="text-sm lg:text-lg font-semibold flex items-center gap-1 text-[#1381c4] cursor-pointer hover:text-blue-900 transition"
+                    className="text-sm lg:text-lg font-semibold text-black flex items-center gap-1 hover:text-[#1381c4] cursor-pointer transition"
                   >
                     Industry{" "}
                     <ChevronDown
@@ -97,37 +113,44 @@ const Navbar = () => {
                       }`}
                     />
                   </button>
+
                   {isIndustryOpen && (
-                    <div className="absolute top-full left-0 mt-2 w-[28rem] bg-[#1381c4]/90 backdrop-blur-[2rem] border border-[#ffffff33]  z-50 p-4 rounded-lg flex gap-6">
-                      <ul className="space-y-2 text-sm lg:text-lg w-1/2">
-                        {industryOptions.slice(0, 5).map((item) => (
-                          <li key={item}>
-                            <Link
-                              to={`/industry/${item
-                                .toLowerCase()
-                                .replace(/[^a-z0-9]+/g, "-")}`}
-                              className="block hover:text-blue-900 transition px-2 py-1"
-                              onClick={() => setIsIndustryOpen(false)}
-                            >
-                              {item}
-                            </Link>
-                          </li>
-                        ))}
+                    <div className="absolute top-full -left-[6rem] mt-2 w-[35rem] lg:w-[45rem] bg-white backdrop-blur-[2rem] border border-[#ffffff33] z-50 p-4 rounded-lg flex gap-6">
+                      <ul className="space-y-2 text-sm  lg:text-xl w-1/2">
+                        {industryOptions
+                          .slice(0, 5)
+                          .map(({ title, icon: Icon }) => (
+                            <li key={title} className="p-0 hover:text-white">
+                              <Link
+                                to={`/industry/${title
+                                  .toLowerCase()
+                                  .replace(/[^a-z0-9]+/g, "-")}`}
+                                className="group flex items-center gap-2 border-[1.5px] text-black hover:bg-[#199b9d] rounded-lg text-md lg:text-lg p-2 hover:text-white transition"
+                                onClick={() => setIsIndustryOpen(false)}
+                              >
+                                <Icon className="w-4 h-4 text-[#199b9d] group-hover:text-white group-hover:fill-white" />
+                                {title}
+                              </Link>
+                            </li>
+                          ))}
                       </ul>
                       <ul className="space-y-2 text-sm lg:text-lg w-1/2">
-                        {industryOptions.slice(5).map((item) => (
-                          <li key={item}>
-                            <Link
-                              to={`/industry/${item
-                                .toLowerCase()
-                                .replace(/[^a-z0-9]+/g, "-")}`}
-                              className="block hover:text-blue-900 transition px-2 py-1"
-                              onClick={() => setIsIndustryOpen(false)}
-                            >
-                              {item}
-                            </Link>
-                          </li>
-                        ))}
+                        {industryOptions
+                          .slice(5)
+                          .map(({ title, icon: Icon }) => (
+                            <li key={title} className="p-0">
+                              <Link
+                                to={`/industry/${title
+                                  .toLowerCase()
+                                  .replace(/[^a-z0-9]+/g, "-")}`}
+                                className="group flex items-center gap-2 border-[1.5px] text-black hover:bg-[#199b9d] rounded-lg text-md lg:text-lg p-2 hover:text-white transition"
+                                onClick={() => setIsIndustryOpen(false)}
+                              >
+                                <Icon className="w-4 h-4 text-[#199b9d] group-hover:text-white group-hover:fill-white" />
+                                {title}
+                              </Link>
+                            </li>
+                          ))}
                       </ul>
                     </div>
                   )}

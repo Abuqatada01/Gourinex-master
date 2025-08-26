@@ -1,9 +1,9 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useState, useRef } from "react";
 import { motion } from "framer-motion";
-import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { fadeIn } from "../Reactbits/motion";
 import PerformanceIndicators from "../components/PerformanceIndicators";
 import ImpactStatement from "../components/ImpactStatement";
+import { ChevronLeft, ChevronRight, ArrowUpRight } from "lucide-react";
 
 // Example subtopics for "Environment"
 const sustainabilitySections = [
@@ -11,45 +11,48 @@ const sustainabilitySections = [
     title: "Environment",
     TagLine: "Preserving nature through sustainable practices.",
     description:
-      "At Gourinex, sustainability is at the heart of everything we do...",
+      "At Gourinex, sustainability is at the heart of everything we do. Our initiatives focus on conserving natural resources, reducing emissions, and promoting environmental stewardship across all operations.",
+    link: "environment",
     topics: [
       {
         title: "Water Utilisation",
         short: "25% of treated water reused for cleaning operations",
-        long: "Forests are vast natural environments characterized by dense vegetation consisting primarily of trees. They are essential for maintaining global biodiversity, providing habitat for countless species, and serving as carbon sinks. Different types of forests exist, including mangrove forests, boreal forests, temperate forests, and tropical rainforests.",
+        long: "We maximize water efficiency by recycling treated water in cleaning operations, significantly reducing freshwater consumption while maintaining production standards.",
       },
       {
         title: "Emission Reduction",
-        short: " Use of low carbon diesel to cut co2 emission 50% by 2027.",
-        long: "This topic explores the social, technological, and institutional factors that influence human society. It includes aspects like history, language, beliefs, and economic systems, and how they interact with our environmental practices.",
+        short: "Use of low carbon diesel to cut CO2 emissions by 50% by 2027",
+        long: "Through adopting cleaner fuels, optimizing energy use, and investing in green technologies, we aim to halve CO2 emissions by 2027.",
       },
       {
         title: "Waste Management",
         short:
           "Waste generation reduced by 35% through optimized processing and RM efficiency initiatives",
-        long: "This section focuses on the non-living components of the environment, such as land, water, and air. We detail our efforts to manage and protect these resources, including land-use policies, water conservation, and air quality initiatives.",
+        long: "We implement circular waste strategies, minimizing landfill use and maximizing recycling and reuse of materials throughout our operations.",
       },
     ],
   },
   {
     title: "Health, Safety & Product",
     TagLine: "Ensuring well-being and responsible products.",
-    description: "Our commitment to health and safety extends to every part .",
+    description:
+      "Our commitment to health and safety extends to every part of our production and employee environment, ensuring both people and products are protected.",
+    link: "health",
     topics: [
       {
         title: "Occupational Health & Safety",
-        short: "Details about workplace safety...",
-        long: "This topic covers the measures and practices in place to protect the well-being of employees, contractors, and visitors. It includes hazard identification, risk assessment, and the implementation of controls to prevent injuries, illnesses, and other incidents.",
+        short: "Details about workplace safety",
+        long: "We prioritize safe working conditions, continuous training, and proactive risk management to protect employees.",
       },
       {
         title: "Product Safety & Quality",
-        short: "Details about product safety...",
-        long: "This section outlines our dedication to producing goods that are not only high-quality but also safe for consumer use. This includes complying with all relevant laws and regulations, performing rigorous testing, and providing clear instructions and warnings to consumers.",
+        short: "Details about product safety",
+        long: "Rigorous quality checks and safety protocols guarantee products meet the highest standards.",
       },
       {
         title: "Employee Wellness Programs",
-        short: "Details about employee wellness initiatives...",
-        long: "Beyond physical safety, we promote holistic employee wellness through programs that support mental health, physical fitness, and work-life balance. We believe a healthy workforce is a productive workforce.",
+        short: "Details about employee wellness initiatives",
+        long: "Holistic programs support mental, physical, and social well-being for a healthy workforce.",
       },
     ],
   },
@@ -57,22 +60,23 @@ const sustainabilitySections = [
     title: "Compliance & Quality Framework",
     TagLine: "Adhering to standards, regulations, and best practices.",
     description:
-      "Our compliance and quality framework is the backbone of our operations.",
+      "Our compliance and quality framework is the backbone of our operations, ensuring consistency, legal adherence, and ethical practices.",
+    link: "compliance-quality-framework",
     topics: [
       {
         title: "Regulatory Compliance",
-        short: "Details about legal and regulatory adherence...",
-        long: "This topic details our process for identifying, understanding, and complying with all applicable laws, regulations, and standards in the regions where we operate. It's a critical component for avoiding legal issues and penalties.",
+        short: "Legal and regulatory adherence",
+        long: "We continuously monitor and comply with regional and international regulations to mitigate risks.",
       },
       {
         title: "Quality Management Systems",
-        short: "Details about our quality control processes...",
-        long: "This section explains our commitment to a robust quality management system. This includes processes for product design, manufacturing, and delivery, all aimed at ensuring consistent quality and customer satisfaction.",
+        short: "Quality control processes",
+        long: "Systematic quality protocols maintain high standards across production and delivery.",
       },
       {
         title: "Supply Chain Audits",
-        short: "Details about auditing our supply chain...",
-        long: "To ensure our partners meet the same high standards, we conduct regular audits of our supply chain. This helps us confirm compliance with ethical labor practices, environmental standards, and quality requirements.",
+        short: "Auditing our supply chain",
+        long: "Regular audits ensure partners meet ethical, quality, and environmental standards.",
       },
     ],
   },
@@ -80,82 +84,101 @@ const sustainabilitySections = [
     title: "Code of Conduct & Ethics",
     TagLine: "Guiding principles for integrity and responsibility.",
     description:
-      "Our Code of Conduct and Ethics provides a clear set of principles that guide .",
+      "Our Code of Conduct and Ethics provides clear principles guiding transparent and ethical operations in every aspect of our business.",
+    link: "code-of-conduct-ethics",
     topics: [
       {
         title: "Ethical Business Practices",
-        short: "Details about our ethical principles...",
-        long: "This covers our stance on issues like conflicts of interest, anti-corruption, and fair competition. It ensures that all business dealings are conducted with the highest level of integrity.",
+        short: "Principles of integrity",
+        long: "All business dealings are conducted with honesty, fairness, and anti-corruption measures.",
       },
       {
         title: "Workplace Behavior",
-        short: "Details about expected employee behavior...",
-        long: "This section outlines our expectations for how employees should treat each other, including policies on diversity, inclusion, anti-harassment, and respect. It's crucial for fostering a positive and productive work environment.",
+        short: "Expected employee behavior",
+        long: "Policies foster diversity, inclusion, respect, and a positive working environment.",
       },
       {
         title: "Anti-Corruption & Bribery",
-        short: "Details on our anti-corruption policies...",
-        long: "We have a zero-tolerance policy for all forms of corruption and bribery. This topic details our guidelines for gifts, hospitality, and interactions with government officials, ensuring all our actions are transparent and ethical.",
+        short: "Zero-tolerance policy",
+        long: "Strict guidelines prevent bribery and corruption, ensuring transparency in all actions.",
       },
     ],
   },
 ];
 
-// Popup Modal Component
+// Carousel data derived from sustainabilitySections
+const carouselData = sustainabilitySections.map((section) => ({
+  title: section.title,
+  description: section.TagLine,
+  link: section.link,
+  image: "/green_power.jpg", // Using the same image for all for consistency
+}));
 
-const ScrollableRow = ({ topics, onCardClick }) => {
+// Scrollable topic cards component
+const ScrollableRow = ({ topics, onCardClick }) => (
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-4">
+    {topics.map((topic, i) => (
+      <div
+        key={i}
+        onClick={() => onCardClick(topic)}
+        className="bg-[#F5F8F6] rounded-lg border shadow-md border-green-900 p-4 cursor-pointer transition-transform duration-200 hover:shadow-xl hover:scale-[1.02]"
+      >
+        <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-800 mb-2">
+          {topic.title}
+        </h3>
+        <p className="text-sm sm:text-base text-gray-600">{topic.short}</p>
+      </div>
+    ))}
+  </div>
+);
+
+const Sustainability = () => {
+  const [selectedTopic, setSelectedTopic] = useState(null);
   const scrollRef = useRef(null);
 
-  const scroll = (direction) => {
+  useEffect(() => {
+    // Check if URL has a hash and scroll to that section
+    if (window.location.hash) {
+      const id = window.location.hash.replace("#", "");
+      const element = document.getElementById(id);
+      if (element) {
+        setTimeout(() => {
+          element.scrollIntoView({ behavior: "smooth", block: "start" });
+        }, 300);
+      }
+    } else {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+  }, []);
+
+  const scroll = (dir) => {
     if (scrollRef.current) {
-      const scrollAmount = 100;
       scrollRef.current.scrollBy({
-        left: direction === "left" ? -scrollAmount : scrollAmount,
+        left: dir === "left" ? -300 : 300,
         behavior: "smooth",
       });
     }
   };
 
-  return (
-    <div className="relative group">
-      {/* Cards */}
-      <div
-        ref={scrollRef}
-        className="flex gap-4 overflow-x-auto scrollbar-hide mt-4 scroll-smooth snap-x snap-mandatory px-2 -mx-2"
-      >
-        {topics.map((topic, i) => (
-          <div
-            key={i}
-            className="w-48 sm:w-40 flex-shrink-0 bg-[#F5F8F6] rounded-lg border shadow-lg border-green-900 snap-start p-3 cursor-pointer transform transition-all duration-200 hover:shadow-xl"
-          >
-            <h3 className="text-sm sm:text-md lg:text-lg font-semibold text-gray-800 mb-2">
-              {topic.title}
-            </h3>
-            <p className="text-xs sm:text-sm lg:text-md text-gray-600">
-              {topic.short}
-            </p>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-};
-
-const Sustainability = () => {
-  const [selectedTopic, setSelectedTopic] = useState(null);
-
-  useEffect(() => {
-    window.scrollTo({ top: 0, behavior: "smooth" });
-  }, []);
+  const scrollToSection = (sectionId) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      // Update URL hash
+      window.history.pushState(null, null, `#${sectionId}`);
+      element.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  };
 
   return (
     <div className="bg-gray-100 min-h-screen font-sans text-gray-800">
-      {/* Header */}
-      <section className="relative h-[40vh] sm:h-[50vh] md:h-[60vh] flex items-center justify-center text-white overflow-hidden">
+      {/* Carousel Section */}
+
+      {/* Banner */}
+      <section className="relative h-[50vh] flex items-center justify-center text-white overflow-hidden">
         <img
           src="/gourinexbanner.jpg"
           alt="Sustainability banner"
-          className="absolute inset-0 mt-5 lg:mt-[5rem] md:mt-[5rem] w-full h-full object-cover"
+          className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/60"></div>
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
@@ -163,7 +186,7 @@ const Sustainability = () => {
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-white text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-2 tracking-tight"
+            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-2 tracking-tight"
           >
             Our Sustainability Commitment
           </motion.h2>
@@ -178,18 +201,23 @@ const Sustainability = () => {
         </div>
       </section>
 
-      {/* Sections */}
-      <div className="container w-full mx-auto px-2 lg:px-8 py-8 md:py-8 space-y-6 md:space-y-6">
+      {/* Main Sections */}
+      <div className="container w-full  mx-auto px-2 lg:px-8 py-8 md:py-12 space-y-6 md:space-y-8">
         {sustainabilitySections.map((section, index) => (
           <motion.div
+            id={section.link}
             variants={fadeIn("up", "spring", 0.1, 0.2)}
             initial="hidden"
             whileInView="show"
             viewport={{ once: true, amount: 0.1 }}
             key={index}
-            className="bg-[#F5F8F6] w-full rounded-lg shadow-sm p-4 sm:p-6 lg:p-8 border border-gray-200"
+            className="w-full rounded-lg p-4 sm:p-6 lg:p-8  "
           >
-            <div className="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-6">
+            <div
+              className={`flex flex-col md:flex-row justify-center items-center gap-6 ${
+                index % 2 === 1 ? "md:flex-row-reverse" : ""
+              }`}
+            >
               <img
                 src="/green_power.jpg"
                 className="w-full md:w-2/6 max-w-md rounded-lg shadow-md"
@@ -202,7 +230,6 @@ const Sustainability = () => {
                 <p className="text-gray-500 text-sm sm:text-base md:text-lg mt-1 italic">
                   {section.TagLine}
                 </p>
-
                 <p className="text-gray-600 text-sm sm:text-base md:text-lg leading-relaxed mt-2">
                   {section.description}
                 </p>
@@ -217,6 +244,7 @@ const Sustainability = () => {
         ))}
       </div>
 
+      {/* Performance & Impact Components */}
       <PerformanceIndicators />
       <ImpactStatement />
     </div>
