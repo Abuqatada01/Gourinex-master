@@ -7,7 +7,13 @@ import {
   ChevronLeft,
   ChevronRight,
 } from "lucide-react";
-
+import { Target, Globe, Award, Lightbulb, Shield } from "lucide-react";
+import {
+  fadeIn,
+  staggerContainer,
+  textVariant,
+  zoomIn,
+} from "../Reactbits/motion";
 const FadeInWhenVisible = ({ children, delay = 0 }) => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true });
@@ -72,19 +78,19 @@ const AboutUs = () => {
       title: "Integrity",
       desc: "We conduct our business with transparency and honesty, upholding the highest ethical standards in every transaction and partnership.",
       icon: <ShieldCheck className="w-10 h-10 mb-4" />,
-      color: "bg-[#1381c4] text-white",
+      color: "bg-blue-100 text-blue-800",
     },
     {
       title: "Customer Centricity",
       desc: "Our customers are at the heart of everything we do. We deliver tailored chemical solutions that solve real challenges across various industrial sectors.",
       icon: <Users className="w-10 h-10 mb-4" />,
-      color: "bg-[#199b9d] text-white",
+      color: "bg-green-100 text-green-800",
     },
     {
       title: "Quality Assurance",
       desc: "Every batch is rigorously tested and validated to deliver consistency, performance, and safety that exceeds industry standards.",
       icon: <ThumbsUp className="w-10 h-10 mb-4" />,
-      color: "bg-gray-400 text-white",
+      color: " bg-amber-100 text-amber-800 border-amber-300",
     },
   ];
 
@@ -111,26 +117,24 @@ const AboutUs = () => {
     <section className="font-birdman bg-white text-black">
       {/* Top Banner */}
       <FadeInWhenVisible>
-        <div className="relative h-[60vh] mt-5 lg:mt-[5.5rem] w-full">
-          <div
-            className="absolute inset-0 bg-cover bg-center"
-            style={{
-              backgroundImage: "url('/gourinexbanner.jpg')",
-            }}
+        <section className="relative h-[70vh] overflow-hidden">
+          <img
+            src="/gourinexbanner.jpg"
+            alt="Sustainability banner"
+            className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-black opacity-50"></div>
-          <div className="absolute inset-0 flex items-center justify-center text-center">
-            <div className="px-4">
-              <h1 className="text-4xl md:text-5xl uppercase font-bold text-white mb-4">
-                Contact Ultima Speciality Chemicals
-              </h1>
-              <p className="text-xl text-white max-w-2xl mx-auto">
-                Get in touch with our team for any inquiries about our specialty
-                chemical solutions
-              </p>
-            </div>
+          <div className="absolute inset-0 bg-black/60"></div>
+          <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
+            <motion.h2
+              variants={fadeIn("up", "tween", 0.1, 0.4)}
+              initial="hidden"
+              animate="show"
+              className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+            >
+              About Us
+            </motion.h2>
           </div>
-        </div>
+        </section>
       </FadeInWhenVisible>
 
       {/* Intro */}
@@ -150,54 +154,51 @@ const AboutUs = () => {
       </FadeInWhenVisible>
 
       {/* Mission & Vision */}
-      <section className="w-full py-16 px-6 lg:px-20">
-        <div className="mb-10 text-center lg:text-left">
-          <p className="italic text-xl lg:text-2xl text-gray-600">
+      <section className="w-full py-16 px-6 lg:px-20 bg-gray-50">
+        <div className="mb-12 text-center lg:text-left">
+          <p className="italic text-lg lg:text-xl text-gray-500">
             (01 Mission & Values)
           </p>
-          <h2 className="text-4xl lg:text-6xl font-bold mt-2 text-[#1381c4]">
+          <h2 className="text-4xl lg:text-6xl font-extrabold mt-2 bg-clip-text text-transparent bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7]">
             Creative power for good.
           </h2>
-          <hr className="mt-6 border-gray-300" />
+          <hr className="mt-6 border-gray-300 w-24 mx-auto lg:mx-0" />
         </div>
-        <div className="grid md:grid-cols-2 gap-8 items-center max-w-6xl mx-auto">
-          <div>
-            <img
-              src={slides[current].img}
-              alt={slides[current].title}
-              className="w-full rounded-lg shadow-lg object-cover"
-            />
-          </div>
-          <div>
-            <h3 className="text-3xl lg:text-5xl uppercase font-bold mb-4 text-[#199b9d]">
-              {slides[current].title}.
-            </h3>
-            <p className="text-lg lg:text-xl leading-relaxed text-gray-700">
-              {slides[current].desc}
-            </p>
-          </div>
-        </div>
-        <div className="flex justify-end items-center gap-3 mt-6 pr-4">
-          <button
-            onClick={prevSlide}
-            className="p-2 bg-gray-200 rounded-full hover:bg-gray-300 transition"
-          >
-            <ChevronLeft className="w-5 h-5 text-[#1381c4]" />
-          </button>
-          <button
-            onClick={nextSlide}
-            className="p-2 bg-[#199b9d] rounded-full hover:bg-[#1381c4] transition text-white"
-          >
-            <ChevronRight className="w-5 h-5" />
-          </button>
+
+        <div className="grid md:grid-cols-2 gap-10 max-w-7xl mx-auto">
+          {slides.map((slide, i) => (
+            <div
+              key={i}
+              className="flex flex-col lg:w-[100%] md:flex-row bg-white rounded-2xl shadow-lg overflow-hidden transform transition hover:-translate-y-1 hover:shadow-2xl"
+            >
+              <div className="relative md:w-1/2 h-64 md:h-auto">
+                <img
+                  src={slide.img}
+                  alt={slide.title}
+                  className="w-full h-full object-cover"
+                />
+                {/* Subtle gradient overlay for better text readability */}
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+              </div>
+              <div className="p-8 md:w-1/2 flex flex-col justify-center">
+                <h3 className="text-3xl lg:text-4xl font-bold mb-4 text-[#199b9d]">
+                  {slide.title}
+                </h3>
+                <p className="text-lg lg:text-xl text-gray-700 leading-relaxed">
+                  {slide.desc}
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
       {/* Core Values */}
+
       <FadeInWhenVisible>
-        <div className="bg-gray-100 py-12">
+        <div className="py-12 bg-gradient-to-br from-blue-50 via-teal-50 to-pink-50">
           <div className="max-w-6xl mx-auto px-4 text-center">
-            <h2 className="text-3xl lg:text-5xl uppercase font-bold text-[#1381c4] mb-10">
+            <h2 className="text-3xl lg:text-5xl uppercase font-bold bg-clip-text text-transparent bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7] mb-10">
               Core Values
             </h2>
             <div className="max-w-4xl mx-auto text-center px-4 py-8">
@@ -211,11 +212,11 @@ const AboutUs = () => {
               {values.map((val, i) => (
                 <div
                   key={i}
-                  className={`${val.color} rounded-lg p-6 flex flex-col items-center justify-center shadow-md`}
+                  className={`rounded-lg p-6 flex flex-col items-center justify-center shadow-lg transform transition hover:scale-105 ${val.color}`}
                 >
                   {val.icon}
                   <h3 className="text-xl font-bold mb-2">{val.title}</h3>
-                  <p className="text-sm text-white">{val.desc}</p>
+                  <p className="text-sm">{val.desc}</p>
                 </div>
               ))}
             </div>
@@ -224,68 +225,75 @@ const AboutUs = () => {
       </FadeInWhenVisible>
 
       {/* Why Us */}
-      <FadeInWhenVisible>
-        <div className="max-w-6xl mx-auto px-4 py-12">
-          <h3 className="text-center text-2xl lg:text-5xl uppercase font-bold text-[#1381c4]">
-            Why Gourinex?
-          </h3>
-          <div className="max-w-4xl mx-auto text-center px-4 py-8">
-            <p className="text-lg lg:text-xl text-gray-700">
-              Delivering Trust. Backed by Science. At Gourinex Industries, we go
-              beyond chemistry — we build value through performance,
-              partnerships, and purpose.
-            </p>
-          </div>
-          <div className="grid md:grid-cols-3 gap-6">
-            <div className="md:col-span-2 grid grid-rows-2 gap-6">
-              {[
-                {
-                  title: "State of the Art",
-                  desc: "Our plants and formulation units are equipped with modern automation systems and in-house testing labs, ensuring high throughput with uncompromised quality.",
-                },
-                {
-                  title: "Partner-Oriented",
-                  desc: "We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier — we’re your long-term ally.",
-                },
-                {
-                  title: "Agile & Customizable Solutions",
-                  desc: "Our modular manufacturing and robust R&D allow us to quickly adapt to diverse market needs — from textile pretreatment agents to agrochemical emulsifiers and cosmetic bases.",
-                },
-              ].map((item, i) => (
-                <FadeInWhenVisible key={i} delay={i * 0.05}>
-                  <div className="bg-gray-50 border border-gray-100 text-black p-6 rounded-lg shadow-sm h-full">
-                    <h4 className="font-semibold text-2xl mb-2 text-[#199b9d]">
-                      {item.title}
-                    </h4>
-                    <p className="text-lg">{item.desc}</p>
-                  </div>
-                </FadeInWhenVisible>
-              ))}
-            </div>
-            <div className="flex flex-col gap-6 md:row-span-2">
-              {[
-                {
-                  title: "Deep Technical",
-                  desc: "Backed by years of experience and strong industry references, we bring expert process chemistry, scale-up capability, and market-relevant formulations to the table.",
-                },
-                {
-                  title: "Responsible",
-                  desc: "We operate with a long-term environmental vision, investing in eco-friendly technologies such as: Reducing CO₂ Emission, Effluent recycling, Green Chemistry, ISO-compliant practices.",
-                },
-              ].map((item, i) => (
-                <FadeInWhenVisible key={i} delay={i * 0.05}>
-                  <div className="bg-gray-50 border border-gray-100 text-black p-6 rounded-lg shadow-sm h-full">
-                    <h4 className="font-semibold text-2xl mb-2 text-[#199b9d]">
-                      {item.title}
-                    </h4>
-                    <p className="text-lg">{item.desc}</p>
-                  </div>
-                </FadeInWhenVisible>
-              ))}
-            </div>
-          </div>
+      <motion.div
+        variants={fadeIn("up", "spring", 0.4, 0.8)}
+        className="mb-24 px-8"
+      >
+        <h3 className="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+          Why Choose Gourinex?
+        </h3>
+        <p className="text-center text-gray-700 max-w-3xl mx-auto mb-12 text-lg">
+          We stand as more than just a chemical company. Our relentless pursuit
+          of excellence, commitment to innovation, and unwavering dedication to
+          client success set us apart.
+        </p>
+
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          {[
+            {
+              title: "Collaborative Approach",
+              desc: "We work closely with clients to tailor chemical solutions to their specific needs and goals.",
+              icon: <Users size={28} />,
+              bg: "from-blue-400 to-blue-600",
+            },
+            {
+              title: "Scientific Expertise",
+              desc: "Our team brings extensive experience to offer innovative, scientifically sound solutions.",
+              icon: <Lightbulb size={28} />,
+              bg: "from-teal-400 to-teal-600",
+            },
+            {
+              title: "Custom Solutions",
+              desc: "We deliver bespoke chemical solutions that precisely meet your technical requirements.",
+              icon: <Target size={28} />,
+              bg: "from-purple-400 to-purple-600",
+            },
+            {
+              title: "Global Perspective",
+              desc: "We leverage international resources to meet your supply chain and development goals.",
+              icon: <Globe size={28} />,
+              bg: "from-amber-400 to-amber-600",
+            },
+            {
+              title: "Quality Assurance",
+              desc: "We adhere to the highest standards in sourcing, production, and delivery.",
+              icon: <Shield size={28} />,
+              bg: "from-red-400 to-red-600",
+            },
+            {
+              title: "Your Success",
+              desc: "We measure our success by the value and growth we help you achieve.",
+              icon: <Award size={28} />,
+              bg: "from-indigo-400 to-indigo-600",
+            },
+          ].map((item, index) => (
+            <motion.div
+              key={index}
+              variants={fadeIn("up", "spring", index * 0.1, 0.8)}
+              whileHover={{ scale: 1.05 }}
+              className={`p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 bg-gradient-to-br ${item.bg} text-white`}
+            >
+              <div className="flex items-center mb-4">
+                <div className="p-3 rounded-lg bg-white/20 flex items-center justify-center mr-4">
+                  {item.icon}
+                </div>
+                <h4 className="text-xl font-bold">{item.title}</h4>
+              </div>
+              <p className="text-white/90">{item.desc}</p>
+            </motion.div>
+          ))}
         </div>
-      </FadeInWhenVisible>
+      </motion.div>
 
       {/* Number Counters */}
       <div className="bg-gray-100 text-black py-12">

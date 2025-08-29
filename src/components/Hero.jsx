@@ -4,21 +4,21 @@ import { motion, AnimatePresence } from "framer-motion";
 const slides = [
   {
     id: 1,
-    video: "/green_power.jpg",
+    video: "/hero2.jpg",
     title: "A High-Performing Team Co-Creating a World-Class Company",
     desc: "Our talent strategy has been formulated specifically with the aim of being a net talent exporter.",
     cta: "Catalogue",
   },
   {
     id: 2,
-    video: "/gourinexbanner.jpg",
+    video: "/sustain-hero.jpg",
     title: "Driving Sustainability & Growth",
     desc: "We build eco-conscious, future-ready solutions for industries worldwide.",
     cta: "Catalogue",
   },
   {
     id: 3,
-    video: "/green_power.jpg",
+    video: "/hero2.jpg",
     title: "Innovation at Every Step",
     desc: "From R&D to delivery, we bring cutting-edge solutions to global industries.",
     cta: "Catalogue",
@@ -46,7 +46,7 @@ const Hero = () => {
           muted
           loop
           playsInline
-          className="absolute inset-0 w-full h-full object-cover"
+          className="absolute inset-0 w-full mt-4 lg:mt-6 h-full object-cover"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -67,14 +67,14 @@ const Hero = () => {
           transition={{ duration: 0.8 }}
           className="max-w-2xl space-y-6 text-white"
         >
-          <h1 className="text-3xl md:text-5xl uppercase font-bold leading-tight">
+          <h1 className="text-3xl md:text-5xl lg:text-6xl capitalize font-bold leading-tight">
             {slides[current].title}
           </h1>
-          <p className="text-lg">{slides[current].desc}</p>
+          <p className="text-lg lg:text-2xl">{slides[current].desc}</p>
 
           <a
             href="#"
-            className="inline-flex items-center px-6 py-3 tertiary-bg text-white font-semibold rounded-full shadow-lg hover:bg-orange-600 transition"
+            className="inline-flex items-center lg:text-2xl px-6 py-3 tertiary-bg text-white font-semibold rounded-full shadow-lg hover:bg-orange-600 transition"
           >
             {slides[current].cta} →
           </a>

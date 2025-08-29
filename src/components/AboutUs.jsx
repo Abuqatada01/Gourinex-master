@@ -19,13 +19,13 @@ const AboutUs = () => {
         {/* Left Content */}
         <motion.div {...fadeInUp(0.1)} className="space-y-3 ">
           {/* Tag */}
-          <div className=" items-center gap-2 mt-[-4px] primary-text text-lg font-medium block hover:text-green-900 transition ">
+          <div className=" items-center uppercase gap-2 mt-[-4px] primary-text text-lg font-medium block hover:text-green-900 transition ">
             <Sparkles className="w-4 h-" />
             About Us
           </div>
 
           {/* Heading */}
-          <h2 className="text-4xl md:text-5xl uppercase font-bold leading-tight">
+          <h2 className="text-4xl md:text-5xl capitalize font-bold leading-tight">
             You’re Not Alone, <br /> We’re Here.
           </h2>
 

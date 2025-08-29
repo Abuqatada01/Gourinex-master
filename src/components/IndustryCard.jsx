@@ -64,7 +64,7 @@ const IndustryCard = ({
             <motion.p
               initial={{ opacity: 0, y: 10 }}
               whileHover={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.3 }}
+              transition={{ duration: 0.1 }}
               className="text-white text-sm mt-2"
             >
               {description}

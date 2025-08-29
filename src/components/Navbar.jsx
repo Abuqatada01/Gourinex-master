@@ -170,7 +170,7 @@ const Navbar = () => {
             )}
             <Link
               to="/contact"
-              className="ml-4 px-5 py-1.5 bg-white hover:bg-[#199b9d] text-black rounded-full text-sm lg:text-lg font-bold  hover:text-white  transition"
+              className="ml-4 px-5 py-1.5 text-white bg-[#1381c4] hover:bg-[#199b9d] text-black rounded-full text-sm lg:text-lg font-bold  hover:text-white  transition"
             >
               Contact us
             </Link>

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { zoomIn } from "../Reactbits/motion";
+import { fadeIn, zoomIn } from "../Reactbits/motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 export default function Index() {
@@ -9,27 +9,30 @@ export default function Index() {
   return (
     <div className="w-full min-h-screen bg-news-bg font-['Open_Sans']">
       {/* Wrapper */}
-      <div className="max-w-[1600px] mx-auto">
-        {/* Hero Section */}
-        <div className="relative w-full h-[250px] sm:h-[400px] lg:h-[550px] overflow-hidden shadow-lg mb-16">
-          <img
-            src="/gourinexbanner.jpg"
-            alt="About Gourinex"
-            className="w-full h-full object-cover"
-          />
-          <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-center px-6">
-            <motion.h2
-              variants={zoomIn(0.4, 0.8)}
-              className="text-white text-3xl sm:text-5xl uppercase lg:text-6xl font-bold mb-2 drop-shadow-lg"
-            >
-              About Gourinex
-            </motion.h2>
-          </div>
-        </div>
 
+      {/* Hero Section */}
+      <section className="relative h-[70vh] overflow-hidden">
+        <img
+          src="/gourinexbanner.jpg"
+          alt="Sustainability banner"
+          className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
+          <motion.h2
+            variants={fadeIn("up", "tween", 0.1, 0.4)}
+            initial="hidden"
+            animate="show"
+            className="text-3xl  bg-white text-black p-8 sm:text-4xl md:text-5xl uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+          >
+            News And Events
+          </motion.h2>
+        </div>
+      </section>
+      <div className="max-w-[1600px] mx-auto">
         {/* Events Section */}
         <div className="px-4 sm:px-8  lg:px-20 mb-20">
-          <h2 className="text-center text-[22px] sm:text-[26px] lg:text-[32px] font-bold text-black mb-10">
+          <h2 className="text-center uppercase text-[22px] sm:text-[26px] lg:text-[32px] font-bold text-black mb-10">
             Events
           </h2>
 
@@ -88,7 +91,7 @@ export default function Index() {
 
         {/* News Section */}
         <div className="px-4 sm:px-8 lg:px-20 mb-20">
-          <h2 className="text-center text-[22px] sm:text-[26px] lg:text-[32px] font-bold text-black mb-10">
+          <h2 className="text-center uppercase text-[22px] sm:text-[26px] lg:text-[32px] font-bold text-black mb-10">
             News
           </h2>
 

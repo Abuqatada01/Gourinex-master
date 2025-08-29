@@ -14,22 +14,22 @@ const ImpactStatement = () => {
         </div>
       </div>
 
-      <div className="relative z-10 text-white">
+      <div className="relative flex flex-col justify-center items-center z-10 text-white">
         <div className="text-center mb-8">
-          <h2 className="text-3xl text-white font-bold mb-3">
+          <h2 className="text-3xl text-white uppercase font-bold mb-3">
             Sustainability Promise
           </h2>
           <div className="w-20 h-1 bg-blue-300 mx-auto rounded-full"></div>
         </div>
 
         {/* Quote Style Div */}
-        <div className="bg-blue-900/70 md:w-[920px] backdrop-blur-[2px] p-10 rounded-xl shadow-md mb-8 border border-blue-400/30 relative">
+        <div className="bg-blue-900/70 lg:w-[90%] flex md:w-[920px] backdrop-blur-[2px] p-10 rounded-xl shadow-md mb-8 border border-blue-400/30 relative">
           <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-400 to-blue-600"></div>
           <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-blue-400 to-blue-600"></div>
 
           <div className="text-center relative">
             <svg
-              className="w-12 h-12 text-blue-30/50 absolute md:-top-6 md:-left-5 -top-3 -left-7 transform -rotate-[12] "
+              className="w-12 h-12 text-blue-30/50 absolute md:-top-6 md:-left-5 -top-3 -left-7 lg:-top-5 lg:-left-8 transform -rotate-[12] "
               fill="currentColor"
               viewBox="0 0 24 24"
             >

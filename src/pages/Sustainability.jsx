@@ -177,30 +177,22 @@ const Sustainability = () => {
       {/* Carousel Section */}
 
       {/* Banner */}
-      <section className="relative h-[50vh]  flex items-center justify-center text-white overflow-hidden">
+      <section className="relative h-[70vh] overflow-hidden">
         <img
           src="/gourinexbanner.jpg"
           alt="Sustainability banner"
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/60"></div>
-        <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
+        <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl sm:text-4xl md:text-5xl uppercase lg:text-6xl font-bold mb-2 tracking-tight"
+            className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
           >
-            Our Sustainability Commitment
+            Sustainability
           </motion.h2>
-          <motion.p
-            variants={fadeIn("up", "tween", 0.2, 0.4)}
-            initial="hidden"
-            animate="show"
-            className="text-sm sm:text-base md:text-lg lg:text-xl text-gray-200 mt-2"
-          >
-            Driving a responsible and equitable future for all.
-          </motion.p>
         </div>
       </section>
 
@@ -224,12 +216,12 @@ const Sustainability = () => {
               <img
                 src={`${section.img}`}
                 // src="sustain1.jpeg"
-                className="w-full md:w-2/6 rounded-lg shadow-md object-cover"
+                className="w-full md:w-2/6 rounded-lg  shadow-md object-cover"
                 alt={section.title}
               />
-              {console.log(section.img)}
+              {/* {console.log(section.img)}/ */}
               <div className="w-full md:w-3/5">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-green-900">
+                <h2 className="text-2xl sm:text-3xl uppercase md:text-4xl font-semibold text-green-900">
                   {section.title}
                 </h2>
                 <p className="text-gray-500 text-sm sm:text-base md:text-lg mt-1 italic">

@@ -59,79 +59,45 @@ const IndustryCard = React.memo(
     }, [img]);
 
     return (
-      <motion.div
-        ref={ref}
-        initial={{ opacity: 0, y: 20 }}
-        animate={inView ? { opacity: 1, y: 0 } : {}}
-        transition={{ duration: 0.4, ease: "easeOut" }} // Reduced animation duration
-        className="relative w-[22rem] lg:w-[25rem] h-[14rem] lg:h-[15rem] rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition-transform duration-300 flex items-center justify-center text-center group"
-        whileHover="hover"
-      >
+      <div className="relative w-[22rem] lg:w-[25rem] h-[14rem] lg:h-[15rem] rounded-2xl overflow-hidden shadow-md hover:shadow-lg transition flex items-center justify-center text-center group">
+        {/* Background Image with Blur */}
         <Link
           to={`/industry/${title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
-          className="block w-full h-full"
-          aria-label={`Learn more about ${title}`}
+          className="block hover:text-blue-900 transition px-2 py-1"
+          onClick={() => setIsIndustryOpen(false)}
         >
-          {/* Background Image with low-quality placeholder */}
           {img && (
-            <>
-              {!imageLoaded && (
-                <div className="absolute inset-0 bg-gray-300 animate-pulse"></div>
-              )}
-              <motion.img
-                src={img}
-                alt={title}
-                loading="lazy"
-                className={`absolute inset-0 w-full h-full object-cover ${
-                  imageLoaded ? "opacity-100" : "opacity-0"
-                }`}
-                variants={{
-                  hover: { scale: 1.03 }, // Reduced scale on hover for better performance
-                }}
-                transition={{ duration: 0.3, ease: "easeOut" }}
-                onLoad={() => setImageLoaded(true)}
-              />
-            </>
+            <div
+              className="absolute inset-0 bg-cover bg-center filter blur-[3px] bg-black/5 scale-110"
+              style={{ backgroundImage: `url(${img})` }}
+            />
           )}
 
-          {/* Overlay */}
-          <motion.div
-            className="absolute inset-0 bg-black/50"
-            variants={{
-              hover: { backgroundColor: "rgba(37, 99, 235, 0.8)" },
-            }}
-            transition={{ duration: 0.3 }}
-          />
+          {/* Dark Overlay */}
+          <div className="absolute inset-0 bg-black/40" />
 
-          {/* Content */}
-          <div className="relative z-10 flex flex-col items-center justify-center p-6 h-full gap-3">
-            <Suspense fallback={<IconPlaceholder />}>
-              {Icon && (
-                <div className="w-12 h-12 lg:h-16 lg:w-16 p-2 border border-white flex items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
-                  <Icon
-                    className="w-6 h-6 lg:h-10 lg:w-10"
-                    stroke="none"
-                    fill={iconColor}
-                  />
-                </div>
-              )}
-            </Suspense>
+          {/* Default Content (icon + title) */}
+          <div className="relative z-10 p-6 flex flex-col items-center justify-center gap-3 transition-opacity duration-300 group-hover:opacity-0">
+            {Icon && (
+              <div className="w-12 h-12 lg:h-16 lg:w-16 p-2 border border-white flex items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
+                <Icon
+                  className="w-6 h-6 lg:h-10 lg:w-10"
+                  stroke="none"
+                  fill={iconColor}
+                />
+              </div>
+            )}
             <h3 className="text-2xl lg:text-3xl font-bold text-white drop-shadow-lg">
               {title}
             </h3>
-            <motion.p
-              initial={{ opacity: 0, y: 5 }}
-              variants={{
-                hover: { opacity: 1, y: 0 },
-              }}
-              transition={{ duration: 0.2 }}
-              className="text-white text-sm mt-2"
-            >
-              {description}
-            </motion.p>
+          </div>
+
+          {/* Hover Content (description only) */}
+          <div className="absolute inset-0 flex items-center justify-center bg-blue-600/90 text-white px-6 text-lg font-medium opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+            {description}
           </div>
         </Link>
-      </motion.div>
+      </div>
     );
   }
 );

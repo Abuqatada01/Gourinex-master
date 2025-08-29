@@ -1,32 +1,31 @@
 import React, { useState } from "react";
 import ProductMultiSelect from "../components/ProductMultiSelect";
+import { fadeIn } from "../Reactbits/motion";
+import { motion } from "framer-motion";
 const ContactUs = () => {
   const [selectedProducts, setSelectedProducts] = useState([]);
 
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Hero Banner */}
-      <div className="relative h-[60vh] mt-5 lg:mt-[5.5rem] w-full">
-        <div
-          className="absolute inset-0 bg-cover bg-center"
-          style={{
-            backgroundImage:
-              "url('https://images.unsplash.com/photo-1507206130118-b5907f817163?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80')",
-          }}
+      <section className="relative h-[70vh] overflow-hidden">
+        <img
+          src="/gourinexbanner.jpg"
+          alt="Sustainability banner"
+          className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-black opacity-50"></div>
-        <div className="absolute inset-0 flex items-center justify-center text-center">
-          <div className="px-4">
-            <h1 className="text-4xl md:text-5xl uppercase font-bold text-white mb-4">
-              Contact Ultima Speciality Chemicals
-            </h1>
-            <p className="text-xl text-white max-w-2xl mx-auto">
-              Get in touch with our team for any inquiries about our specialty
-              chemical solutions
-            </p>
-          </div>
+        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
+          <motion.h2
+            variants={fadeIn("up", "tween", 0.1, 0.4)}
+            initial="hidden"
+            animate="show"
+            className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+          >
+            Contact Us
+          </motion.h2>
         </div>
-      </div>
+      </section>
 
       {/* Main Content */}
       <div className="max-w-7xl mx-auto px-4 py-12">
