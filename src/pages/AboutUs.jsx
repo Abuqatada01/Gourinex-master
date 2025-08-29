@@ -155,14 +155,14 @@ const AboutUs = () => {
 
       {/* Mission & Vision */}
       <section className="w-full py-16 px-6 lg:px-20 bg-gray-50">
-        <div className="mb-12 text-center lg:text-left">
+        <div className="mb-9 text-center lg:text-left">
           <p className="italic text-lg lg:text-xl text-gray-500">
             (01 Mission & Values)
           </p>
-          <h2 className="text-4xl lg:text-6xl font-extrabold mt-2 bg-clip-text text-transparent bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7]">
+          <h2 className="text-4xl lg:text-6xl h-[4.5rem] mb-2 overflow-hidden font-extrabold  bg-clip-text text-transparent bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7]">
             Creative power for good.
           </h2>
-          <hr className="mt-6 border-gray-300 w-24 mx-auto lg:mx-0" />
+          <hr className="mt-4 border-gray-300 w-24 mx-auto lg:mx-0" />
         </div>
 
         <div className="grid md:grid-cols-2 gap-10 max-w-7xl mx-auto">
