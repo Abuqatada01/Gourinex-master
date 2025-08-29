@@ -9,7 +9,7 @@ const Footer = () => {
       <div className="absolute lg:py-[3.25rem] lg:px-[2rem] mt-4 -top-24 left-1/2 transform -translate-x-1/2 w-[90%] lg:h-[12rem] bg-[#1381c4] px-6 py-10 md:py-12  lg:my-0 rounded-sm shadow-md">
         <div className=" mx-auto flex  md:flex-row  lg:justify-around items-center text-center md:text-left">
           <div>
-            <h2 className="text-3xl lg:text-5xl font-bold mb-2">
+            <h2 className="text-3xl lg:text-5xl uppercase font-bold mb-2">
               GET IN TOUCH
             </h2>
             <p className="text-sm lg:text-lg text-gray-200 max-w-4xl">

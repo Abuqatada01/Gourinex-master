@@ -67,7 +67,7 @@ const Hero = () => {
           transition={{ duration: 0.8 }}
           className="max-w-2xl space-y-6 text-white"
         >
-          <h1 className="text-3xl md:text-5xl font-bold leading-tight">
+          <h1 className="text-3xl md:text-5xl uppercase font-bold leading-tight">
             {slides[current].title}
           </h1>
           <p className="text-lg">{slides[current].desc}</p>

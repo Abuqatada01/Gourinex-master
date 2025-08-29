@@ -92,13 +92,13 @@ const Sustainability = () => {
   };
 
   return (
-    <div className="bg-gray-100 min-h-screen font-sans text-gray-800">
+    <div className="bg-gray-100  font-sans text-gray-800">
       {/* Carousel Section */}
       <section
         id="sustainability"
         className="w-full flex flex-col justify-center items-center py-16"
       >
-        <h2 className="text-3xl lg:text-5xl font-bold text-center mb-10">
+        <h2 className="text-3xl lg:text-5xl uppercase font-bold text-center mb-10">
           Sustainability
         </h2>
 

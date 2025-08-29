@@ -10,6 +10,7 @@ const sustainabilitySections = [
   {
     title: "Environment",
     TagLine: "Preserving nature through sustainable practices.",
+    img: "/sustain1.jpeg",
     description:
       "At Gourinex, sustainability is at the heart of everything we do. Our initiatives focus on conserving natural resources, reducing emissions, and promoting environmental stewardship across all operations.",
     link: "environment",
@@ -35,6 +36,7 @@ const sustainabilitySections = [
   {
     title: "Health, Safety & Product",
     TagLine: "Ensuring well-being and responsible products.",
+    img: "/sustain2.jpeg",
     description:
       "Our commitment to health and safety extends to every part of our production and employee environment, ensuring both people and products are protected.",
     link: "health",
@@ -59,6 +61,7 @@ const sustainabilitySections = [
   {
     title: "Compliance & Quality Framework",
     TagLine: "Adhering to standards, regulations, and best practices.",
+    img: "/sustain3.jpeg",
     description:
       "Our compliance and quality framework is the backbone of our operations, ensuring consistency, legal adherence, and ethical practices.",
     link: "compliance-quality-framework",
@@ -83,6 +86,7 @@ const sustainabilitySections = [
   {
     title: "Code of Conduct & Ethics",
     TagLine: "Guiding principles for integrity and responsibility.",
+    img: "/sustain4.jpeg",
     description:
       "Our Code of Conduct and Ethics provides clear principles guiding transparent and ethical operations in every aspect of our business.",
     link: "code-of-conduct-ethics",
@@ -185,7 +189,7 @@ const Sustainability = () => {
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold mb-2 tracking-tight"
+            className="text-3xl sm:text-4xl md:text-5xl uppercase lg:text-6xl font-bold mb-2 tracking-tight"
           >
             Our Sustainability Commitment
           </motion.h2>
@@ -218,10 +222,12 @@ const Sustainability = () => {
               }`}
             >
               <img
-                src="/green_power.jpg"
+                src={`${section.img}`}
+                // src="sustain1.jpeg"
                 className="w-full md:w-2/6 rounded-lg shadow-md object-cover"
                 alt={section.title}
               />
+              {console.log(section.img)}
               <div className="w-full md:w-3/5">
                 <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-green-900">
                   {section.title}

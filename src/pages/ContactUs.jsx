@@ -17,7 +17,7 @@ const ContactUs = () => {
         <div className="absolute inset-0 bg-black opacity-50"></div>
         <div className="absolute inset-0 flex items-center justify-center text-center">
           <div className="px-4">
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-4">
+            <h1 className="text-4xl md:text-5xl uppercase font-bold text-white mb-4">
               Contact Ultima Speciality Chemicals
             </h1>
             <p className="text-xl text-white max-w-2xl mx-auto">

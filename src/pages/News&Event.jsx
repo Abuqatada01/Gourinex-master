@@ -20,7 +20,7 @@ export default function Index() {
           <div className="absolute inset-0 bg-black/40 flex flex-col justify-center items-center text-center px-6">
             <motion.h2
               variants={zoomIn(0.4, 0.8)}
-              className="text-white text-3xl sm:text-5xl lg:text-6xl font-bold mb-2 drop-shadow-lg"
+              className="text-white text-3xl sm:text-5xl uppercase lg:text-6xl font-bold mb-2 drop-shadow-lg"
             >
               About Gourinex
             </motion.h2>

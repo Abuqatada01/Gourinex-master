@@ -115,7 +115,7 @@ const IndustryDetail = () => {
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/60 flex items-center justify-center">
-          <h1 className="white-text text-3xl md:text-5xl font-bold text-center tracking-tight px-4">
+          <h1 className="white-text text-3xl md:text-5xl uppercase font-bold text-center tracking-tight px-4">
             {industry.industry}
           </h1>
         </div>
@@ -131,7 +131,7 @@ const IndustryDetail = () => {
 
       {/* Products Section */}
       <section className=" mx-auto lg:mx-[5rem] 2xl:mx-[6rem] px-4 pb-16">
-        <h2 className="text-5xl font-semibold text-center white-text mb-8">
+        <h2 className="text-5xl uppercase font-semibold text-center white-text mb-8">
           Featured Products
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
