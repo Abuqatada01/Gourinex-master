@@ -71,7 +71,7 @@ export default function Index() {
                 >
                   <div className="w-full sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-xl overflow-hidden">
                     <img
-                      src="/green_power.jpg"
+                      src="https://i.pinimg.com/1200x/b2/75/33/b27533b4177c41545dfb178aa16f2ff7.jpg"
                       alt="Event Image"
                       className="h-full w-full object-cover"
                     />
@@ -99,7 +99,7 @@ export default function Index() {
           <div className="flex  flex-col lg:flex-row gap-10 mb-10 p-6 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300">
             <div className="w-full lg:w-[45%] xl:w-[50%] h-[300px] sm:h-[400px] lg:h-[300px] xl:h-[350px] rounded-xl overflow-hidden">
               <img
-                src="/green_power.jpg"
+                src="https://i.pinimg.com/736x/6f/7a/08/6f7a08d77aeabbbeb053882fabcea148.jpg"
                 alt="News Image"
                 className="w-full h-full object-cover"
               />
@@ -210,7 +210,7 @@ export default function Index() {
             </div>
             <div className="w-full lg:w-[45%] xl:w-[50%] h-[300px] sm:h-[400px] lg:h-[300px] xl:h-[350px] rounded-xl overflow-hidden order-1 lg:order-2">
               <img
-                src="/green_power.jpg"
+                src="https://i.pinimg.com/1200x/6d/26/9f/6d269fa36808aad6e97a3cb18ec18020.jpg"
                 alt="News Image"
                 className="w-full h-full object-cover"
               />

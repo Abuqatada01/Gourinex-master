@@ -269,11 +269,23 @@ const ContactUs = () => {
                 className="w-full px-4 py-2 border text-black border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
               >
                 <option value="">Select Industry</option>
-                <option value="Pharmaceutical">Pharmaceutical</option>
-                <option value="Agriculture">Agriculture</option>
-                <option value="Manufacturing">Manufacturing</option>
-                <option value="Textile">Textile</option>
-                <option value="Other">Other</option>
+                <option value="Textile">
+                  Textile, Pretreatment & Finishing
+                </option>
+                <option value="Detergent">
+                  Detergent & Cleaning Chemicals
+                </option>
+                <option value="Manufacturing">
+                  Agrochemical Formulation Aids
+                </option>
+                <option value="Personal">Personal Care & Cosmetic Bases</option>
+                <option value="Industrial">
+                  Industrial & Institutional Cleaning
+                </option>
+                <option value="Paints">Paints, Inks & Coatings</option>
+                <option value="Water">Water Treatment</option>
+                <option value="Oilfield">Oilfield & Lubricant Additives</option>
+                <option value="Leather">Leather, Paper & Pulp</option>
               </select>
             </div>
 
