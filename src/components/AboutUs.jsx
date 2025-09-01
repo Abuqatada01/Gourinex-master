@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import { Sparkles } from "lucide-react";
+import { Sparkles, Package, Globe2, Users } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const AboutUs = () => {
@@ -14,57 +14,78 @@ const AboutUs = () => {
   });
 
   return (
-    <section className="primary-bg white-text py-10 px-6 lg:px-12">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+    <section className="bg-gradient-to-br from-teal-600 via-teal-700 to-teal-900 text-white py-14 px-6 lg:px-12 relative overflow-hidden">
+      {/* Decorative glow */}
+      <div className="absolute -top-16 -right-16 w-72 h-72 bg-teal-400 opacity-30 rounded-full blur-3xl" />
+      <div className="absolute -bottom-20 -left-20 w-72 h-72 bg-green-500 opacity-30 rounded-full blur-3xl" />
+
+      <div className="relative max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Left Content */}
-        <motion.div {...fadeInUp(0.1)} className="space-y-3 ">
+        <motion.div {...fadeInUp(0.1)} className="space-y-5">
           {/* Tag */}
-          <div className=" items-center uppercase gap-2 mt-[-4px] primary-text text-lg font-medium block hover:text-green-900 transition ">
-            <Sparkles className="w-4 h-" />
+          <div className="flex items-center uppercase gap-2 text-teal-200 tracking-wide text-lg font-semibold">
+            <Sparkles className="w-5 h-5 text-yellow-300" />
             About Us
           </div>
 
           {/* Heading */}
-          <h2 className="text-4xl md:text-5xl capitalize font-bold leading-tight">
+          <h2 className="text-4xl md:text-5xl font-bold leading-tight">
             You’re Not Alone, <br /> We’re Here.
           </h2>
 
-          {/* Years of Experience
-          <div>
-            <p className="uppercase text-sm text-gray-400">
-              Years Of Experience
-            </p>
-            <h3 className="text-6xl font-bold text-brand-accent">17+</h3>
-          </div> */}
-
           {/* Description */}
           <div>
-            <h4 className="text-xl font-semibold mb-2">
-              Peaceful Mind Journey.
+            <h4 className="text-2xl font-semibold mb-3 text-yellow-300">
+              Gourinex Industries Pvt. Ltd.
             </h4>
-            <p className="white-text leading-relaxed">
-              Gourinex Industries Pvt. Ltd. is a next-generation manufacturer of
-              specialty chemical solutions, engineered for performance-driven
-              industries across textile, agrochemicals, detergents, industrial
-              cleaning, personal care, water treatment, and coatings. Built on
-              our core philosophy of Next-Gen Purity, we combine technical
-              precision, scalable manufacturing, and deep formulation expertise
-              to deliver high-purity emulsifiers, surfactants, chelating agents,
-              stabilizers, and wetting systems tailored to specific industrial
-              needs.
+            <p className="leading-relaxed text-gray-100">
+              At Gourinex Industries Pvt. Ltd., we specialize in next-gen
+              specialty chemical solutions for diverse industries including
+              textiles, agrochemicals, detergents, coatings, personal care, and
+              water treatment. Driven by innovation and purity, our
+              high-performance brands—
+              <span className="text-yellow-300">GouriNex®</span>,
+              <span className="text-yellow-300"> Kridsol®</span>,{" "}
+              <span className="text-yellow-300">Gourilox®</span>—empower
+              formulators with precision-engineered emulsifiers, surfactants,
+              stabilizers, and wetting agents. Backed by strong R&D and
+              technical expertise, we deliver tailored, high-purity products
+              that transform process efficiency and product performance.
             </p>
-            <Link to="/about-us" className="accent-text">
-              Read More
+            <Link
+              to="/about-us"
+              className="inline-block mt-4 px-5 py-2 rounded-full bg-yellow-400 text-teal-900 font-medium hover:bg-yellow-300 transition"
+            >
+              [ Read More ➝ ]
             </Link>
+          </div>
+
+          {/* Stats Section */}
+          <div className="mt-8 grid grid-cols-1 sm:grid-cols-3 gap-6">
+            {[
+              { icon: Package, value: "50+", label: "Products" },
+              { icon: Globe2, value: "2+", label: "Presence / Locations" },
+              { icon: Users, value: "10+", label: "Customers" },
+            ].map((stat, index) => (
+              <motion.div
+                key={index}
+                {...fadeInUp(0.2 + index * 0.2)}
+                className="flex flex-col items-center justify-center bg-white/10 backdrop-blur-lg p-5 rounded-2xl shadow-md hover:bg-white/20 transition"
+              >
+                <stat.icon className="w-8 h-8 text-yellow-300 mb-2" />
+                <h3 className="text-2xl font-bold">{stat.value}</h3>
+                <p className="text-sm text-gray-200">{stat.label}</p>
+              </motion.div>
+            ))}
           </div>
         </motion.div>
 
         {/* Right Image */}
-        <motion.div {...fadeInUp(0.2)} className="flex justify-center">
+        <motion.div {...fadeInUp(0.3)} className="flex justify-center">
           <img
-            src="/green_power.jpg" // replace with your image
-            alt="Counseling session"
-            className="rounded-2xl shadow-lg"
+            src="/green_power.jpg"
+            alt="About Gourinex Industries"
+            className="rounded-3xl shadow-2xl border-4 border-white/20 hover:scale-105 transition-transform duration-500"
           />
         </motion.div>
       </div>

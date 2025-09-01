@@ -5,32 +5,42 @@ import { Link, useLocation } from "react-router-dom";
 // Example data
 const carouselData = [
   {
-    title: "Environment",
-    description: "We promote sustainable sourcing and usage of raw materials.",
+    title: "🌡️ Climate Action & Energy Management",
+    description:
+      "Committed to reducing our carbon footprint through smart process design, boiler optimization, and renewable energy integration.",
     link: "environment",
     image:
       "https://tse3.mm.bing.net/th/id/OIP.Cj4KJVdMJOdUB5nubSnSiQHaE7?pid=Api&P=0&h=180",
   },
   {
-    title: "Health, Safety & Product",
+    title: "🌫️ Emission Footprint (Air Monitoring)",
     description:
-      "Our production lines are optimized for energy conservation and low emissions.",
+      "Advanced stack monitoring systems track and reduce air pollutants from process emissions.",
     link: "health",
     image:
       "https://tse4.mm.bing.net/th/id/OIP.2Ayncn2k7VSvl1zFhRGlXwHaE8?pid=Api&P=0&h=180",
   },
   {
-    title: "Compliance & Quality Framework",
+    title: "💧 Waste & Water Management",
     description:
-      "We follow strict protocols to minimize and recycle waste across our facilities.",
+      "Closed-loop water recycling and zero-liquid discharge systems ensure minimal environmental discharge.",
     link: "compliance-quality-framework",
     image:
       "https://tse2.mm.bing.net/th/id/OIP.1zEUBvWN4vtlX8tMawq-uQHaE8?pid=Api&P=0&h=180",
   },
   {
-    title: "Code of Conduct & Ethics",
+    title: "🛡️ EHS – Environment, Health & Safety",
     description:
       "We invest in green R&D to create chemical solutions for a cleaner planet.",
+    link: "code-of-conduct-ethics",
+    image:
+      "https://tse1.mm.bing.net/th/id/OIP.LfSHk2UN43MHt_FCzpYUMAHaE7?pid=Api&P=0&h=180",
+  },
+
+  {
+    title: "🧑‍🤝‍🧑 Social Commitment & Inclusion",
+    description:
+      "We empower communities by offering local employment, skills training, education outreach, and gender-inclusive hiring practices.",
     link: "code-of-conduct-ethics",
     image:
       "https://tse1.mm.bing.net/th/id/OIP.LfSHk2UN43MHt_FCzpYUMAHaE7?pid=Api&P=0&h=180",
@@ -39,31 +49,45 @@ const carouselData = [
 
 const sectionData = [
   {
-    id: "environment",
-    title: "Environment",
-    tagline: "Preserving nature through sustainable practices.",
+    title: "🌡️ Climate Action & Energy Management",
     description:
-      "At Gourinex, sustainability is at the heart of everything we do...",
+      "Committed to reducing our carbon footprint through smart process design, boiler optimization, and renewable energy integration.",
+    link: "environment",
+    image:
+      "https://tse3.mm.bing.net/th/id/OIP.Cj4KJVdMJOdUB5nubSnSiQHaE7?pid=Api&P=0&h=180",
   },
   {
-    id: "health",
-    title: "Health, Safety & Product",
-    tagline: "Ensuring well-being and responsible products.",
-    description: "Our commitment to health and safety extends to every part.",
+    title: "🌫️ Emission Footprint (Air Monitoring)",
+    description:
+      "Advanced stack monitoring systems track and reduce air pollutants from process emissions.",
+    link: "health",
+    image:
+      "https://tse4.mm.bing.net/th/id/OIP.2Ayncn2k7VSvl1zFhRGlXwHaE8?pid=Api&P=0&h=180",
   },
   {
-    id: "compliance-quality-framework",
-    title: "Compliance & Quality Framework",
-    tagline: "Adhering to standards, regulations, and best practices.",
+    title: "💧 Waste & Water Management",
     description:
-      "Our compliance and quality framework is the backbone of our operations.",
+      "Closed-loop water recycling and zero-liquid discharge systems ensure minimal environmental discharge.",
+    link: "compliance-quality-framework",
+    image:
+      "https://tse2.mm.bing.net/th/id/OIP.1zEUBvWN4vtlX8tMawq-uQHaE8?pid=Api&P=0&h=180",
   },
   {
-    id: "code-of-conduct-ethics",
-    title: "Code of Conduct & Ethics",
-    tagline: "Guiding principles for integrity and responsibility.",
+    title: "🛡️ EHS – Environment, Health & Safety",
     description:
-      "Our Code of Conduct and Ethics provides a clear set of principles.",
+      "We invest in green R&D to create chemical solutions for a cleaner planet.",
+    link: "code-of-conduct-ethics",
+    image:
+      "https://tse1.mm.bing.net/th/id/OIP.LfSHk2UN43MHt_FCzpYUMAHaE7?pid=Api&P=0&h=180",
+  },
+
+  {
+    title: "🧑‍🤝‍🧑 Social Commitment & Inclusion",
+    description:
+      "We empower communities by offering local employment, skills training, education outreach, and gender-inclusive hiring practices.",
+    link: "code-of-conduct-ethics",
+    image:
+      "https://tse1.mm.bing.net/th/id/OIP.LfSHk2UN43MHt_FCzpYUMAHaE7?pid=Api&P=0&h=180",
   },
 ];
 
@@ -122,8 +146,8 @@ const Sustainability = () => {
           >
             {carouselData.map((item, index) => (
               <Link to={`/sustainability#${item.link}`} key={index}>
-                <div className="group w-[280px] md:w-[300px] bg-white rounded-2xl shadow-md overflow-hidden flex-shrink-0 hover:scale-105 hover:shadow-xl transition-transform duration-300">
-                  <div className="h-48 w-full overflow-hidden">
+                <div className="group w-[260px] sm:w-[280px] md:w-[300px] bg-white rounded-2xl shadow-md overflow-hidden flex-shrink-0 hover:scale-105 hover:shadow-xl transition-transform duration-300">
+                  <div className="h-40 sm:h-44 md:h-48 w-full overflow-hidden">
                     <img
                       src={item.image}
                       alt={item.title}
@@ -131,21 +155,21 @@ const Sustainability = () => {
                     />
                   </div>
 
-                  <div className="p-4 flex flex-col justify-between h-[200px]">
+                  <div className="p-4 flex flex-col justify-between h-[220px]">
                     <div>
-                      <h3 className="text-lg lg:text-2xl font-semibold mb-2">
+                      <h3 className="text-base sm:text-lg md:text-xl font-semibold mb-2 break-words">
                         {item.title}
                       </h3>
-                      <p className="text-sm lg:text-lg opacity-80 leading-relaxed">
+                      <p className="text-xs sm:text-sm md:text-base opacity-80 leading-relaxed line-clamp-3">
                         {item.description}
                       </p>
                     </div>
                     <div className="mt-4">
-                      <button className="flex items-center text-sm lg:text-lg underline font-semibold hover:underline">
+                      <button className="flex items-center text-xs sm:text-sm md:text-base font-semibold text-[#1381c4] hover:underline">
                         Read More
                         <ArrowUpRight
-                          size={24}
-                          className="ml-2 rotate-45 text-[#1381c4]"
+                          size={20}
+                          className="ml-1 md:ml-2 rotate-45"
                         />
                       </button>
                     </div>

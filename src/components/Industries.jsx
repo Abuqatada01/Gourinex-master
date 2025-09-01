@@ -111,63 +111,72 @@ const Industries = React.memo(() => {
       {
         icon: ShirtIcon,
         title: "Textile, Pretreatment & Finishing",
-        description: "Advanced solutions for Additive Manufacturing",
+        description:
+          "Our specialty textile auxiliaries enhance fiber performance, color depth, and processing stability during pre-treatment, dyeing, and finishing. Formulated for cotton, rayon, polyester, and blends.",
         img: "https://i.pinimg.com/736x/b8/94/72/b894726ab1f34c192b3e279c194e7650.jpg",
         iconColor: "red",
       },
       {
         icon: BrushCleaning,
         title: "Detergent & Cleaning Chemicals",
-        description: "Enhanced adhesion and sealing solutions",
+        description:
+          "Designed for home care, institutional, and industrial cleaning, our surfactants and wetting agents improve foam control, soil removal, and formulation performance in liquid and powder detergents.",
         img: "/industrycard1.jpg",
         iconColor: "#4ebad4",
       },
       {
         icon: TreePalm,
         title: "Agrochemical Formulation Aids",
-        description: "Smart and sustainable agriculture products",
+        description:
+          "Supporting pesticide, herbicide, and fertilizer formulations, our emulsifiers and surfactant blends are tailored for SC, EC, EW, SL, and WDG systems with superior dispersion and stability.",
         img: "/industrycard2.jpg",
         iconColor: "#3dff67",
       },
       {
         icon: BrushIcon,
         title: "Personal Care & Cosmetic Bases",
-        description: "Solving the global food challenge",
+        description:
+          "Our mild surfactant blends and emulsifiers ensure skin-friendly, stable, and efficient formulations in shampoos, hand washes, creams, and cleaners for personal care brands.",
         img: "/industrycard3.jpg",
         iconColor: "#81611b",
       },
       {
         icon: School2Icon,
         title: "Industrial & Institutional Cleaning",
-        description: "Driving innovation in transportation",
+        description:
+          "Wetting and degreasing solutions engineered for floor cleaners, industrial degreasers, sanitizers, and multi-surface formulations, ensuring deep cleaning and minimal residue.",
         img: "/industrycard4.jpg",
         iconColor: "#b05bf7",
       },
       {
         icon: PaintBucket,
         title: "Paints, Inks & Coatings",
-        description: "Innovative battery solutions",
+        description:
+          "Our emulsifiers and surfactant systems support emulsion polymerization, pigment dispersion, and resin blending for high-performance paints and coatings.",
         img: "/industrycard5.jpg",
         iconColor: "#e1f181",
       },
       {
         icon: GlassWaterIcon,
         title: "Water Treatment",
-        description: "Chemical solutions for sustainable construction",
+        description:
+          "Chelating and buffering agents that optimize metal removal, scale control, and oxidative stability in both municipal and industrial water treatment operations.",
         img: "/industrycard6.jpg",
         iconColor: "#3e8aee",
       },
       {
         icon: CarFront,
         title: "Oilfield & Lubricant Additives",
-        description: "Making a difference with catalysts",
+        description:
+          "Supporting upstream and downstream chemical needs with low-foam surfactants, demulsifiers, and wetting agents for drilling fluids and oilfield processing.",
         img: "/industrycard7.jpg",
         iconColor: "#ecf789",
       },
       {
         icon: Box,
         title: "Leather, Paper & Pulp",
-        description: "Making a difference with catalysts",
+        description:
+          "Performance-focused auxiliaries for leather softening, paper surface treatment, and fiber modification, improving wetting, dispersing, and fiber penetration.",
         img: "/industrycard8.jpg",
         iconColor: "#d8a87c",
       },

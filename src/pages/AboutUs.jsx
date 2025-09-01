@@ -97,12 +97,12 @@ const AboutUs = () => {
   const slides = [
     {
       title: "Mission",
-      desc: "We believe creativity has the power to change the world. Through innovative solutions and ethical practices, we deliver exceptional results that inspire action and build lasting impact.",
+      desc: "To deliver next-generation specialty chemical solutions that drive industrial performance, enhance product efficiency, and support sustainable growth through innovation, R&D, and customer-centric excellence.",
       img: "/green_power.jpg",
     },
     {
       title: "Vision",
-      desc: "To redefine industry standards by becoming a global leader in sustainable innovation, empowering employees, and protecting the environment for future generations.",
+      desc: "To be a pioneering force in the global specialty chemical industry — admired for purity, trusted for performance, and chosen for redefining innovation across vital industrial sectors.",
       img: "/green_power.jpg",
     },
   ];
@@ -141,14 +141,42 @@ const AboutUs = () => {
       <FadeInWhenVisible delay={0.1}>
         <div className="max-w-7xl mx-auto text-center px-4 py-8">
           <p className="text-lg md:text-xl font-acumin leading-relaxed">
-            At Gourinex, we pioneer{" "}
+            Empowering Industry Through Next-Gen Chemistry{" "}
             <span className="font-bold text-[#1381c4]">
-              specialty chemical solutions
+              Gourinex Industries Pvt. Ltd. is is an innovation-led chemical
+              manufacturer offering high-performance specialty chemicals to
+              industries that demand precision and purity, engineered for
+              performance-driven industries across textile, agrochemicals,
+              detergents, industrial cleaning, personal care, water treatment,
+              and coatings.
             </span>{" "}
-            that power industries while maintaining our commitment to{" "}
-            <span className="font-bold text-[#199b9d]">sustainability</span> and{" "}
-            <span className="font-bold">innovation</span>. Our foundation is
-            built on values that drive every decision we make.
+            Inspired by the meaning of our name – “Gouri” (pure) + “Nex” (next)
+            – we believe in driving the next generation of chemical solutions
+            rooted in purity, safety, and industrial relevance. Built on our
+            core philosophy of Next-Gen Purity, we combine technical precision,
+            scalable manufacturing, and deep formulation expertise to deliver
+            high-purity emulsifiers, surfactants, chelating agents, stabilizers,
+            and wetting systems tailored to specific industrial needs.{" "}
+            <span className="font-bold text-[#199b9d]">
+              Our flagship brands—GouriNex®, Kridsol®, and Gourilox®—are
+              designed to elevate your product’s efficiency, stability, and
+              sustainability. Whether you’re formulating suspension concentrates
+              (SC), emulsifiable concentrates (EC), high-foam detergents,
+              low-foam wetting agents, or HLB-balanced surfactant blends,
+              Gourinex delivers custom chemistry that performs.
+            </span>{" "}
+            and <span className="font-bold">innovation</span>.Backed by a robust
+            in-house R&D platform, advanced analytical capabilities, and
+            industry-aligned compliance, our team partners with formulators,
+            processors, and global brands to provide chemistry that goes beyond
+            expectations.
+          </p>
+          <p className="text-lg md:text-xl font-bold font-acumin leading-relaxed">
+            With every molecule we create, our goal remains clear:
+            <span>
+              To empower industries with innovation-led, future-ready chemical
+              solutions that transform performance and deliver measurable value.
+            </span>
           </p>
         </div>
       </FadeInWhenVisible>

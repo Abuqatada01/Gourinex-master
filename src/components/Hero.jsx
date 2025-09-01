@@ -5,22 +5,22 @@ const slides = [
   {
     id: 1,
     video: "/hero2.jpg",
-    title: "A High-Performing Team Co-Creating a World-Class Company",
-    desc: "Our talent strategy has been formulated specifically with the aim of being a net talent exporter.",
+    title: "NEXT-GEN PURITY",
+    desc: "Empowering industries with specialty chemicals built on purity and performance. ",
     cta: "Catalogue",
   },
   {
     id: 2,
     video: "/sustain-hero.jpg",
-    title: "Driving Sustainability & Growth",
-    desc: "We build eco-conscious, future-ready solutions for industries worldwide.",
+    title: "SUSTAINABILITY ",
+    desc: "Advancing industries with eco-conscious, high-performance chemical solutions.",
     cta: "Catalogue",
   },
   {
     id: 3,
     video: "/hero2.jpg",
-    title: "Innovation at Every Step",
-    desc: "From R&D to delivery, we bring cutting-edge solutions to global industries.",
+    title: "INNOVATION",
+    desc: "Innovating with purpose — for cleaner processes, smarter solutions, and future-ready industries.",
     cta: "Catalogue",
   },
 ];
