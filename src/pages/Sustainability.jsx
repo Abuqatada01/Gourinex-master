@@ -3,21 +3,20 @@ import { motion } from "framer-motion";
 import { fadeIn } from "../Reactbits/motion";
 import PerformanceIndicators from "../components/PerformanceIndicators";
 import ImpactStatement from "../components/ImpactStatement";
-import { ChevronLeft, ChevronRight, ArrowUpRight } from "lucide-react";
 
-// Example subtopics for "Environment"
 const sustainabilitySections = [
   {
-    title: "Environment",
-    TagLine: "Preserving nature through sustainable practices.",
+    title: "🌍 ENVIRONMENT",
+    TagLine: "Reducing Impact. Improving Efficiency. Sustaining Resources.",
     img: "/sustain1.jpeg",
     description:
-      "At Gourinex, sustainability is at the heart of everything we do. Our initiatives focus on conserving natural resources, reducing emissions, and promoting environmental stewardship across all operations.",
+      "Our environmental initiatives focus on three core domains: Water Management, CO₂ Emission Reduction, and Waste Circularity. While we are a young company, our systems are designed to scale up with minimal environmental burden.",
     link: "environment",
     topics: [
       {
         title: "Water Utilisation",
-        short: "25% of treated water reused for cleaning operations",
+        short:
+          "75% of treated water reused for cleaning operations & in cooling tower.",
         long: "We maximize water efficiency by recycling treated water in cleaning operations, significantly reducing freshwater consumption while maintaining production standards.",
       },
       {
@@ -34,102 +33,102 @@ const sustainabilitySections = [
     ],
   },
   {
-    title: "Health, Safety & Product",
-    TagLine: "Ensuring well-being and responsible products.",
+    title: "🛡️ HEALTH, SAFETY & PRODUCT STEWARDSHIP",
+    TagLine: "Safety by Design. Wellness by Culture.",
     img: "/sustain2.jpeg",
     description:
-      "Our commitment to health and safety extends to every part of our production and employee environment, ensuring both people and products are protected.",
+      "We prioritize the health and safety of our employees, customers, and communities through a culture of proactive training, safe product design, and compliance with global standards.",
     link: "health",
     topics: [
       {
-        title: "Occupational Health & Safety",
-        short: "Details about workplace safety",
+        title: "OHS",
+        short:
+          "Zero harm goal with 100% PPE Policy & Daily safety tool-box talks and incident tracking dashboard in place.",
         long: "We prioritize safe working conditions, continuous training, and proactive risk management to protect employees.",
       },
       {
-        title: "Product Safety & Quality",
-        short: "Details about product safety",
+        title: "PRODUCT SAFETY",
+        short:
+          "Biodegradability and toxicity tests to be introduced by 2026. Develop SDS for all products according to GHS standards.",
         long: "Rigorous quality checks and safety protocols guarantee products meet the highest standards.",
       },
       {
-        title: "Employee Wellness Programs",
-        short: "Details about employee wellness initiatives",
-        long: "Holistic programs support mental, physical, and social well-being for a healthy workforce.",
+        title: "CUSTOMER SAFETY",
+        short:
+          "Active support to customers for handling instructions, compatibility, and application trials. Planning product stewardship reports for all major products by 2027.",
+        long: "We provide holistic support, including application trials and safety instructions, ensuring customer well-being and safe use of products.",
       },
     ],
   },
   {
-    title: "Compliance & Quality Framework",
-    TagLine: "Adhering to standards, regulations, and best practices.",
+    title: "📜 COMPLIANCE & QUALITY FRAMEWORK",
+    TagLine: "Certified for Trust. Built for Performance.",
     img: "/sustain3.jpeg",
     description:
-      "Our compliance and quality framework is the backbone of our operations, ensuring consistency, legal adherence, and ethical practices.",
+      "We integrate compliance, quality, and ethical practices into our operational DNA to ensure transparency, traceability, and trustworthiness across every stakeholder interaction.",
     link: "compliance-quality-framework",
     topics: [
       {
-        title: "Regulatory Compliance",
-        short: "Legal and regulatory adherence",
-        long: "We continuously monitor and comply with regional and international regulations to mitigate risks.",
+        title: "ISO 9001 (Quality)",
+        short:
+          "Ensuring consistent product quality & customer satisfaction through globally recognized standards.",
+        long: "We are ISO 9001 certified, ensuring globally recognized standards for quality management and customer satisfaction.",
       },
       {
-        title: "Quality Management Systems",
-        short: "Quality control processes",
-        long: "Systematic quality protocols maintain high standards across production and delivery.",
+        title: "ISO 14001 (Environment)",
+        short:
+          "Committed to sustainable practices and minimizing environmental impact.",
+        long: "Our ISO 14001 certification demonstrates our commitment to sustainable practices and minimizing environmental footprint.",
       },
       {
-        title: "Supply Chain Audits",
-        short: "Auditing our supply chain",
-        long: "Regular audits ensure partners meet ethical, quality, and environmental standards.",
+        title: "ISO 45001 (H&S)",
+        short:
+          "Prioritizing workplace safety and employee well-being at every stage.",
+        long: "Certified under ISO 45001, we prioritize workplace safety and employee well-being at every stage of our operations.",
       },
     ],
   },
   {
-    title: "Code of Conduct & Ethics",
-    TagLine: "Guiding principles for integrity and responsibility.",
+    title: "⚖️ CODE OF CONDUCT & ETHICS",
+    TagLine: "Chemistry Rooted in Conscience",
     img: "/sustain4.jpeg",
     description:
-      "Our Code of Conduct and Ethics provides clear principles guiding transparent and ethical operations in every aspect of our business.",
+      "At Gourinex, we believe integrity is not optional — it’s operational. Our internal code of conduct ensures fairness, transparency, and respect across all departments and stakeholders.",
     link: "code-of-conduct-ethics",
     topics: [
       {
-        title: "Ethical Business Practices",
-        short: "Principles of integrity",
-        long: "All business dealings are conducted with honesty, fairness, and anti-corruption measures.",
+        title: "ZERO TOLERANCE",
+        short:
+          "To bribery, corruption, child labor, or discriminatory practices.",
+        long: "We enforce a strict zero-tolerance policy against bribery, corruption, child labor, or discriminatory practices.",
       },
       {
-        title: "Workplace Behavior",
-        short: "Expected employee behavior",
-        long: "Policies foster diversity, inclusion, respect, and a positive working environment.",
+        title: "FAIR LABOUR & DIVERSITY",
+        short: "Ensured through an equal-opportunity employment policy.",
+        long: "We are committed to fair labor practices and diversity through an equal-opportunity employment policy.",
       },
       {
-        title: "Anti-Corruption & Bribery",
-        short: "Zero-tolerance policy",
-        long: "Strict guidelines prevent bribery and corruption, ensuring transparency in all actions.",
+        title: "DATA PRIVACY",
+        short:
+          "Client confidentiality maintained through strict digital protocols.",
+        long: "We ensure confidentiality through strong digital protocols and responsible data handling.",
       },
     ],
   },
 ];
 
-// Carousel data derived from sustainabilitySections
-const carouselData = sustainabilitySections.map((section) => ({
-  title: section.title,
-  description: section.TagLine,
-  link: section.link,
-  image: "/green_power.jpg", // Using the same image for all for consistency
-}));
-
 const ScrollableRow = ({ topics, onCardClick }) => (
-  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 mt-4">
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-6">
     {topics.map((topic, i) => (
       <div
         key={i}
         onClick={() => onCardClick(topic)}
-        className="bg-[#F5F8F6] rounded-lg border shadow-md border-green-900 p-3 cursor-pointer transition-transform duration-200 hover:shadow-xl hover:scale-[1.02]"
+        className="bg-[#F5F8F6] rounded-lg border shadow-md border-green-900 p-4 cursor-pointer transition-transform duration-200 hover:shadow-xl hover:scale-[1.02]"
       >
-        <h3 className="text-base sm:text-lg md:text-xl font-semibold text-gray-800 mb-2">
+        <h3 className="text-lg font-semibold text-gray-800 mb-2">
           {topic.title}
         </h3>
-        <p className="text-sm sm:text-base text-gray-600">{topic.short}</p>
+        <p className="text-sm text-gray-600 leading-relaxed">{topic.short}</p>
       </div>
     ))}
   </div>
@@ -140,7 +139,6 @@ const Sustainability = () => {
   const scrollRef = useRef(null);
 
   useEffect(() => {
-    // Check if URL has a hash and scroll to that section
     if (window.location.hash) {
       const id = window.location.hash.replace("#", "");
       const element = document.getElementById(id);
@@ -154,28 +152,8 @@ const Sustainability = () => {
     }
   }, []);
 
-  const scroll = (dir) => {
-    if (scrollRef.current) {
-      scrollRef.current.scrollBy({
-        left: dir === "left" ? -300 : 300,
-        behavior: "smooth",
-      });
-    }
-  };
-
-  const scrollToSection = (sectionId) => {
-    const element = document.getElementById(sectionId);
-    if (element) {
-      // Update URL hash
-      window.history.pushState(null, null, `#${sectionId}`);
-      element.scrollIntoView({ behavior: "smooth", block: "start" });
-    }
-  };
-
   return (
     <div className="bg-white min-h-screen font-sans text-gray-800">
-      {/* Carousel Section */}
-
       {/* Banner */}
       <section className="relative h-[70vh] overflow-hidden">
         <img
@@ -189,15 +167,34 @@ const Sustainability = () => {
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+            className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
           >
             Sustainability
           </motion.h2>
         </div>
       </section>
 
+      {/* Header Intro */}
+      <section className="max-w-5xl mx-auto px-4 sm:px-6 md:px-8 py-10 text-center">
+        <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-green-900 mb-3">
+          Sustainability at Gourinex Industries Pvt Ltd
+        </h2>
+        <h3 className="text-lg sm:text-xl md:text-2xl text-gray-700 font-medium mb-4">
+          Empowering Progress Through Responsible Chemistry
+        </h3>
+        <p className="text-gray-600 leading-relaxed text-base sm:text-lg">
+          At Gourinex, sustainability is more than a policy — it’s our promise.
+          As an emerging force in specialty chemicals, we have adopted a
+          sustainability-first approach that balances economic growth,
+          environmental responsibility, and social impact. Guided by global best
+          practices from industry leaders and rooted in local commitment, we aim
+          to build a future where chemistry enhances life without compromising
+          the planet.
+        </p>
+      </section>
+
       {/* Main Sections */}
-      <div className="max-w-[1200px] w-full mx-auto px-4 sm:px-6 md:px-8 py-4 md:py-12 space-y-6 md:space-y-8">
+      <div className="max-w-[1200px] w-full mx-auto px-4 sm:px-6 md:px-8 py-10 space-y-12">
         {sustainabilitySections.map((section, index) => (
           <motion.div
             id={section.link}
@@ -206,31 +203,28 @@ const Sustainability = () => {
             whileInView="show"
             viewport={{ once: true, amount: 0.1 }}
             key={index}
-            className="w-full rounded-lg p-2 sm:p-4 md:p-6"
+            className="w-full"
           >
             <div
-              className={`flex flex-col w-full md:flex-row justify-center items-center gap-4 md:gap-6 ${
+              className={`flex flex-col w-full md:flex-row items-center gap-6 ${
                 index % 2 === 1 ? "md:flex-row-reverse" : ""
               }`}
             >
               <img
-                src={`${section.img}`}
-                // src="sustain1.jpeg"
-                className="w-full md:w-2/6 rounded-lg  shadow-md object-cover"
+                src={section.img}
+                className="w-full md:w-2/6 rounded-lg shadow-lg object-cover"
                 alt={section.title}
               />
-              {/* {console.log(section.img)}/ */}
               <div className="w-full md:w-3/5">
-                <h2 className="text-2xl sm:text-3xl uppercase md:text-4xl font-semibold text-green-900">
+                <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-green-900">
                   {section.title}
                 </h2>
-                <p className="text-gray-500 text-sm sm:text-base md:text-lg mt-1 italic">
+                <p className="text-gray-500 text-base sm:text-lg mt-1 italic">
                   {section.TagLine}
                 </p>
-                <p className="text-gray-600 text-sm sm:text-base md:text-lg leading-relaxed mt-2">
+                <p className="text-gray-600 text-sm sm:text-base md:text-lg leading-relaxed mt-3">
                   {section.description}
                 </p>
-
                 <ScrollableRow
                   topics={section.topics}
                   onCardClick={setSelectedTopic}
@@ -242,8 +236,10 @@ const Sustainability = () => {
       </div>
 
       {/* Performance & Impact Components */}
-      <PerformanceIndicators />
-      <ImpactStatement />
+      <div className="px-4 sm:px-6 md:px-8">
+        <PerformanceIndicators />
+        <ImpactStatement />
+      </div>
     </div>
   );
 };

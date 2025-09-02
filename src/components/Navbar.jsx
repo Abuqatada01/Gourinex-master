@@ -106,7 +106,7 @@ const Navbar = () => {
                     onClick={() => setIsIndustryOpen(!isIndustryOpen)}
                     className="text-sm lg:text-lg font-semibold text-black flex items-center gap-1 hover:text-[#1381c4] cursor-pointer transition"
                   >
-                    Industry{" "}
+                    Industries{" "}
                     <ChevronDown
                       className={`w-4 h-4 transition-transform ${
                         isIndustryOpen ? "rotate-180" : ""

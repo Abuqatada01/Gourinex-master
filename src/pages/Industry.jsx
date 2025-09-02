@@ -16,7 +16,7 @@ export default function Industry() {
     <section className="primary-bg text-gray-800">
       {/* Banner */}
       <div className="bg-gradient-to-r from-green-600 to-green-600 text-white py-20 text-center rounded-b-3xl shadow-xl">
-        <h1 className="text-5xl uppercase font-bold mb-4">
+        <h1 className="text-5xl primary-font uppercase font-bold mb-4">
           Pharmaceutical Industry
         </h1>
         <p className="text-lg max-w-xl mx-auto">

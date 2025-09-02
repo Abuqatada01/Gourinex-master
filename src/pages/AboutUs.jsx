@@ -6,6 +6,10 @@ import {
   ThumbsUp,
   ChevronLeft,
   ChevronRight,
+  Brain,
+  Recycle,
+  TreePine,
+  Badge,
 } from "lucide-react";
 import { Target, Globe, Award, Lightbulb, Shield } from "lucide-react";
 import {
@@ -129,7 +133,7 @@ const AboutUs = () => {
               variants={fadeIn("up", "tween", 0.1, 0.4)}
               initial="hidden"
               animate="show"
-              className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+              className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
             >
               About Us
             </motion.h2>
@@ -226,7 +230,7 @@ const AboutUs = () => {
       <FadeInWhenVisible>
         <div className="py-12 bg-gradient-to-br from-blue-50 via-teal-50 to-pink-50">
           <div className="max-w-6xl mx-auto px-4 text-center">
-            <h2 className="text-3xl lg:text-5xl uppercase font-bold bg-clip-text text-transparent bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7] mb-10">
+            <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold bg-clip-text text-transparent bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7] mb-10">
               Core Values
             </h2>
             <div className="max-w-4xl mx-auto text-center px-4 py-8">
@@ -255,69 +259,77 @@ const AboutUs = () => {
       {/* Why Us */}
       <motion.div
         variants={fadeIn("up", "spring", 0.4, 0.8)}
-        className="mb-24 px-8"
+        className="mb-24 px-6 sm:px-8"
       >
-        <h3 className="text-3xl font-bold text-center mb-8 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+        <h3 className="text-3xl uppercase font-bold text-center mb-6 sm:mb-8 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
           Why Choose Gourinex?
         </h3>
-        <p className="text-center text-gray-700 max-w-3xl mx-auto mb-12 text-lg">
-          We stand as more than just a chemical company. Our relentless pursuit
-          of excellence, commitment to innovation, and unwavering dedication to
-          client success set us apart.
+
+        <p className="text-center text-gray-700 max-w-3xl mx-auto mb-10 sm:mb-12 text-lg">
+          Delivering Trust. Backed by Science. At Gourinex Industries, we go
+          beyond chemistry — we build value through performance, partnerships,
+          and purpose.
         </p>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* Bento Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 auto-rows-[200px] gap-6">
           {[
             {
-              title: "Collaborative Approach",
-              desc: "We work closely with clients to tailor chemical solutions to their specific needs and goals.",
-              icon: <Users size={28} />,
+              title: "Deep Technical Expertise",
+              desc: "Backed by years of experience and strong industry references in chemistry, scale-up capability, and market-ready formulations.",
+              icon: "🧠",
               bg: "from-blue-400 to-blue-600",
+              size: "lg:col-span-2 lg:row-span-1", // bigger block
             },
             {
-              title: "Scientific Expertise",
-              desc: "Our team brings extensive experience to offer innovative, scientifically sound solutions.",
-              icon: <Lightbulb size={28} />,
+              title: "Agile & Customizable",
+              desc: "Quickly adapt to diverse market needs — from textile pretreatment agents to agrochemical emulsifiers.",
+              icon: "🔄",
               bg: "from-teal-400 to-teal-600",
+              size: "lg:col-span-2 lg:row-span-1",
             },
             {
-              title: "Custom Solutions",
-              desc: "We deliver bespoke chemical solutions that precisely meet your technical requirements.",
-              icon: <Target size={28} />,
+              title: "Responsible Manufacturing",
+              desc: "Eco-friendly processes: CO₂ reduction, effluent recycling, green chemistry, ISO-compliant safety.",
+              icon: "🌱",
               bg: "from-purple-400 to-purple-600",
+              size: "lg:col-span-2 lg:row-span-1",
             },
             {
-              title: "Global Perspective",
-              desc: "We leverage international resources to meet your supply chain and development goals.",
-              icon: <Globe size={28} />,
+              title: "Infrastructure",
+              desc: "Modern automation systems and labs for uncompromised throughput and quality.",
+              icon: "🧰",
               bg: "from-amber-400 to-amber-600",
+              size: "lg:col-span-2 lg:row-span-1", // tall box
             },
             {
-              title: "Quality Assurance",
-              desc: "We adhere to the highest standards in sourcing, production, and delivery.",
-              icon: <Shield size={28} />,
+              title: "Partner-Oriented",
+              desc: "We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier — we’re your long-term ally.We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier — we’re your long-term ally.",
+              icon: "🤝",
               bg: "from-red-400 to-red-600",
-            },
-            {
-              title: "Your Success",
-              desc: "We measure our success by the value and growth we help you achieve.",
-              icon: <Award size={28} />,
-              bg: "from-indigo-400 to-indigo-600",
+              size: "lg:col-span-4 lg:row-span-1", // wide box
             },
           ].map((item, index) => (
             <motion.div
               key={index}
               variants={fadeIn("up", "spring", index * 0.1, 0.8)}
-              whileHover={{ scale: 1.05 }}
-              className={`p-6 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 bg-gradient-to-br ${item.bg} text-white`}
+              whileHover={{ scale: 1.03, rotate: 0.5 }}
+              className={`relative p-6 rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 bg-gradient-to-br ${item.bg} text-white flex flex-col justify-between ${item.size}`}
             >
-              <div className="flex items-center mb-4">
-                <div className="p-3 rounded-lg bg-white/20 flex items-center justify-center mr-4">
+              {/* Icon */}
+              <div className="flex items-center gap-3 mb-">
+                <div className="text-3xl bg-white/20 rounded-lg p-2">
                   {item.icon}
                 </div>
-                <h4 className="text-xl font-bold">{item.title}</h4>
+                <h4 className="text-lg sm:text-xl lg:text-3xl font-bold">
+                  {item.title}
+                </h4>
               </div>
-              <p className="text-white/90">{item.desc}</p>
+
+              {/* Description */}
+              <p className="text-sm sm:text-base lg:text-xl text-white/90 leading-relaxed">
+                {item.desc}
+              </p>
             </motion.div>
           ))}
         </div>
@@ -325,18 +337,27 @@ const AboutUs = () => {
 
       {/* Number Counters */}
       <div className="bg-gray-100 text-black py-12">
-        <h3 className="text-center text-2xl lg:text-5xl uppercase font-bold text-[#1381c4] mb-8">
+        <h3 className="text-center text-2xl lg:text-5xl primary-font uppercase font-bold text-[#1381c4] mb-8">
           The Numbers Reflect Our Purpose
         </h3>
         <div className="max-w-6xl mx-auto px-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-7 gap-y-10 text-center">
           {[
-            { count: "1900+", label: "Happy Customers" },
-            { count: "550+", label: "Products" },
-            { count: "1900+", label: "Projects" },
-            { count: "25+", label: "Years Experience" },
-            { count: "50+", label: "Countries Served" },
-            { count: "25+", label: "Years Working" },
-            { count: "50+", label: "Countries Serve" },
+            { count: "85%", label: "product portfolio is designed " },
+            {
+              count: "65%",
+              label: " raw materials are sourced from audited suppliers",
+            },
+            {
+              count: "47%",
+              label: " formulations are developed with low-foam",
+            },
+            { count: "25%", label: "workforce is under the age of 30" },
+            {
+              count: "3",
+              label: "patent-pending formulations under development",
+            },
+            { count: "1", label: "central commitment: To lead with purpose," },
+            { count: "100%", label: "in-house R&D" },
           ].map((stat, i) => (
             <Counter
               key={i}

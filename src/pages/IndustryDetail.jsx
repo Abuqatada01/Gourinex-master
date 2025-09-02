@@ -1,19 +1,17 @@
 import React, { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
-import { X } from "lucide-react";
-
-// Assuming this is your data source
+import { X, Download, CheckCircle } from "lucide-react";
 import industriesData from "../data";
+import { fadeIn } from "../Reactbits/motion";
 
-// Slugify helper
 const slugify = (text) =>
   text
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/(^-|-$)/g, "");
 
-// Modern Modal Component with Download Functionality
+// Modal Component
 const Modal = ({ show, onClose, data }) => {
   const handleDownload = () => {
     if (data.fileLink) {
@@ -33,23 +31,23 @@ const Modal = ({ show, onClose, data }) => {
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4"
         >
           <motion.div
-            initial={{ scale: 0.9, opacity: 0 }}
-            animate={{ scale: 1, opacity: 1 }}
-            exit={{ scale: 0.9, opacity: 0 }}
-            transition={{ duration: 0.2 }}
-            className="bg-white rounded-lg p-6 max-w-md w-full relative shadow-xl"
+            initial={{ y: 50, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            exit={{ y: 50, opacity: 0 }}
+            transition={{ duration: 0.3 }}
+            className="bg-white rounded-2xl p-8 max-w-lg w-full relative shadow-2xl"
           >
             <button
               onClick={onClose}
-              className="absolute top-3 right-3 white-text hover:text-black transition-colors"
+              className="absolute top-4 right-4 text-gray-400 hover:text-black transition-colors"
               aria-label="Close modal"
             >
-              <X size={20} />
+              <X size={24} />
             </button>
-            <h3 className="text-xl font-bold white-text mb-4">
+            <h3 className="text-2xl font-bold text-gray-900 mb-4">
               {data.name || "TDS Information"}
             </h3>
-            <div className="space-y-3 text-sm white-text mb-6">
+            <div className="space-y-2 text-gray-700 mb-6 text-sm">
               <p>
                 <strong>Companies:</strong> {data.companies || "N/A"}
               </p>
@@ -62,9 +60,9 @@ const Modal = ({ show, onClose, data }) => {
             </div>
             <button
               onClick={handleDownload}
-              className="w-full bg-green-700 white-text py-2 rounded-md hover:bg-green-800 transition-colors font-medium"
+              className="w-full flex items-center justify-center gap-2 bg-green-700 text-white py-3 rounded-lg hover:bg-green-800 transition-colors font-medium shadow-md"
             >
-              Download TDS
+              <Download size={18} /> Download TDS
             </button>
           </motion.div>
         </motion.div>
@@ -92,7 +90,7 @@ const IndustryDetail = () => {
         </p>
         <Link
           to="/"
-          className="text-green-700 underline text-lg transition-colors hover:text-green-800"
+          className="text-green-700 underline text-lg hover:text-green-800 transition-colors"
         >
           Back to Industries
         </Link>
@@ -106,70 +104,85 @@ const IndustryDetail = () => {
   };
 
   return (
-    <div className="primary-bg w-full min-h-screen white-text font-sans">
+    <div className="primary-bg w-full min-h-screen font-sans">
       {/* Hero Section */}
-      <section className="relative w-full h-72 md:h-96 overflow-hidden">
+      <section className="relative h-[70vh] overflow-hidden">
         <img
-          src={"/gourinexbanner.jpg"}
-          alt={industry.industry}
-          className="w-full h-full object-cover"
+          src="/gourinexbanner.jpg"
+          alt="Industry banner"
+          className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-black/60 flex items-center justify-center">
-          <h1 className="white-text text-3xl md:text-5xl uppercase font-bold text-center tracking-tight px-4">
+        <div className="absolute inset-0 bg-gradient-to-b from-black/60 to-black/40"></div>
+        <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
+          <motion.h2
+            variants={fadeIn("up", "tween", 0.1, 0.4)}
+            initial="hidden"
+            animate="show"
+            className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+          >
             {industry.industry}
-          </h1>
+          </motion.h2>
         </div>
       </section>
 
-      {/* Description Section */}
-      <section className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-3 py-12">
-        <p className="white-text text-lg leading-relaxed text-center">
-          {industry.description ||
-            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."}
-        </p>
+      {/* Description */}
+      <section className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12">
+        <motion.div
+          variants={fadeIn("up", "tween", 0.1, 0.4)}
+          initial="hidden"
+          animate="show"
+          className="bg-white/10 backdrop-blur-md rounded-2xl p-6 md:p-10 text-center shadow-lg"
+        >
+          <p className="text-lg leading-relaxed text-gray-800">
+            {industry.description}
+          </p>
+        </motion.div>
       </section>
 
-      {/* Products Section */}
-      <section className=" mx-auto lg:mx-[5rem] 2xl:mx-[6rem] px-4 pb-16">
-        <h2 className="text-5xl uppercase font-semibold text-center white-text mb-8">
+      {/* Products */}
+      <section className="mx-auto lg:mx-[5rem] 2xl:mx-[6rem] px-4 pb-16">
+        <h2 className="text-4xl font-bold text-center text-white mb-12">
           Featured Products
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {industry.cards.map((card, index) => (
             <motion.div
               key={index}
-              className="tertiary-bg rounded-lg shadow-sm border border-gray-100 p-6 flex flex-col justify-between"
-              whileHover={{
-                y: -4,
-                boxShadow:
-                  "0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -2px rgba(0,0,0,0.05)",
-              }}
-              transition={{ duration: 0.2 }}
+              className="rounded-2xl bg-white/5 border border-white/10 p-6 flex flex-col justify-between shadow-md hover:shadow-2xl hover:bg-white/10 transition-all"
+              whileHover={{ y: -6 }}
             >
               <div>
-                <div className="secondary-bg accent-text px-3 py-1 rounded-full text-xs font-semibold inline-block mb-4">
+                <div className="inline-block bg-green-700 text-white px-3 py-1 rounded-full text-xs font-semibold mb-4">
                   {card.category}
                 </div>
-                <h3 className="text-2xl font-semibold white-text mb-2">
+                <h3 className="text-2xl font-bold text-white mb-3">
                   {card.name}
                 </h3>
-                <div className="space-y-2 text-sm white-text">
-                  <p className="text-md lg:text-lg ">
-                    <strong>Formula:</strong> {card.formula}
-                  </p>
-                  <p className=" text-md lg:text-lg ">
-                    <strong>Details:</strong> {card.productDetails}
-                  </p>
-                </div>
+                <p className="text-sm text-gray-800 mb-2">
+                  <strong>Formula:</strong> {card.formula}
+                </p>
+                <p className="text-sm text-gray-800 mb-4">
+                  <strong>Details:</strong> {card.productDetails}
+                </p>
+                {card.benefits && (
+                  <ul className="space-y-1 mb-4">
+                    {card.benefits.map((b, i) => (
+                      <li
+                        key={i}
+                        className="flex items-center gap-2 text-gray-800 text-sm"
+                      >
+                        <CheckCircle size={14} className="text-green-500" /> {b}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </div>
-              <div className="mt-6">
-                <button
-                  onClick={() => handleShowTDS(card)}
-                  className="w-full accent-bg primary-text py-2 rounded-md hover:bg-green-800 transition-colors font-medium"
-                >
-                  View TDS
-                </button>
-              </div>
+              <button
+                onClick={() => handleShowTDS(card)}
+                className="mt-auto bg-green-700 text-white py-2 rounded-lg hover:bg-green-800 transition-colors font-medium w-full"
+              >
+                View TDS
+              </button>
             </motion.div>
           ))}
         </div>
@@ -179,7 +192,7 @@ const IndustryDetail = () => {
       <Modal
         show={showTDSModal}
         onClose={() => setShowTDSModal(false)}
-        data={selectedProductData || industry.clientData}
+        data={selectedProductData || {}}
       />
     </div>
   );

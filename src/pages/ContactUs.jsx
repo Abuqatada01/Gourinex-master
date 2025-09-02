@@ -20,7 +20,7 @@ const ContactUs = () => {
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+            className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
           >
             Contact Us
           </motion.h2>
@@ -37,7 +37,7 @@ const ContactUs = () => {
           {/* Address 1 */}
           <div className="bg-white p-6 rounded-xl shadow-md transition-transform duration-300 hover:shadow-lg">
             <h3 className="text-xl font-semibold text-green-700 mb-4">
-              Head Office
+              Corporate Office
             </h3>
             <div className="flex items-start mb-4">
               <svg
@@ -61,8 +61,8 @@ const ContactUs = () => {
                 />
               </svg>
               <p className="text-black">
-                601, Western Edge-I, 6th floor, Western Express Highway,
-                Borivali (East), Mumbai 400 066
+                201, Rishi Tower 2, A-Wing, Ghertenpada, Near Sant Mira Bai
+                Road, WE Highway, Dahisar East, Mumbai - 400068
               </p>
             </div>
             <div className="flex items-center mb-4">
@@ -80,7 +80,7 @@ const ContactUs = () => {
                   d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
                 />
               </svg>
-              <p className="text-black">022 4080 5200</p>
+              <p className="text-black"> +91-9619228682</p>
             </div>
             <div className="flex items-center mb-6">
               <svg
@@ -97,7 +97,7 @@ const ContactUs = () => {
                   d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
                 />
               </svg>
-              <p className="text-black">mktg@ultimachem.com</p>
+              <p className="text-black">info@gourinex-industries.com</p>
             </div>
             <div className="h-64 rounded-lg overflow-hidden shadow-md">
               <iframe
@@ -115,7 +115,7 @@ const ContactUs = () => {
           {/* Address 2 */}
           <div className="bg-white p-6 rounded-xl shadow-md transition-transform duration-300 hover:shadow-lg">
             <h3 className="text-xl font-semibold text-green-700 mb-4">
-              Registered Office
+              Factory Address
             </h3>
             <div className="flex items-start mb-4">
               <svg
@@ -139,8 +139,8 @@ const ContactUs = () => {
                 />
               </svg>
               <p className="text-black">
-                1/9, Dhake Colony, 1st floor, Behind R-Mall, Mulund West, Mumbai
-                400080
+                Plot no. 2510, Road no. 25, Chemical Zone, Sarigam GIDC, Valsad
+                - 396155, Gujarat, India.
               </p>
             </div>
             <div className="flex items-center mb-4">
@@ -158,7 +158,7 @@ const ContactUs = () => {
                   d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
                 />
               </svg>
-              <p className="text-black">022 4080 5200</p>
+              <p className="text-black"> +91-9619228682</p>
             </div>
             <div className="flex items-center mb-6">
               <svg
@@ -175,7 +175,7 @@ const ContactUs = () => {
                   d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
                 />
               </svg>
-              <p className="text-black">mktg@ultimachem.com</p>
+              <p className="text-black">info@gourinex-industries.com</p>
             </div>
             <div className="h-64 rounded-lg overflow-hidden shadow-md">
               <iframe

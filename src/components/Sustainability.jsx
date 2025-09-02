@@ -122,7 +122,7 @@ const Sustainability = () => {
         id="sustainability"
         className="w-full flex flex-col justify-center items-center py-16"
       >
-        <h2 className="text-3xl lg:text-5xl uppercase font-bold text-center mb-10">
+        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10">
           Sustainability
         </h2>
 

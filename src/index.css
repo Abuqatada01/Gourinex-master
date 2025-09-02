@@ -101,6 +101,20 @@ html {
   color: #E6E6E6;
 } */
 
+.primary-font {
+  font-family: "League Spartan", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.secondary-font {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
 .primary-bg {
   background-color: #ffff;
 }

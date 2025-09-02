@@ -1,20 +1,72 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
-import { fadeIn, zoomIn } from "../Reactbits/motion";
+import { fadeIn } from "../Reactbits/motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 
 export default function Index() {
   const [shareVisible, setShareVisible] = useState(false);
 
+  // Event Data
+  const events = [
+    {
+      title: "Yarnex – Mumbai 2025",
+      date: "Thu, 27 Nov, 2025 – Sat, 29 Nov, 2025",
+      venue: "Bombay Exhibition Centre, Mumbai, India",
+      image:
+        "https://tse4.mm.bing.net/th/id/OIP.-S51hXahizhy5VJm_QYg-gAAAA?pid=Api&P=0&h=180",
+      description: "Apparel & Fashion | Textiles & Fabrics | Cotton Yarn",
+    },
+    {
+      title: "Global ChemShow – International Exhibition 2025",
+      date: "18 – 19 Dec, 2025 | 9:00 am to 6:00 pm",
+      venue: "Bombay Exhibition Centre, Goregaon (East), Mumbai",
+      image:
+        "https://tse2.mm.bing.net/th/id/OIP.Uq30VYp4OL90YYvbv0d4nQAAAA?pid=Api&P=0&h=180",
+      description:
+        "Specialty chemicals, agrochemicals, fertilizers, lab chemicals, home & personal care ingredients, paint, coatings & inks, dyes, textile chemicals, flavors, fragrances, and water treatment chemicals.",
+    },
+    {
+      title: "ChemExpo India 2026",
+      date: "29 – 30 April, 2026 | 10:00 am to 6:30 pm",
+      venue: "Halls 2, 3, 4 & 6, Bombay Exhibition Centre, Mumbai",
+      image:
+        "https://tse4.mm.bing.net/th/id/OIP.cXtBiEfvKFIzgu2Oeu-uhgAAAA?pid=Api&P=0&h=180",
+      description:
+        "Agrochemicals Intermediates | Flavours & Fragrances | Home & Personal Care Ingredients | Specialty Chemicals | Textile Chemicals | Water Treatment Chemicals",
+    },
+  ];
+
+  // News Data
+  const news = [
+    {
+      title:
+        "Gourinex Industries Pvt Ltd Opens New Textile & Agro Chemical Manufacturing Facility in Gujarat",
+      date: "01st September 2025",
+      image:
+        "https://sdmntprnorthcentralus.oaiusercontent.com/files/00000000-338c-622f-a7c0-810012e1b1e4/raw?se=2025-09-02T19%3A10%3A47Z&sp=r&sv=2024-08-04&sr=b&scid=161ce654-a36a-57f8-9201-1c09a3e18bfc&skoid=04233560-0ad7-493e-8bf0-1347c317d021&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-09-02T07%3A35%3A07Z&ske=2025-09-03T07%3A35%3A07Z&sks=b&skv=2024-08-04&sig=T%2B2jzPcXr%2BTEZ2sbSnG55h3VV4D2KftOg3QnaEUb/9w%3D",
+      content: `
+Gourinex Industries Pvt Ltd has officially inaugurated its advanced chemical manufacturing facility in Gujarat, India, marking a major milestone in its journey to serve both the textile and agrochemical industries with sustainable, high-performance solutions.
+
+The facility represents a multi-crore investment aimed at boosting India’s capacity in specialty textile auxiliaries, emulsifiers, and surfactants, while reinforcing Gourinex’s commitment to quality, environmental responsibility, and customer-centric operations.
+
+Built to meet ISO 9001 (Quality), ISO 14001 (Environment), and ISO 45001 (Health & Safety) standards, the plant combines modern technology with eco-conscious processes, including water reuse systems that enable up to 50% recovery after treatment.
+
+“This new facility is not just an expansion—it’s our pledge to India’s future-ready chemical industry,” said a spokesperson for Gourinex Industries Pvt Ltd. “From brighter shades and softer fabrics in textiles to more efficient formulations in agrochemicals, we aim to provide solutions that are eco-friendly, cost-effective, and scalable.”
+
+The inauguration was attended by local industry leaders, suppliers, and partners who welcomed the company’s dual focus on textile processing and agrochemical solutions.
+
+Strategically located near India’s leading textile clusters and agricultural belts, the new plant strengthens Gourinex’s ability to deliver specialty chemicals for scouring, bleaching, dyeing, and finishing, alongside emulsifiers and surfactants that enhance crop protection and agricultural productivity.
+      `,
+    },
+  ];
+
   return (
     <div className="w-full min-h-screen bg-news-bg font-['Open_Sans']">
-      {/* Wrapper */}
-
       {/* Hero Section */}
       <section className="relative h-[70vh] overflow-hidden">
         <img
           src="/gourinexbanner.jpg"
-          alt="Sustainability banner"
+          alt="News banner"
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/60"></div>
@@ -23,15 +75,16 @@ export default function Index() {
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl  bg-white text-black p-8 sm:text-4xl md:text-5xl uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+            className="text-3xl bg-white text-black p-4 sm:p-6 md:p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold tracking-tight rounded-md"
           >
             News And Events
           </motion.h2>
         </div>
       </section>
+
       <div className="max-w-[1600px] mx-auto">
         {/* Events Section */}
-        <div className="px-4 sm:px-8  lg:px-20 mb-20">
+        <div className="px-4 sm:px-8 lg:px-20 mt-8 mb-20">
           <h2 className="text-center uppercase text-[22px] sm:text-[26px] lg:text-[32px] font-bold text-black mb-10">
             Events
           </h2>
@@ -44,7 +97,7 @@ export default function Index() {
                   .getElementById("events-scroll")
                   .scrollBy({ left: -320, behavior: "smooth" })
               }
-              className="absolute left-[-2.5rem] top-1/2 -translate-y-1/2 z-10 p-2 bg-[#199b9d] text-white rounded-full shadow-md hover:bg-white hover:text-[#199b9d] transition"
+              className="absolute left-0 -translate-y-1/2 top-1/2 z-10 p-2 bg-[#199b9d] text-black rounded-full shadow-md hover:bg-white hover:text-[#199b9d] transition"
             >
               <ChevronLeft />
             </button>
@@ -54,33 +107,36 @@ export default function Index() {
                   .getElementById("events-scroll")
                   .scrollBy({ left: 320, behavior: "smooth" })
               }
-              className="absolute right-[-2.5rem] top-1/2 -translate-y-1/2 z-10 p-2 bg-[#199b9d] text-white rounded-full shadow-md hover:bg-white hover:text-[#199b9d] transition"
+              className="absolute right-0 -translate-y-1/2 top-1/2 z-10 p-2 bg-[#199b9d] text-black rounded-full shadow-md hover:bg-white hover:text-[#199b9d] transition"
             >
               <ChevronRight />
             </button>
 
-            {/* Scrollable Event Cards */}
+            {/* Event Cards */}
             <div
               id="events-scroll"
-              className="flex justify-center ite overflow-x-auto w-[100%] gap-6 px-2 scrollbar-hide [&::-webkit-scrollbar]:hidden scroll-smooth snap-x snap-mandatory"
+              className="flex overflow-x-auto w-full gap-6 px-2 scrollbar-hide [&::-webkit-scrollbar]:hidden scroll-smooth snap-x snap-mandatory"
             >
-              {[1, 2, 3, 4].map((_, index) => (
+              {events.map((event, index) => (
                 <div
                   key={index}
-                  className="flex-1 min-w-[50%] sm:min-w-[45%] lg:min-w-[49%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
+                  className="flex-1 min-w-[85%] sm:min-w-[60%] lg:min-w-[45%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
                 >
                   <div className="w-full sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-xl overflow-hidden">
                     <img
-                      src="https://i.pinimg.com/1200x/b2/75/33/b27533b4177c41545dfb178aa16f2ff7.jpg"
-                      alt="Event Image"
-                      className="h-full w-full object-cover"
+                      src={event.image}
+                      alt={event.title}
+                      className="h-full text-black w-full object-cover"
                     />
                   </div>
-                  <div className="flex-1">
-                    <p className="text-base lg:text-xl text-black leading-relaxed">
-                      Lorem Ipsum is simply dummy text of the printing and
-                      typesetting industry. Lorem Ipsum has been the industry's
-                      standard dummy text ever since the 1500s...
+                  <div className="flex-1 flex flex-col justify-center">
+                    <h3 className="font-semibold text-black text-lg lg:text-xl mb-2">
+                      {event.title}
+                    </h3>
+                    <p className="text-sm text-gray-600 mb-1">{event.date}</p>
+                    <p className="text-sm text-gray-600 mb-2">{event.venue}</p>
+                    <p className="text-sm text-gray-800 leading-relaxed">
+                      {event.description}
                     </p>
                   </div>
                 </div>
@@ -95,127 +151,29 @@ export default function Index() {
             News
           </h2>
 
-          {/* News Row 1 */}
-          <div className="flex  flex-col lg:flex-row gap-10 mb-10 p-6 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300">
-            <div className="w-full lg:w-[45%] xl:w-[50%] h-[300px] sm:h-[400px] lg:h-[300px] xl:h-[350px] rounded-xl overflow-hidden">
-              <img
-                src="https://i.pinimg.com/736x/6f/7a/08/6f7a08d77aeabbbeb053882fabcea148.jpg"
-                alt="News Image"
-                className="w-full h-full object-cover"
-              />
-            </div>
-            <div className="flex-1 flex items-start">
-              <div className="w-full ">
-                <h3 className="font-semibold text-lg">
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                  Cumque, nesciunt dolore, vitae ab, accusamus non debitis
-                  dolorum ut eligendi ex rem! Perspiciatis soluta nihil ex
-                  consequuntur corrupti ab neque quam.
+          {news.map((item, index) => (
+            <div
+              key={index}
+              className="flex flex-col lg:flex-row gap-8 mb-10 p-6 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300"
+            >
+              <div className="w-full lg:w-[45%] h-[250px] sm:h-[300px] lg:h-[350px] rounded-xl overflow-hidden">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  className="w-full text-black h-full object-cover"
+                />
+              </div>
+              <div className="flex-1 flex flex-col justify-start">
+                <h3 className="font-semibold text-lg lg:text-xl mb-2 text-black">
+                  {item.title}
                 </h3>
-                <p className="text-base lg:text-lg h-[15rem] overflow-scroll text-black leading-relaxed">
-                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
-                  Adipisci earum illo atque autem non saepe tempora! Laborum
-                  quis, odit illum tenetur dicta perferendis, a eaque voluptas
-                  iusto numquam, enim rem? Possimus odit illo aspernatur commodi
-                  voluptates rem consequatur iure cumque non illum praesentium
-                  accusamus ipsum quia, explicabo cupiditate ab? Autem illum
-                  pariatur dolorem quod, quo necessitatibus quae suscipit
-                  laboriosam quibusdam? Vero assumenda quisquam pariatur,
-                  provident libero voluptas architecto possimus enim ad magni
-                  fuga voluptates accusantium voluptatum fugiat blanditiis
-                  ducimus labore sed consequuntur necessitatibus praesentium,
-                  iusto omnis quae? Vitae, similique deserunt? Minus non
-                  praesentium nesciunt sunt quis enim tempore nihil ipsum, natus
-                  soluta tempora deserunt impedit ut corporis repudiandae autem?
-                  Laboriosam, quos animi? Nostrum ad, ea maiores delectus
-                  repudiandae labore ducimus. Error pariatur dolore qui ad nisi.
-                  Beatae aliquam vero dolor recusandae obcaecati pariatur sequi
-                  nostrum dolorem possimus, at nesciunt sit eius! Hic sit dicta
-                  soluta voluptatum eum quaerat vitae sunt? Inventore, minima?
-                  Nulla, vel enim quis quos commodi unde! Aliquam vero debitis
-                  odio fugiat quisquam adipisci neque iusto! Mollitia error
-                  earum sunt velit id ipsum deleniti doloremque impedit! Error,
-                  minima. Ducimus facilis blanditiis fuga facere iure quaerat
-                  distinctio ullam veritatis deleniti ratione, a assumenda nobis
-                  voluptatum in nesciunt explicabo. Nam ut labore laborum saepe,
-                  aliquam culpa! Magnam voluptatem dignissimos necessitatibus?
-                  Dolorem, deserunt. Alias obcaecati labore veritatis adipisci,
-                  optio animi ratione sint laborum praesentium at aliquid iure
-                  amet dicta architecto facilis aliquam ullam voluptate maxime
-                  nobis! Veniam veritatis totam voluptas! Dicta. Ea provident
-                  obcaecati at numquam amet deserunt officiis expedita quis
-                  veniam cumque, eveniet non animi dignissimos, modi accusamus
-                  labore unde a aperiam minus itaque laudantium nisi hic.
-                  Facere, commodi velit. Quos minima reiciendis officia
-                  voluptates amet harum recusandae quae? Sequi ullam nostrum
-                  excepturi tempora, at, facilis aspernatur sint, cumque soluta
-                  praesentium atque! Ex odit deleniti iure blanditiis
-                  voluptatibus vitae laudantium!
+                <p className="text-sm text-gray-500 mb-4">{item.date}</p>
+                <p className="text-sm sm:text-base lg:text-lg text-black leading-relaxed whitespace-pre-line">
+                  {item.content}
                 </p>
               </div>
             </div>
-          </div>
-
-          {/* News Row 2 */}
-          <div className="flex flex-col lg:flex-row gap-10 p-6 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300">
-            <div className="flex-1 flex items-center order-2 lg:order-1">
-              <div className="w-full ">
-                <h3 className="font-semibold text-lg">
-                  Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                  Cumque, nesciunt dolore, vitae ab, accusamus non debitis
-                  dolorum ut eligendi ex rem! Perspiciatis soluta nihil ex
-                  consequuntur corrupti ab neque quam.
-                </h3>
-                <p className="text-base lg:text-lg h-[15rem] overflow-scroll text-black leading-relaxed">
-                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
-                  Adipisci earum illo atque autem non saepe tempora! Laborum
-                  quis, odit illum tenetur dicta perferendis, a eaque voluptas
-                  iusto numquam, enim rem? Possimus odit illo aspernatur commodi
-                  voluptates rem consequatur iure cumque non illum praesentium
-                  accusamus ipsum quia, explicabo cupiditate ab? Autem illum
-                  pariatur dolorem quod, quo necessitatibus quae suscipit
-                  laboriosam quibusdam? Vero assumenda quisquam pariatur,
-                  provident libero voluptas architecto possimus enim ad magni
-                  fuga voluptates accusantium voluptatum fugiat blanditiis
-                  ducimus labore sed consequuntur necessitatibus praesentium,
-                  iusto omnis quae? Vitae, similique deserunt? Minus non
-                  praesentium nesciunt sunt quis enim tempore nihil ipsum, natus
-                  soluta tempora deserunt impedit ut corporis repudiandae autem?
-                  Laboriosam, quos animi? Nostrum ad, ea maiores delectus
-                  repudiandae labore ducimus. Error pariatur dolore qui ad nisi.
-                  Beatae aliquam vero dolor recusandae obcaecati pariatur sequi
-                  nostrum dolorem possimus, at nesciunt sit eius! Hic sit dicta
-                  soluta voluptatum eum quaerat vitae sunt? Inventore, minima?
-                  Nulla, vel enim quis quos commodi unde! Aliquam vero debitis
-                  odio fugiat quisquam adipisci neque iusto! Mollitia error
-                  earum sunt velit id ipsum deleniti doloremque impedit! Error,
-                  minima. Ducimus facilis blanditiis fuga facere iure quaerat
-                  distinctio ullam veritatis deleniti ratione, a assumenda nobis
-                  voluptatum in nesciunt explicabo. Nam ut labore laborum saepe,
-                  aliquam culpa! Magnam voluptatem dignissimos necessitatibus?
-                  Dolorem, deserunt. Alias obcaecati labore veritatis adipisci,
-                  optio animi ratione sint laborum praesentium at aliquid iure
-                  amet dicta architecto facilis aliquam ullam voluptate maxime
-                  nobis! Veniam veritatis totam voluptas! Dicta. Ea provident
-                  obcaecati at numquam amet deserunt officiis expedita quis
-                  veniam cumque, eveniet non animi dignissimos, modi accusamus
-                  labore unde a aperiam minus itaque laudantium nisi hic.
-                  Facere, commodi velit. Quos minima reiciendis officia
-                  voluptates amet harum recusandae quae? Sequi ullam nostrum
-                  excepturi tempora, at, facilis aspernatur sint, cumque soluta
-                  praesentium atque! Ex odit deleniti iure blanditiis
-                  voluptatibus vitae laudantium!
-                </p>
-              </div>
-            </div>
-            <div className="w-full lg:w-[45%] xl:w-[50%] h-[300px] sm:h-[400px] lg:h-[300px] xl:h-[350px] rounded-xl overflow-hidden order-1 lg:order-2">
-              <img
-                src="https://i.pinimg.com/1200x/6d/26/9f/6d269fa36808aad6e97a3cb18ec18020.jpg"
-                alt="News Image"
-                className="w-full h-full object-cover"
-              />
-            </div>
-          </div>
+          ))}
         </div>
       </div>
     </div>

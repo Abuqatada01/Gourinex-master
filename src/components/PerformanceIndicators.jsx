@@ -4,17 +4,17 @@ const PerformanceIndicators = () => {
   const indicators = [
     {
       parameter: "Recycled Process Water",
-      current: "14%",
-      target2026: "25%",
-      longTerm: "50% by 2028",
+      current: "50%",
+      target2026: "75%",
+      longTerm: "90",
       color: "bg-blue-100",
       textColor: "text-blue-800",
       borderColor: "border-blue-300",
     },
     {
-      parameter: "GHG Reduction/MT",
+      parameter: "GHG (greenhouse gas) Reduction/MT",
       current: "Baseline",
-      target2026: "-12%",
+      target2026: "25%",
       longTerm: "Carbon-neutral by 2035",
       color: "bg-green-100",
       textColor: "text-green-800",
@@ -22,9 +22,9 @@ const PerformanceIndicators = () => {
     },
     {
       parameter: "Hazardous Waste Reused",
-      current: "5%",
-      target2026: "20.0%",
-      longTerm: "50% by 2028",
+      current: "50%",
+      target2026: "75%",
+      longTerm: "90",
       color: "bg-amber-100",
       textColor: "text-amber-800",
       borderColor: "border-amber-300",
@@ -42,7 +42,7 @@ const PerformanceIndicators = () => {
       parameter: "% Products with SDS",
       current: "92%",
       target2026: "100%",
-      longTerm: "Maintain 500, ISO",
+      longTerm: "Maintain",
       color: "bg-indigo-100",
       textColor: "text-indigo-800",
       borderColor: "border-indigo-300",
@@ -51,7 +51,7 @@ const PerformanceIndicators = () => {
       parameter: "Certifications",
       current: "ISO 9001",
       target2026: "ISO 14001",
-      longTerm: "45003",
+      longTerm: "SA 8000, ISO 45001",
       color: "bg-pink-100",
       textColor: "text-pink-800",
       borderColor: "border-pink-300",
@@ -59,7 +59,7 @@ const PerformanceIndicators = () => {
     {
       parameter: "Biodegradable Products",
       current: "34%",
-      target2026: "50.0%",
+      target2026: "50%",
       longTerm: "75% by 2030",
       color: "bg-teal-100",
       textColor: "text-teal-800",
@@ -76,7 +76,7 @@ const PerformanceIndicators = () => {
         Sustainability and Progress Metrics (2025-2035)
       </p>
 
-      <div className=" rounded-xl shadow-md overflow-hidden">
+      <div className="rounded-xl shadow-md overflow-hidden">
         <div className="overflow-x-auto">
           <table className="w-full">
             <thead>
@@ -105,17 +105,17 @@ const PerformanceIndicators = () => {
                     {indicator.parameter}
                   </td>
                   <td className="px-6 py-4 whitespace-nowrap">
-                    <span className="inline-block py-1 px-3 rounded-full  font-bold shadow-sm">
+                    <span className="inline-block py-1 px-3 rounded-full font-bold shadow-sm">
                       {indicator.current}
                     </span>
                   </td>
                   <td className="px-6 py-4 whitespace-nowrap">
-                    <span className="inline-block py-1 px-3 rounded-full  font-bold shadow-sm">
+                    <span className="inline-block py-1 px-3 rounded-full font-bold shadow-sm">
                       {indicator.target2026}
                     </span>
                   </td>
                   <td className="px-6 py-4 whitespace-nowrap">
-                    <span className="inline-block py-1 px-3 rounded-full  font-bold shadow-sm">
+                    <span className="inline-block py-1 px-3 rounded-full font-bold shadow-sm">
                       {indicator.longTerm}
                     </span>
                   </td>

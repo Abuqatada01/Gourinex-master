@@ -29,7 +29,7 @@ const AboutUs = () => {
           </div>
 
           {/* Heading */}
-          <h2 className="text-4xl md:text-5xl font-bold leading-tight">
+          <h2 className="text-4xl md:text-5xl primary-font font-bold leading-tight">
             You’re Not Alone, <br /> We’re Here.
           </h2>
 
