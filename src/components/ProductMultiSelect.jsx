@@ -26,7 +26,7 @@ const ProductMultiSelect = ({ selected, setSelected }) => {
 
   return (
     <div className="relative w-full" ref={dropdownRef}>
-      <label className="block text-sm font-medium text-gray-700 mb-1">
+      <label className="block text-sm secondary-font font-medium text-gray-700 mb-1">
         Product List
       </label>
       <div

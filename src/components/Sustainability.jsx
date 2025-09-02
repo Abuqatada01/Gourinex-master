@@ -157,15 +157,15 @@ const Sustainability = () => {
 
                   <div className="p-4 flex flex-col justify-between h-[220px]">
                     <div>
-                      <h3 className="text-base sm:text-lg md:text-xl font-semibold mb-2 break-words">
+                      <h3 className="text-base sm:text-lg secondary-font md:text-xl secondary-fontfont-semibold mb-2 break-words">
                         {item.title}
                       </h3>
-                      <p className="text-xs sm:text-sm md:text-base opacity-80 leading-relaxed line-clamp-3">
+                      <p className="text-xs sm:text-sm secondary-font md:text-base opacity-80 leading-relaxed line-clamp-3">
                         {item.description}
                       </p>
                     </div>
                     <div className="mt-4">
-                      <button className="flex items-center text-xs sm:text-sm md:text-base font-semibold text-[#1381c4] hover:underline">
+                      <button className="flex items-center text-xs sm:text-sm secondary-font md:text-base font-semibold text-[#1381c4] hover:underline">
                         Read More
                         <ArrowUpRight
                           size={20}

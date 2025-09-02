@@ -36,7 +36,7 @@ const ContactUs = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mb-16">
           {/* Address 1 */}
           <div className="bg-white p-6 rounded-xl shadow-md transition-transform duration-300 hover:shadow-lg">
-            <h3 className="text-xl font-semibold text-green-700 mb-4">
+            <h3 className="text-xl secondary-fontfont-semibold text-green-700 mb-4">
               Corporate Office
             </h3>
             <div className="flex items-start mb-4">
@@ -114,7 +114,7 @@ const ContactUs = () => {
 
           {/* Address 2 */}
           <div className="bg-white p-6 rounded-xl shadow-md transition-transform duration-300 hover:shadow-lg">
-            <h3 className="text-xl font-semibold text-green-700 mb-4">
+            <h3 className="text-xl secondary-fontfont-semibold text-green-700 mb-4">
               Factory Address
             </h3>
             <div className="flex items-start mb-4">
@@ -193,7 +193,7 @@ const ContactUs = () => {
 
         {/* Contact Form */}
         <div className="bg-white p-8 rounded-xl shadow-md max-w-8xl mx-auto">
-          <h3 className="text-2xl font-bold text-center text-green-800 mb-8">
+          <h3 className="text-2xl secondary-font font-bold text-center text-green-800 mb-8">
             Get In Touch
           </h3>
           <form className="space-y-6">
@@ -201,7 +201,7 @@ const ContactUs = () => {
               <div>
                 <label
                   htmlFor="name"
-                  className="block text-sm font-medium text-gray-800 mb-1"
+                  className="block text-sm secondary-font font-medium text-gray-800 mb-1"
                 >
                   Name *
                 </label>
@@ -215,7 +215,7 @@ const ContactUs = () => {
               <div>
                 <label
                   htmlFor="company"
-                  className="block text-sm font-medium text-gray-700 mb-1"
+                  className="block text-sm secondary-font font-medium text-gray-700 mb-1"
                 >
                   Company *
                 </label>
@@ -229,7 +229,7 @@ const ContactUs = () => {
               <div>
                 <label
                   htmlFor="mobile"
-                  className="block text-sm font-medium text-gray-700 mb-1"
+                  className="block text-sm secondary-font font-medium text-gray-700 mb-1"
                 >
                   Mobile No. *
                 </label>
@@ -243,7 +243,7 @@ const ContactUs = () => {
               <div>
                 <label
                   htmlFor="email"
-                  className="block text-sm font-medium text-gray-700 mb-1"
+                  className="block text-sm secondary-font font-medium text-gray-700 mb-1"
                 >
                   Email *
                 </label>
@@ -259,7 +259,7 @@ const ContactUs = () => {
             <div>
               <label
                 htmlFor="industry"
-                className="block text-sm font-medium text-gray-700 mb-1"
+                className="block text-sm secondary-font font-medium text-gray-700 mb-1"
               >
                 Industry *
               </label>
@@ -299,7 +299,7 @@ const ContactUs = () => {
             <div>
               <label
                 htmlFor="message"
-                className="block text-sm font-medium text-gray-700 mb-1"
+                className="block text-sm secondary-font font-medium text-gray-700 mb-1"
               >
                 Message *
               </label>

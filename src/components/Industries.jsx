@@ -87,13 +87,13 @@ const IndustryCard = React.memo(
                 />
               </div>
             )}
-            <h3 className="text-2xl lg:text-3xl font-bold text-white drop-shadow-lg">
+            <h3 className="text-2xl secondary-font lg:text-3xl font-bold text-white drop-shadow-lg">
               {title}
             </h3>
           </div>
 
           {/* Hover Content (description only) */}
-          <div className="absolute inset-0 flex items-center justify-center bg-blue-600/90 text-white px-6 text-lg font-medium opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+          <div className="absolute inset-0 flex items-center justify-center bg-blue-600/90 text-white px-6 text-lg secondary-font font-medium opacity-0 transition-opacity duration-300 group-hover:opacity-100">
             {description}
           </div>
         </Link>

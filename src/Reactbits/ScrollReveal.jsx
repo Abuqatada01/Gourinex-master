@@ -111,9 +111,11 @@ const ScrollReveal = ({
   return (
     <h2
       ref={containerRef}
-      className={`scroll-reveal text-xl ${containerClassName}`}
+      className={`scroll-reveal text-xl secondary-font${containerClassName}`}
     >
-      <p className={`scroll-reveal-text text-sm ${textClassName}`}>
+      <p
+        className={`scroll-reveal-text text-sm secondary-font ${textClassName}`}
+      >
         {splitText}
       </p>
     </h2>

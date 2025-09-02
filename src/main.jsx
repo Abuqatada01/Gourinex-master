@@ -21,7 +21,7 @@ const IndustryDetail = lazy(() => import("./pages/IndustryDetail.jsx"));
 
 // Fallback loader
 const Loader = () => (
-  <div className="w-full h-screen flex items-center justify-center text-xl font-semibold">
+  <div className="w-full h-screen flex items-center justify-center text-xl secondary-fontfont-semibold">
     Loading...
   </div>
 );

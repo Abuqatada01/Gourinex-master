@@ -70,11 +70,13 @@ const Hero = () => {
           <h1 className="text-3xl primary-font md:text-5xl primary-font lg:text-6xl capitalize font-bold leading-tight">
             {slides[current].title}
           </h1>
-          <p className="text-lg lg:text-2xl">{slides[current].desc}</p>
+          <p className="text-lg secondary-font lg:text-2xl secondary-font">
+            {slides[current].desc}
+          </p>
 
           <a
             href="#"
-            className="inline-flex items-center lg:text-2xl px-6 py-3 tertiary-bg text-white font-semibold rounded-full shadow-lg hover:bg-orange-600 transition"
+            className="inline-flex items-center lg:text-2xl secondary-font px-6 py-3 tertiary-bg text-white font-semibold rounded-full shadow-lg hover:bg-orange-600 transition"
           >
             {slides[current].cta} →
           </a>

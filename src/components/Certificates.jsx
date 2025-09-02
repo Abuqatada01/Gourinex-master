@@ -28,7 +28,7 @@ const Certificates = () => {
                 alt={cert.alt}
                 className="w-20 h-20 lg:w-26 lg:h-26 object-contain"
               />
-              <p className="mt-2 text-sm text-gray-700 font-medium text-center">
+              <p className="mt-2 text-sm secondary-font text-gray-700 font-medium text-center">
                 {cert.alt}
               </p>
             </div>

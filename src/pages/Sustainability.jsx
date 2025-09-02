@@ -125,10 +125,12 @@ const ScrollableRow = ({ topics, onCardClick }) => (
         onClick={() => onCardClick(topic)}
         className="bg-[#F5F8F6] rounded-lg border shadow-md border-green-900 p-4 cursor-pointer transition-transform duration-200 hover:shadow-xl hover:scale-[1.02]"
       >
-        <h3 className="text-lg font-semibold text-gray-800 mb-2">
+        <h3 className="text-lg secondary-font font-semibold text-gray-800 mb-2">
           {topic.title}
         </h3>
-        <p className="text-sm text-gray-600 leading-relaxed">{topic.short}</p>
+        <p className="text-sm secondary-font text-gray-600 leading-relaxed">
+          {topic.short}
+        </p>
       </div>
     ))}
   </div>
@@ -176,13 +178,13 @@ const Sustainability = () => {
 
       {/* Header Intro */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 md:px-8 py-10 text-center">
-        <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-green-900 mb-3">
+        <h2 className="text-2xl secondary-font sm:text-3xl md:text-4xl font-bold text-green-900 mb-3">
           Sustainability at Gourinex Industries Pvt Ltd
         </h2>
-        <h3 className="text-lg sm:text-xl md:text-2xl text-gray-700 font-medium mb-4">
+        <h3 className="text-lg secondary-font sm:text-xl secondary-fontmd:text-2xl secondary-font text-gray-700 font-medium mb-4">
           Empowering Progress Through Responsible Chemistry
         </h3>
-        <p className="text-gray-600 leading-relaxed text-base sm:text-lg">
+        <p className="text-gray-600 leading-relaxed text-base sm:text-lg secondary-font">
           At Gourinex, sustainability is more than a policy — it’s our promise.
           As an emerging force in specialty chemicals, we have adopted a
           sustainability-first approach that balances economic growth,
@@ -216,13 +218,13 @@ const Sustainability = () => {
                 alt={section.title}
               />
               <div className="w-full md:w-3/5">
-                <h2 className="text-2xl sm:text-3xl md:text-4xl font-semibold text-green-900">
+                <h2 className="text-2xl secondary-font sm:text-3xl md:text-4xl font-semibold text-green-900">
                   {section.title}
                 </h2>
-                <p className="text-gray-500 text-base sm:text-lg mt-1 italic">
+                <p className="text-gray-500 text-base sm:text-lg secondary-font mt-1 italic">
                   {section.TagLine}
                 </p>
-                <p className="text-gray-600 text-sm sm:text-base md:text-lg leading-relaxed mt-3">
+                <p className="text-gray-600 text-sm secondary-font sm:text-base md:text-lg secondary-font leading-relaxed mt-3">
                   {section.description}
                 </p>
                 <ScrollableRow

@@ -53,7 +53,7 @@ export default function PurposeNumbers() {
               <div className="text-4xl font-bold text-[#1381c4] mb-3">
                 {item.value}
               </div>
-              <p className="text-gray-700 leading-relaxed text-sm">
+              <p className="text-gray-700 leading-relaxed text-sm secondary-font">
                 {item.desc}
               </p>
             </motion.div>

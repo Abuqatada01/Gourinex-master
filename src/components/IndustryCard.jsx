@@ -58,14 +58,14 @@ const IndustryCard = ({
                 />
               </div>
             )}
-            <h3 className="text-2xl lg:text-3xl font-bold text-white drop-shadow-lg">
+            <h3 className="text-2xl secondary-font lg:text-3xl font-bold text-white drop-shadow-lg">
               {title}
             </h3>
             <motion.p
               initial={{ opacity: 0, y: 10 }}
               whileHover={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.1 }}
-              className="text-white text-sm mt-2"
+              className="text-white text-sm secondary-font mt-2"
             >
               {description}
             </motion.p>

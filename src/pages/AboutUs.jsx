@@ -67,7 +67,7 @@ const Counter = ({ end, label, delay }) => {
       transition={{ duration: 0.5, delay }}
     >
       <div className="text-3xl font-bold text-black">{count}</div>
-      <div className="text-sm text-gray-600 mt-1">{label}</div>
+      <div className="text-sm secondary-font text-gray-600 mt-1">{label}</div>
     </motion.div>
   );
 };
@@ -144,7 +144,7 @@ const AboutUs = () => {
       {/* Intro */}
       <FadeInWhenVisible delay={0.1}>
         <div className="max-w-7xl mx-auto text-center px-4 py-8">
-          <p className="text-lg md:text-xl font-acumin leading-relaxed">
+          <p className="text-lg secondary-font md:text-xl secondary-fontfont-acumin leading-relaxed">
             Empowering Industry Through Next-Gen Chemistry{" "}
             <span className="font-bold text-[#1381c4]">
               Gourinex Industries Pvt. Ltd. is is an innovation-led chemical
@@ -175,7 +175,7 @@ const AboutUs = () => {
             processors, and global brands to provide chemistry that goes beyond
             expectations.
           </p>
-          <p className="text-lg md:text-xl font-bold font-acumin leading-relaxed">
+          <p className="text-lg secondary-font md:text-xl secondary-fontfont-bold font-acumin leading-relaxed">
             With every molecule we create, our goal remains clear:
             <span>
               To empower industries with innovation-led, future-ready chemical
@@ -188,7 +188,7 @@ const AboutUs = () => {
       {/* Mission & Vision */}
       <section className="w-full py-16 px-6 lg:px-20 bg-gray-50">
         <div className="mb-9 text-center lg:text-left">
-          <p className="italic text-lg lg:text-xl text-gray-500">
+          <p className="italic text-lg secondary-font lg:text-xl secondary-fonttext-gray-500">
             (01 Mission & Values)
           </p>
           <h2 className="text-4xl lg:text-6xl h-[4.5rem] mb-2 overflow-hidden font-extrabold  bg-clip-text text-transparent bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7]">
@@ -216,7 +216,7 @@ const AboutUs = () => {
                 <h3 className="text-3xl lg:text-4xl font-bold mb-4 text-[#199b9d]">
                   {slide.title}
                 </h3>
-                <p className="text-lg lg:text-xl text-gray-700 leading-relaxed">
+                <p className="text-lg secondary-font lg:text-xl secondary-fonttext-gray-700 leading-relaxed">
                   {slide.desc}
                 </p>
               </div>
@@ -234,7 +234,7 @@ const AboutUs = () => {
               Core Values
             </h2>
             <div className="max-w-4xl mx-auto text-center px-4 py-8">
-              <p className="text-lg lg:text-xl text-gray-700">
+              <p className="text-lg secondary-font lg:text-xl secondary-fonttext-gray-700">
                 At Gourinex Industries Pvt. Ltd., our foundation is built on
                 values that drive performance, guide relationships, and uphold
                 responsibility — both to our customers and the world.
@@ -247,8 +247,10 @@ const AboutUs = () => {
                   className={`rounded-lg p-6 flex flex-col items-center justify-center shadow-lg transform transition hover:scale-105 ${val.color}`}
                 >
                   {val.icon}
-                  <h3 className="text-xl font-bold mb-2">{val.title}</h3>
-                  <p className="text-sm">{val.desc}</p>
+                  <h3 className="text-xl secondary-fontfont-bold mb-2">
+                    {val.title}
+                  </h3>
+                  <p className="text-sm secondary-font">{val.desc}</p>
                 </div>
               ))}
             </div>
@@ -265,7 +267,7 @@ const AboutUs = () => {
           Why Choose Gourinex?
         </h3>
 
-        <p className="text-center text-gray-700 max-w-3xl mx-auto mb-10 sm:mb-12 text-lg">
+        <p className="text-center text-gray-700 max-w-3xl mx-auto mb-10 sm:mb-12 text-lg secondary-font">
           Delivering Trust. Backed by Science. At Gourinex Industries, we go
           beyond chemistry — we build value through performance, partnerships,
           and purpose.
@@ -321,13 +323,13 @@ const AboutUs = () => {
                 <div className="text-3xl bg-white/20 rounded-lg p-2">
                   {item.icon}
                 </div>
-                <h4 className="text-lg sm:text-xl lg:text-3xl font-bold">
+                <h4 className="text-lg secondary-font sm:text-xl secondary-fontlg:text-3xl font-bold">
                   {item.title}
                 </h4>
               </div>
 
               {/* Description */}
-              <p className="text-sm sm:text-base lg:text-xl text-white/90 leading-relaxed">
+              <p className="text-sm secondary-font sm:text-base lg:text-xl secondary-fonttext-white/90 leading-relaxed">
                 {item.desc}
               </p>
             </motion.div>
@@ -337,7 +339,7 @@ const AboutUs = () => {
 
       {/* Number Counters */}
       <div className="bg-gray-100 text-black py-12">
-        <h3 className="text-center text-2xl lg:text-5xl primary-font uppercase font-bold text-[#1381c4] mb-8">
+        <h3 className="text-center text-2xl secondary-font lg:text-5xl primary-font uppercase font-bold text-[#1381c4] mb-8">
           The Numbers Reflect Our Purpose
         </h3>
         <div className="max-w-6xl mx-auto px-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-7 gap-y-10 text-center">

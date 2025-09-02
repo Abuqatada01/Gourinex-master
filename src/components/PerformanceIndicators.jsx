@@ -81,16 +81,16 @@ const PerformanceIndicators = () => {
           <table className="w-full">
             <thead>
               <tr className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white">
-                <th className="px-6 py-4 text-left font-bold text-sm uppercase tracking-wider">
+                <th className="px-6 py-4 text-left font-bold text-sm secondary-font uppercase tracking-wider">
                   Parameter
                 </th>
-                <th className="px-6 py-4 text-left font-bold text-sm uppercase tracking-wider">
+                <th className="px-6 py-4 text-left font-bold text-sm secondary-font uppercase tracking-wider">
                   Current (2025)
                 </th>
-                <th className="px-6 py-4 text-left font-bold text-sm uppercase tracking-wider">
+                <th className="px-6 py-4 text-left font-bold text-sm secondary-font uppercase tracking-wider">
                   2026 Target
                 </th>
-                <th className="px-6 py-4 text-left font-bold text-sm uppercase tracking-wider">
+                <th className="px-6 py-4 text-left font-bold text-sm secondary-font uppercase tracking-wider">
                   Long-Term Vision
                 </th>
               </tr>

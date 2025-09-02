@@ -130,12 +130,16 @@ Strategically located near India’s leading textile clusters and agricultural b
                     />
                   </div>
                   <div className="flex-1 flex flex-col justify-center">
-                    <h3 className="font-semibold text-black text-lg lg:text-xl mb-2">
+                    <h3 className="font-semibold text-black text-lg secondary-font lg:text-xl secondary-fontmb-2">
                       {event.title}
                     </h3>
-                    <p className="text-sm text-gray-600 mb-1">{event.date}</p>
-                    <p className="text-sm text-gray-600 mb-2">{event.venue}</p>
-                    <p className="text-sm text-gray-800 leading-relaxed">
+                    <p className="text-sm secondary-font text-gray-600 mb-1">
+                      {event.date}
+                    </p>
+                    <p className="text-sm secondary-font text-gray-600 mb-2">
+                      {event.venue}
+                    </p>
+                    <p className="text-sm secondary-font text-gray-800 leading-relaxed">
                       {event.description}
                     </p>
                   </div>
@@ -164,11 +168,13 @@ Strategically located near India’s leading textile clusters and agricultural b
                 />
               </div>
               <div className="flex-1 flex flex-col justify-start">
-                <h3 className="font-semibold text-lg lg:text-xl mb-2 text-black">
+                <h3 className="font-semibold text-lg secondary-font lg:text-xl secondary-fontmb-2 text-black">
                   {item.title}
                 </h3>
-                <p className="text-sm text-gray-500 mb-4">{item.date}</p>
-                <p className="text-sm sm:text-base lg:text-lg text-black leading-relaxed whitespace-pre-line">
+                <p className="text-sm secondary-font text-gray-500 mb-4">
+                  {item.date}
+                </p>
+                <p className="text-sm secondary-font sm:text-base lg:text-lg secondary-font text-black leading-relaxed whitespace-pre-line">
                   {item.content}
                 </p>
               </div>

@@ -91,10 +91,10 @@ const Navbar = () => {
               alt="Gourinex Logo"
               className="w-20 h-auto object-contain"
             />
-            {/* <h1 className="text-2xl  pl-2 lg:text-3xl font-bold text-[#1381c4]">
+            {/* <h1 className="text-2xl secondary-font  pl-2 lg:text-3xl font-bold text-[#1381c4]">
               Gourinex
             </h1>{" "} */}
-            <hr className="text-red text-xl bg-amber-600 rotate-90 " />
+            <hr className="text-red text-xl secondary-fontbg-amber-600 rotate-90 " />
           </Link>
 
           {/* Desktop Navigation */}
@@ -104,7 +104,7 @@ const Navbar = () => {
                 <div key={link} className="relative industry-dropdown">
                   <button
                     onClick={() => setIsIndustryOpen(!isIndustryOpen)}
-                    className="text-sm lg:text-lg font-semibold text-black flex items-center gap-1 hover:text-[#1381c4] cursor-pointer transition"
+                    className="text-sm secondary-font lg:text-lg secondary-font font-semibold text-black flex items-center gap-1 hover:text-[#1381c4] cursor-pointer transition"
                   >
                     Industries{" "}
                     <ChevronDown
@@ -116,7 +116,7 @@ const Navbar = () => {
 
                   {isIndustryOpen && (
                     <div className="absolute top-full -left-[6rem] mt-2 w-[35rem] lg:w-[45rem] bg-white backdrop-blur-[2rem] border border-[#ffffff33] z-50 p-4 rounded-lg flex gap-6">
-                      <ul className="space-y-2 text-sm  lg:text-xl w-1/2">
+                      <ul className="space-y-2 text-sm secondary-font  lg:text-xl secondary-fontw-1/2">
                         {industryOptions
                           .slice(0, 5)
                           .map(({ title, icon: Icon }) => (
@@ -125,7 +125,7 @@ const Navbar = () => {
                                 to={`/industry/${title
                                   .toLowerCase()
                                   .replace(/[^a-z0-9]+/g, "-")}`}
-                                className="group flex items-center gap-2 border-[1.5px] text-black hover:bg-[#199b9d] rounded-lg text-md lg:text-lg p-2 hover:text-white transition"
+                                className="group flex items-center gap-2 border-[1.5px] text-black hover:bg-[#199b9d] rounded-lg text-md secondary-font lg:text-lg secondary-font p-2 hover:text-white transition"
                                 onClick={() => setIsIndustryOpen(false)}
                               >
                                 <Icon className="w-4 h-4 text-[#199b9d] group-hover:text-white group-hover:fill-white" />
@@ -134,7 +134,7 @@ const Navbar = () => {
                             </li>
                           ))}
                       </ul>
-                      <ul className="space-y-2 text-sm lg:text-lg w-1/2">
+                      <ul className="space-y-2 text-sm secondary-font lg:text-lg secondary-font w-1/2">
                         {industryOptions
                           .slice(5)
                           .map(({ title, icon: Icon }) => (
@@ -143,7 +143,7 @@ const Navbar = () => {
                                 to={`/industry/${title
                                   .toLowerCase()
                                   .replace(/[^a-z0-9]+/g, "-")}`}
-                                className="group flex items-center gap-2 border-[1.5px] text-black hover:bg-[#199b9d] rounded-lg text-md lg:text-lg p-2 hover:text-white transition"
+                                className="group flex items-center gap-2 border-[1.5px] text-black hover:bg-[#199b9d] rounded-lg text-md secondary-font lg:text-lg secondary-font p-2 hover:text-white transition"
                                 onClick={() => setIsIndustryOpen(false)}
                               >
                                 <Icon className="w-4 h-4 text-[#199b9d] group-hover:text-white group-hover:fill-white" />
@@ -159,7 +159,7 @@ const Navbar = () => {
                 <Link
                   key={link}
                   to={`/${link.toLowerCase().replace(/ /g, "-")}`}
-                  className="relative text-sm lg:text-lg font-semibold group"
+                  className="relative text-sm secondary-font lg:text-lg secondary-font font-semibold group"
                 >
                   <span className="group-hover:text-[#1381c4] text-black transition">
                     {link}
@@ -170,7 +170,7 @@ const Navbar = () => {
             )}
             <Link
               to="/contact"
-              className="ml-4 px-5 py-1.5 text-white bg-[#1381c4] hover:bg-[#199b9d]  rounded-full text-sm lg:text-lg font-bold  hover:text-white  transition"
+              className="ml-4 px-5 py-1.5 text-white bg-[#1381c4] hover:bg-[#199b9d]  rounded-full text-sm secondary-font lg:text-lg secondary-font font-bold  hover:text-white  transition"
             >
               Contact us
             </Link>
@@ -197,7 +197,7 @@ const Navbar = () => {
               transition={{ type: "spring", stiffness: 260, damping: 30 }}
             >
               <div className="flex justify-between items-center mb-8">
-                <h2 className="text-xl font-semibold text-blue-900">
+                <h2 className="text-xl secondary-fontfont-semibold text-blue-900">
                   Gourinex
                 </h2>
                 <X
@@ -232,7 +232,7 @@ const Navbar = () => {
                             initial={{ opacity: 0, height: 0 }}
                             animate={{ opacity: 1, height: "auto" }}
                             exit={{ opacity: 0, height: 0 }}
-                            className="pl-4 mt-2 space-y-2 text-sm"
+                            className="pl-4 mt-2 space-y-2 text-sm secondary-font"
                           >
                             {industryOptions.map((item) => (
                               <li key={item}>

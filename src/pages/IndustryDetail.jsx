@@ -44,10 +44,10 @@ const Modal = ({ show, onClose, data }) => {
             >
               <X size={24} />
             </button>
-            <h3 className="text-2xl font-bold text-gray-900 mb-4">
+            <h3 className="text-2xl secondary-font font-bold text-gray-900 mb-4">
               {data.name || "TDS Information"}
             </h3>
-            <div className="space-y-2 text-gray-700 mb-6 text-sm">
+            <div className="space-y-2 text-gray-700 mb-6 text-sm secondary-font">
               <p>
                 <strong>Companies:</strong> {data.companies || "N/A"}
               </p>
@@ -85,12 +85,12 @@ const IndustryDetail = () => {
   if (!industry) {
     return (
       <div className="container mx-auto px-4 py-16 text-center">
-        <p className="text-red-600 font-bold text-2xl mb-4">
+        <p className="text-red-600 font-bold text-2xl secondary-font mb-4">
           Industry not found.
         </p>
         <Link
           to="/"
-          className="text-green-700 underline text-lg hover:text-green-800 transition-colors"
+          className="text-green-700 underline text-lg secondary-font hover:text-green-800 transition-colors"
         >
           Back to Industries
         </Link>
@@ -133,7 +133,7 @@ const IndustryDetail = () => {
           animate="show"
           className="bg-white/10 backdrop-blur-md rounded-2xl p-6 md:p-10 text-center shadow-lg"
         >
-          <p className="text-lg leading-relaxed text-gray-800">
+          <p className="text-lg secondary-font leading-relaxed text-gray-800">
             {industry.description}
           </p>
         </motion.div>
@@ -155,13 +155,13 @@ const IndustryDetail = () => {
                 <div className="inline-block bg-green-700 text-white px-3 py-1 rounded-full text-xs font-semibold mb-4">
                   {card.category}
                 </div>
-                <h3 className="text-2xl font-bold text-white mb-3">
+                <h3 className="text-2xl secondary-font font-bold text-white mb-3">
                   {card.name}
                 </h3>
-                <p className="text-sm text-gray-800 mb-2">
+                <p className="text-sm secondary-font text-gray-800 mb-2">
                   <strong>Formula:</strong> {card.formula}
                 </p>
-                <p className="text-sm text-gray-800 mb-4">
+                <p className="text-sm secondary-font text-gray-800 mb-4">
                   <strong>Details:</strong> {card.productDetails}
                 </p>
                 {card.benefits && (
@@ -169,7 +169,7 @@ const IndustryDetail = () => {
                     {card.benefits.map((b, i) => (
                       <li
                         key={i}
-                        className="flex items-center gap-2 text-gray-800 text-sm"
+                        className="flex items-center gap-2 text-gray-800 text-sm secondary-font"
                       >
                         <CheckCircle size={14} className="text-green-500" /> {b}
                       </li>

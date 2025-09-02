@@ -23,7 +23,7 @@ const AboutUs = () => {
         {/* Left Content */}
         <motion.div {...fadeInUp(0.1)} className="space-y-5">
           {/* Tag */}
-          <div className="flex items-center uppercase gap-2 text-teal-200 tracking-wide text-lg font-semibold">
+          <div className="flex items-center uppercase gap-2 text-teal-200 tracking-wide text-lg secondary-font font-semibold">
             <Sparkles className="w-5 h-5 text-yellow-300" />
             About Us
           </div>
@@ -35,10 +35,10 @@ const AboutUs = () => {
 
           {/* Description */}
           <div>
-            <h4 className="text-2xl font-semibold mb-3 text-yellow-300">
+            <h4 className="text-2xl secondary-font font-semibold mb-3 text-yellow-300">
               Gourinex Industries Pvt. Ltd.
             </h4>
-            <p className="leading-relaxed text-gray-100">
+            <p className="leading-relaxed text-xl text-gray-100">
               At Gourinex Industries Pvt. Ltd., we specialize in next-gen
               specialty chemical solutions for diverse industries including
               textiles, agrochemicals, detergents, coatings, personal care, and
@@ -56,7 +56,7 @@ const AboutUs = () => {
               to="/about-us"
               className="inline-block mt-4 px-5 py-2 rounded-full bg-yellow-400 text-teal-900 font-medium hover:bg-yellow-300 transition"
             >
-              [ Read More ➝ ]
+              Read More ➝
             </Link>
           </div>
 
@@ -73,8 +73,12 @@ const AboutUs = () => {
                 className="flex flex-col items-center justify-center bg-white/10 backdrop-blur-lg p-5 rounded-2xl shadow-md hover:bg-white/20 transition"
               >
                 <stat.icon className="w-8 h-8 text-yellow-300 mb-2" />
-                <h3 className="text-2xl font-bold">{stat.value}</h3>
-                <p className="text-sm text-gray-200">{stat.label}</p>
+                <h3 className="text-2xl secondary-font font-bold">
+                  {stat.value}
+                </h3>
+                <p className="text-sm secondary-font text-gray-200">
+                  {stat.label}
+                </p>
               </motion.div>
             ))}
           </div>

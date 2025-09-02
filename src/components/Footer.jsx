@@ -12,7 +12,7 @@ const Footer = () => {
             <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold mb-2">
               GET IN TOUCH
             </h2>
-            <p className="text-sm lg:text-lg text-gray-200 max-w-4xl">
+            <p className="text-sm secondary-font lg:text-lg secondary-font text-gray-200 max-w-4xl">
               Do you want to know more about our innovative, proprietary
               technologies or how our services can help you?
             </p>
@@ -40,32 +40,35 @@ const Footer = () => {
               className="h-[8rem] w-full object-fill "
             />
           </div>
-          <h2 className="text-2xl font-semibold text-[#1381c4] ">
+          <h2 className="text-2xl secondary-font font-semibold text-[#1381c4] ">
             {" "}
             Our Office
           </h2>
-          <p className="mt-2 text-sm w-[18rem] ">
+          <p className="mt-2 text-sm secondary-font w-[18rem] ">
             4th Floor, Tower C, Embassy 247 Park, Gandhi Nagar, Vikhroli West,
             Mumbai 400083, Maharashtra, India
           </p>
-          <p className="mt-2 text-sm">+91-9876543210</p>
-          <p className="mt-1 text-sm">abc@gmail.com</p>
+          <p className="mt-2 text-sm secondary-font">+91-9876543210</p>
+          <p className="mt-1 text-sm secondary-font">abc@gmail.com</p>
         </div>
         <div className="md:col-span-2 ml-[2rem] ">
-          <h2 className="text-2xl font-semibold text-[#1381c4] "> Factory</h2>
-          <p className="mt-2 text-sm w-[18rem] ">
+          <h2 className="text-2xl secondary-font font-semibold text-[#1381c4] ">
+            {" "}
+            Factory
+          </h2>
+          <p className="mt-2 text-sm secondary-font w-[18rem] ">
             4th Floor, Tower C, Embassy 247 Park, Gandhi Nagar, Vikhroli West,
             Mumbai 400083, Maharashtra, India
           </p>
-          <p className="mt-2 text-sm">+91-9876543210</p>
-          <p className="mt-1 text-sm">abc@gmail.com</p>
+          <p className="mt-2 text-sm secondary-font">+91-9876543210</p>
+          <p className="mt-1 text-sm secondary-font">abc@gmail.com</p>
         </div>
 
         {/* <div className="flex justify-evenly flex-wrap lg:flex-nowrap items-center w-full "> */}
         {/* Footer Columns */}
         <div>
           <h4 className="font-bold  mb-3">Quick Links</h4>
-          <ul className="space-y-1 text-sm text-gray-400">
+          <ul className="space-y-1 text-sm secondary-font text-gray-400">
             <li>
               <Link href="#" className="hover:text-white">
                 Home
@@ -102,7 +105,7 @@ const Footer = () => {
 
         <div>
           <h4 className="font-bold mb-3">LEGAL</h4>
-          <ul className="space-y-1 text-sm text-gray-400">
+          <ul className="space-y-1 text-sm secondary-font text-gray-400">
             <li>
               <a href="#" className="hover:text-white">
                 Privacy Policy
