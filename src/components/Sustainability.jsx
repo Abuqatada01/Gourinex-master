@@ -16,7 +16,7 @@ const carouselData = [
     title: "🌫️ Emission Footprint (Air Monitoring)",
     description:
       "Advanced stack monitoring systems track and reduce air pollutants from process emissions.",
-    link: "health",
+    link: "environment",
     image:
       "https://tse4.mm.bing.net/th/id/OIP.2Ayncn2k7VSvl1zFhRGlXwHaE8?pid=Api&P=0&h=180",
   },
@@ -24,7 +24,7 @@ const carouselData = [
     title: "💧 Waste & Water Management",
     description:
       "Closed-loop water recycling and zero-liquid discharge systems ensure minimal environmental discharge.",
-    link: "compliance-quality-framework",
+    link: "environment",
     image:
       "https://tse2.mm.bing.net/th/id/OIP.1zEUBvWN4vtlX8tMawq-uQHaE8?pid=Api&P=0&h=180",
   },
@@ -32,7 +32,7 @@ const carouselData = [
     title: "🛡️ EHS – Environment, Health & Safety",
     description:
       "We invest in green R&D to create chemical solutions for a cleaner planet.",
-    link: "code-of-conduct-ethics",
+    link: "health",
     image:
       "https://tse1.mm.bing.net/th/id/OIP.LfSHk2UN43MHt_FCzpYUMAHaE7?pid=Api&P=0&h=180",
   },
@@ -41,7 +41,7 @@ const carouselData = [
     title: "🧑‍🤝‍🧑 Social Commitment & Inclusion",
     description:
       "We empower communities by offering local employment, skills training, education outreach, and gender-inclusive hiring practices.",
-    link: "code-of-conduct-ethics",
+    link: "compliance-quality-framework",
     image:
       "https://tse1.mm.bing.net/th/id/OIP.LfSHk2UN43MHt_FCzpYUMAHaE7?pid=Api&P=0&h=180",
   },
@@ -57,7 +57,7 @@ const sectionData = [
       "https://tse3.mm.bing.net/th/id/OIP.Cj4KJVdMJOdUB5nubSnSiQHaE7?pid=Api&P=0&h=180",
   },
   {
-    title: "🌫️ Emission Footprint (Air Monitoring)",
+    title: "💨 Emission Footprint (Air Monitoring)",
     description:
       "Advanced stack monitoring systems track and reduce air pollutants from process emissions.",
     link: "health",
@@ -76,7 +76,7 @@ const sectionData = [
     title: "🛡️ EHS – Environment, Health & Safety",
     description:
       "We invest in green R&D to create chemical solutions for a cleaner planet.",
-    link: "code-of-conduct-ethics",
+    link: "HEALTH, SAFETY & PRODUCT STEWARDSHIP",
     image:
       "https://tse1.mm.bing.net/th/id/OIP.LfSHk2UN43MHt_FCzpYUMAHaE7?pid=Api&P=0&h=180",
   },
@@ -145,8 +145,11 @@ const Sustainability = () => {
             className="flex overflow-x-auto gap-6 px-10 py-4 scrollbar-hide [&::-webkit-scrollbar]:hidden"
           >
             {carouselData.map((item, index) => (
-              <Link to={`/sustainability#${item.link}`} key={index}>
-                <div className="group w-[260px] sm:w-[280px] md:w-[300px] bg-white rounded-2xl shadow-md overflow-hidden flex-shrink-0 hover:scale-105 hover:shadow-xl transition-transform duration-300">
+              <div
+                key={index}
+                className="group w-[260px] sm:w-[280px] md:w-[300px] bg-white rounded-2xl shadow-md overflow-hidden flex-shrink-0 hover:scale-105 hover:shadow-xl transition-transform duration-300"
+              >
+                <Link to={`/sustainability#${item.link}`}>
                   <div className="h-40 sm:h-44 md:h-48 w-full overflow-hidden">
                     <img
                       src={item.image}
@@ -154,28 +157,31 @@ const Sustainability = () => {
                       className="w-full h-full object-cover transition-transform duration-500"
                     />
                   </div>
+                </Link>
 
-                  <div className="p-4 flex flex-col justify-between h-[220px]">
-                    <div>
-                      <h3 className="text-base sm:text-lg secondary-font md:text-xl secondary-fontfont-semibold mb-2 break-words">
-                        {item.title}
-                      </h3>
-                      <p className="text-xs sm:text-sm secondary-font md:text-base opacity-80 leading-relaxed line-clamp-3">
-                        {item.description}
-                      </p>
-                    </div>
-                    <div className="mt-4">
-                      <button className="flex items-center text-xs sm:text-sm secondary-font md:text-base font-semibold text-[#1381c4] hover:underline">
-                        Read More
-                        <ArrowUpRight
-                          size={20}
-                          className="ml-1 md:ml-2 rotate-45"
-                        />
-                      </button>
-                    </div>
+                <div className="p-4 flex flex-col justify-between h-[220px]">
+                  <div>
+                    <h3 className="text-base sm:text-lg md:text-xl font-semibold mb-2 break-words">
+                      {item.title}
+                    </h3>
+                    <p className="text-xs sm:text-sm md:text-base opacity-80 leading-relaxed line-clamp-3">
+                      {item.description}
+                    </p>
+                  </div>
+                  <div className="mt-4">
+                    <Link
+                      to={`/sustainability#${item.link}`}
+                      className="flex items-center text-xs sm:text-sm md:text-base font-semibold text-[#1381c4] hover:underline"
+                    >
+                      Read More
+                      <ArrowUpRight
+                        size={20}
+                        className="ml-1 md:ml-2 rotate-45"
+                      />
+                    </Link>
                   </div>
                 </div>
-              </Link>
+              </div>
             ))}
           </div>
         </div>

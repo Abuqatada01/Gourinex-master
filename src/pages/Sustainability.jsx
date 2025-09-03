@@ -136,7 +136,7 @@ const ScrollableRow = ({ topics, onCardClick }) => (
   </div>
 );
 
-const Sustainability = () => {
+const SustainabilityPage = () => {
   const [selectedTopic, setSelectedTopic] = useState(null);
   const scrollRef = useRef(null);
 
@@ -205,7 +205,7 @@ const Sustainability = () => {
             whileInView="show"
             viewport={{ once: true, amount: 0.1 }}
             key={index}
-            className="w-full"
+            className="w-full scroll-mt-[15rem] "
           >
             <div
               className={`flex flex-col w-full md:flex-row items-center gap-6 ${
@@ -246,4 +246,4 @@ const Sustainability = () => {
   );
 };
 
-export default Sustainability;
+export default SustainabilityPage;

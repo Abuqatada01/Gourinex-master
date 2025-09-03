@@ -84,12 +84,12 @@ const Navbar = () => {
         transition={{ duration: 0.4, ease: "easeInOut" }}
         className="w-full fixed top-0 left-0 z-50 border-b-[0.5px] border-white bg-[#ffffffbe] backdrop-blur-lg "
       >
-        <div className="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+        <div className="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
           <Link to="/" className="flex items-center gap-2">
             <img
               src="/logo-01.png" // <-- replace with your logo path
               alt="Gourinex Logo"
-              className="w-20 h-auto object-contain"
+              className="w-30 h-auto object-contain"
             />
             {/* <h1 className="text-2xl secondary-font  pl-2 lg:text-3xl font-bold text-[#1381c4]">
               Gourinex

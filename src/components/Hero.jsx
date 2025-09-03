@@ -18,7 +18,7 @@ const slides = [
   },
   {
     id: 3,
-    video: "/hero2.jpg",
+    video: "/herobanner3.jpg",
     title: "INNOVATION",
     desc: "Innovating with purpose — for cleaner processes, smarter solutions, and future-ready industries.",
     cta: "Catalogue",
@@ -58,14 +58,14 @@ const Hero = () => {
       <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-transparent"></div>
 
       {/* Content */}
-      <div className="relative z-10 h-full flex items-center px-6 lg:px-20">
+      <div className="relative z-10 h-full flex items-center px-4 lg:px-15">
         <motion.div
           key={slides[current].id + "-text"}
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -30 }}
           transition={{ duration: 0.8 }}
-          className="max-w-2xl space-y-6 text-white"
+          className="max-w-2xl space-y-4 text-white"
         >
           <h1 className="text-3xl primary-font md:text-5xl primary-font lg:text-6xl capitalize font-bold leading-tight">
             {slides[current].title}
@@ -76,7 +76,7 @@ const Hero = () => {
 
           <a
             href="#"
-            className="inline-flex items-center lg:text-2xl secondary-font px-6 py-3 tertiary-bg text-white font-semibold rounded-full shadow-lg hover:bg-orange-600 transition"
+            className="inline-flex items-center lg:text-xl secondary-font px-6 py-3 lg:px-2 lg:py-1 tertiary-bg text-white font-semibold rounded-full shadow-lg hover:bg-orange-600 transition"
           >
             {slides[current].cta} →
           </a>

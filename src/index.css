@@ -109,11 +109,23 @@ html {
 }
 
 .secondary-font {
-  font-family: "Inter", sans-serif;
+  font-family: "Work Sans", sans-serif;
   font-optical-sizing: auto;
-  font-weight: 300;
+  font-weight: 500;
   font-style: normal;
   text-size-adjust: inherit
+}
+
+.primary-gradient {
+  background: linear-gradient(135deg, #199b9d 0%, #1381c4 100%);
+}
+
+.accent-gradient {
+  background: linear-gradient(135deg, rgba(25, 155, 157, 0.1), rgba(19, 129, 196, 0.15));
+}
+
+.icon-gradient {
+  background: linear-gradient(135deg, rgba(25, 155, 157, 0.2), rgba(19, 129, 196, 0.2));
 }
 
 .primary-bg {
