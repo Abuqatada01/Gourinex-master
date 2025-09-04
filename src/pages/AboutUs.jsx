@@ -110,6 +110,43 @@ const AboutUs = () => {
       img: "http://kecgroup.co.in/wp-content/uploads/2021/02/vision.png",
     },
   ];
+  const stats = [
+    {
+      count: "85%",
+      content:
+        "of our product portfolio is designed to meet or exceed baseline sustainability benchmarks in their respective sectors — from textile auxiliaries to agrochemical surfactants.",
+    },
+    {
+      count: "65%",
+      content:
+        "of our key raw materials are sourced from audited suppliers with compliance to REACH, GOTS, and/or green chemistry frameworks — ensuring responsible upstream value chains.",
+    },
+    {
+      count: "47%",
+      content:
+        "of our formulations are developed with low-foam, low-VOC, and biodegradable ingredients, aligning with next-gen formulation standards for reduced environmental impact.",
+    },
+    {
+      count: "25%",
+      content:
+        "of our current workforce is under the age of 30 — fostering a young, driven, and sustainability-conscious talent pipeline.",
+    },
+    {
+      count: "3",
+      content:
+        "patent-pending formulations under development — focused on eco-friendly textile processing, low-carbon wetting agents, and agrochemical dispersants with better shelf stability.",
+    },
+    {
+      count: "1",
+      content:
+        "central commitment: To lead with purpose, beyond compliance — delivering cleaner chemistry, innovative solutions, and trusted partnerships across industries.",
+    },
+    {
+      count: "100%",
+      content:
+        "of our in-house R&D efforts are aligned with our mission to replace legacy chemistries with safer, more efficient alternatives across vital industrial sectors.",
+    },
+  ];
 
   const [current, setCurrent] = useState(0);
 
@@ -150,49 +187,50 @@ const AboutUs = () => {
             animate="show"
             className="bg-white/10 text-left backdrop-blur-md rounded-2xl p-6 md:p-10  shadow-lg"
           >
-            <p className="text-lg secondary-font leading-relaxed text-gray-800">
-              <p className="text-lg secondary-font md:text-xl secondary-fontfont-acumin leading-relaxed">
-                Empowering Industry Through Next-Gen Chemistry{" "}
-                <span className="font-bold ">
-                  Gourinex Industries Pvt. Ltd. is is an innovation-led chemical
-                  manufacturer offering high-performance specialty chemicals to
-                  industries that demand precision and purity, engineered for
-                  performance-driven industries across textile, agrochemicals,
-                  detergents, industrial cleaning, personal care, water
-                  treatment, and coatings.
-                </span>{" "}
-                Inspired by the meaning of our name
-                <strong> “Gouri” (pure) + “Nex” (next)</strong> – we believe in
-                driving the next generation of chemical solutions rooted in
-                purity, safety, and industrial relevance. Built on our core
-                philosophy of Next-Gen Purity, we combine technical precision,
-                scalable manufacturing, and deep formulation expertise to
-                deliver high-purity emulsifiers, surfactants, chelating agents,
-                stabilizers, and wetting systems tailored to specific industrial
-                needs.{" "}
-                <span className="font-bold ">
-                  Our flagship brands—GouriNex®, Kridsol®, and Gourilox®—are
-                  designed to elevate your product’s efficiency, stability, and
-                  sustainability. Whether you’re formulating suspension
-                  concentrates (SC), emulsifiable concentrates (EC), high-foam
-                  detergents, low-foam wetting agents, or HLB-balanced
-                  surfactant blends, Gourinex delivers custom chemistry that
-                  performs.
-                </span>{" "}
-                and <span className="font-bold">innovation</span>.Backed by a
-                robust in-house R&D platform, advanced analytical capabilities,
-                and industry-aligned compliance, our team partners with
-                formulators, processors, and global brands to provide chemistry
-                that goes beyond expectations.
-              </p>
-              <p className="text-lg secondary-font md:text-xl secondary-fontfont-bold font-acumin leading-relaxed">
-                With every molecule we create, our goal remains clear:
-                <span>
-                  To empower industries with innovation-led, future-ready
-                  chemical solutions that transform performance and deliver
-                  measurable value.
-                </span>
-              </p>
+            {/* Paragraph 1 */}
+            <p className="text-lg secondary-font md:text-xl leading-relaxed">
+              Empowering Industry Through Next-Gen Chemistry,
+              <span className="font-bold">
+                Gourinex Industries Pvt. Ltd.
+              </span>{" "}
+              is an innovation-led chemical manufacturer delivering
+              high-performance specialty chemicals for industries that demand
+              precision and purity. From textiles, agrochemicals, and detergents
+              to industrial cleaning, personal care, water treatment, and
+              coatings — our solutions are engineered for performance-driven
+              sectors.
+            </p>
+            <br />
+            {/* Paragraph 2 */}
+            <p className="text-lg secondary-font md:text-xl leading-relaxed">
+              Inspired by our name{" "}
+              <strong>“Gouri” (pure) + “Nex” (next)</strong>, we believe in
+              creating the next generation of chemical solutions rooted in
+              purity, safety, and industrial relevance. Guided by our philosophy
+              of
+              <span className="font-bold"> Next-Gen Purity</span>, we combine
+              technical precision, scalable manufacturing, and formulation
+              expertise to deliver high-purity emulsifiers, surfactants,
+              chelating agents, stabilizers, and wetting systems tailored to
+              specific needs.
+            </p>
+            <br />
+            {/* Paragraph 3 */}
+            <p className="text-lg secondary-font md:text-xl leading-relaxed">
+              Our flagship brands —{" "}
+              <span className="font-bold">
+                GouriNex®, Kridsol®, and Gourilox®
+              </span>{" "}
+              — are designed to elevate efficiency, stability, and
+              sustainability across formulations, from suspension concentrates
+              (SC) and emulsifiable concentrates (EC) to HLB-balanced surfactant
+              blends. Backed by in-house R&D, advanced analytical capabilities,
+              and compliance expertise, our mission is clear:{" "}
+              <span className="font-bold">
+                to empower industries with innovation-led, future-ready chemical
+                solutions that transform performance and deliver measurable
+                value.
+              </span>
             </p>
           </motion.div>
         </section>
@@ -240,7 +278,7 @@ const AboutUs = () => {
       <FadeInWhenVisible>
         <div className="py-12 bg-gradient-to-br from-blue-50 via-teal-50 to-pink-50">
           <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 text-center">
-            <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold bg-clip-text text-transparent bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7] mb-10">
+            <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
               Core Values
             </h2>
             <div className=" mx-auto text-center ">
@@ -273,7 +311,7 @@ const AboutUs = () => {
         variants={fadeIn("up", "spring", 0.4, 0.8)}
         className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12"
       >
-        <h3 className="text-3xl uppercase font-bold text-center mb-6 sm:mb-8 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+        <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
           Why Choose Gourinex?
         </h3>
 
@@ -352,35 +390,23 @@ const AboutUs = () => {
       </motion.div>
 
       {/* Number Counters */}
-      <div className="bg-gray-100 text-black py-12">
-        <h3 className="text-center text-2xl secondary-font lg:text-5xl primary-font uppercase font-bold text-[#1381c4] mb-8">
+      <div className=" text-black w-full lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 ">
+        <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
           The Numbers Reflect Our Purpose
         </h3>
-        <div className="max-w-6xl mx-auto px-4 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-7 gap-y-10 text-center">
-          {[
-            { count: "85%", label: "product portfolio is designed " },
-            {
-              count: "65%",
-              label: " raw materials are sourced from audited suppliers",
-            },
-            {
-              count: "47%",
-              label: " formulations are developed with low-foam",
-            },
-            { count: "25%", label: "workforce is under the age of 30" },
-            {
-              count: "3",
-              label: "patent-pending formulations under development",
-            },
-            { count: "1", label: "central commitment: To lead with purpose," },
-            { count: "100%", label: "in-house R&D" },
-          ].map((stat, i) => (
-            <Counter
+        <div className="  grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-8">
+          {stats.map((stat, i) => (
+            <div
               key={i}
-              end={stat.count}
-              label={stat.label}
-              delay={i * 0.1}
-            />
+              className="bg-white shadow-lg rounded-2xl p-6 flex flex-col items-center justify-between hover:shadow-xl transition duration-300"
+            >
+              <h4 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-0 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+                {stat.count}
+              </h4>
+              <p className="text-sm text-left md:text-base text-gray-700 leading-relaxed ">
+                {stat.content}
+              </p>
+            </div>
           ))}
         </div>
       </div>

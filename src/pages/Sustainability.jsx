@@ -8,24 +8,24 @@ const sustainabilitySections = [
   {
     title: "🌍 ENVIRONMENT",
     TagLine: "Reducing Impact. Improving Efficiency. Sustaining Resources.",
-    img: "/sustain1.jpeg",
+    img: "https://tse3.mm.bing.net/th/id/OIP.dHDl03xkO57FedQp1WNbswHaEi?pid=Api&P=0&h=180",
     description:
       "Our environmental initiatives focus on three core domains: Water Management, CO₂ Emission Reduction, and Waste Circularity. While we are a young company, our systems are designed to scale up with minimal environmental burden.",
     link: "environment",
     topics: [
       {
-        title: "Water Utilisation",
+        title: "🚰 Water Utilisation",
         short:
           "75% of treated water reused for cleaning operations & in cooling tower.",
         long: "We maximize water efficiency by recycling treated water in cleaning operations, significantly reducing freshwater consumption while maintaining production standards.",
       },
       {
-        title: "Emission Reduction",
+        title: "♨️ Emission Reduction",
         short: "Use of low carbon diesel to cut CO2 emissions by 50% by 2027",
         long: "Through adopting cleaner fuels, optimizing energy use, and investing in green technologies, we aim to halve CO2 emissions by 2027.",
       },
       {
-        title: "Waste Management",
+        title: "🚮 Waste Management",
         short:
           "Waste generation reduced by 35% through optimized processing and RM efficiency initiatives",
         long: "We implement circular waste strategies, minimizing landfill use and maximizing recycling and reuse of materials throughout our operations.",
@@ -35,25 +35,25 @@ const sustainabilitySections = [
   {
     title: "🛡️ HEALTH, SAFETY & PRODUCT STEWARDSHIP",
     TagLine: "Safety by Design. Wellness by Culture.",
-    img: "/sustain2.jpeg",
+    img: "https://tse3.mm.bing.net/th/id/OIP.H67MooGbsoRLPCguXzTfZQHaE7?pid=Api&P=0&h=180",
     description:
       "We prioritize the health and safety of our employees, customers, and communities through a culture of proactive training, safe product design, and compliance with global standards.",
     link: "health",
     topics: [
       {
-        title: "OHS",
+        title: "👷 OHS",
         short:
           "Zero harm goal with 100% PPE Policy & Daily safety tool-box talks and incident tracking dashboard in place.",
         long: "We prioritize safe working conditions, continuous training, and proactive risk management to protect employees.",
       },
       {
-        title: "PRODUCT SAFETY",
+        title: "⚠️ PRODUCT SAFETY",
         short:
           "Biodegradability and toxicity tests to be introduced by 2026. Develop SDS for all products according to GHS standards.",
         long: "Rigorous quality checks and safety protocols guarantee products meet the highest standards.",
       },
       {
-        title: "CUSTOMER SAFETY",
+        title: "⛑️ CUSTOMER SAFETY",
         short:
           "Active support to customers for handling instructions, compatibility, and application trials. Planning product stewardship reports for all major products by 2027.",
         long: "We provide holistic support, including application trials and safety instructions, ensuring customer well-being and safe use of products.",
@@ -69,19 +69,19 @@ const sustainabilitySections = [
     link: "compliance-quality-framework",
     topics: [
       {
-        title: "ISO 9001 (Quality)",
+        title: "🥇 ISO 9001 (Quality)",
         short:
           "Ensuring consistent product quality & customer satisfaction through globally recognized standards.",
         long: "We are ISO 9001 certified, ensuring globally recognized standards for quality management and customer satisfaction.",
       },
       {
-        title: "ISO 14001 (Environment)",
+        title: "🌿 ISO 14001 (Environment)",
         short:
           "Committed to sustainable practices and minimizing environmental impact.",
         long: "Our ISO 14001 certification demonstrates our commitment to sustainable practices and minimizing environmental footprint.",
       },
       {
-        title: "ISO 45001 (H&S)",
+        title: "❤️ ISO 45001 (H&S)",
         short:
           "Prioritizing workplace safety and employee well-being at every stage.",
         long: "Certified under ISO 45001, we prioritize workplace safety and employee well-being at every stage of our operations.",
@@ -91,24 +91,24 @@ const sustainabilitySections = [
   {
     title: "⚖️ CODE OF CONDUCT & ETHICS",
     TagLine: "Chemistry Rooted in Conscience",
-    img: "/sustain4.jpeg",
+    img: "https://tse1.mm.bing.net/th/id/OIP.3ePjqOfK7YwE1Ca_2390ZAHaE8?pid=Api&P=0&h=180",
     description:
       "At Gourinex, we believe integrity is not optional — it’s operational. Our internal code of conduct ensures fairness, transparency, and respect across all departments and stakeholders.",
     link: "code-of-conduct-ethics",
     topics: [
       {
-        title: "ZERO TOLERANCE",
+        title: "👨🏿‍🤝‍👨🏼 ZERO TOLERANCE",
         short:
           "To bribery, corruption, child labor, or discriminatory practices.",
         long: "We enforce a strict zero-tolerance policy against bribery, corruption, child labor, or discriminatory practices.",
       },
       {
-        title: "FAIR LABOUR & DIVERSITY",
+        title: "👷 FAIR LABOUR & DIVERSITY",
         short: "Ensured through an equal-opportunity employment policy.",
         long: "We are committed to fair labor practices and diversity through an equal-opportunity employment policy.",
       },
       {
-        title: "DATA PRIVACY",
+        title: "🔐DATA PRIVACY",
         short:
           "Client confidentiality maintained through strict digital protocols.",
         long: "We ensure confidentiality through strong digital protocols and responsible data handling.",
@@ -123,7 +123,7 @@ const ScrollableRow = ({ topics, onCardClick }) => (
       <div
         key={i}
         onClick={() => onCardClick(topic)}
-        className="bg-[#F5F8F6] rounded-lg border shadow-md border-green-900 p-4 cursor-pointer transition-transform duration-200 hover:shadow-xl hover:scale-[1.02]"
+        className="bg-[#F5F8F6] text-center rounded-lg border shadow-md border-green-900 p-4 cursor-pointer transition-transform duration-200 hover:shadow-xl hover:scale-[1.02]"
       >
         <h3 className="text-lg secondary-font font-semibold text-gray-800 mb-2">
           {topic.title}
@@ -155,7 +155,7 @@ const SustainabilityPage = () => {
   }, []);
 
   return (
-    <div className="bg-white min-h-screen font-sans text-gray-800">
+    <div className="bg-white  min-h-screen font-sans text-gray-800">
       {/* Banner */}
       <section className="relative h-[70vh] overflow-hidden">
         <img
@@ -177,11 +177,11 @@ const SustainabilityPage = () => {
       </section>
 
       {/* Header Intro */}
-      <section className="max-w-5xl mx-auto px-4 sm:px-6 md:px-8 py-10 text-center">
-        <h2 className="text-2xl secondary-font sm:text-3xl md:text-4xl font-bold text-green-900 mb-3">
+      <section className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 bg-white/10 text-left backdrop-blur-md rounded-2xl p-6 md:p-10  shadow-lg ">
+        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
           Sustainability at Gourinex Industries Pvt Ltd
         </h2>
-        <h3 className="text-lg secondary-font sm:text-xl secondary-fontmd:text-2xl secondary-font text-gray-700 font-medium mb-4">
+        <h3 className="text-lg secondary-font sm:text-xl secondary-font md:text-2xl text-center secondary-font text-gray-700 font-medium mb-4">
           Empowering Progress Through Responsible Chemistry
         </h3>
         <p className="text-gray-600 leading-relaxed text-base sm:text-lg secondary-font">
@@ -196,7 +196,7 @@ const SustainabilityPage = () => {
       </section>
 
       {/* Main Sections */}
-      <div className="max-w-[1200px] w-full mx-auto px-4 sm:px-6 md:px-8 py-10 space-y-12">
+      <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 ">
         {sustainabilitySections.map((section, index) => (
           <motion.div
             id={section.link}
@@ -205,11 +205,13 @@ const SustainabilityPage = () => {
             whileInView="show"
             viewport={{ once: true, amount: 0.1 }}
             key={index}
-            className="w-full scroll-mt-[15rem] "
+            className="w-full mb-8 lg:mb-[3rem] scroll-mt-[15rem]"
           >
             <div
-              className={`flex flex-col w-full md:flex-row items-center gap-6 ${
-                index % 2 === 1 ? "md:flex-row-reverse" : ""
+              className={`flex flex-col justify-center md:flex-row items-center gap-10 ${
+                index % 2 === 0
+                  ? "md:flex-row text-right md:text-right" // First, third, fifth...
+                  : "md:flex-row-reverse text-left md:text-left" // Second, fourth, sixth...
               }`}
             >
               <img
@@ -224,7 +226,7 @@ const SustainabilityPage = () => {
                 <p className="text-gray-500 text-base sm:text-lg secondary-font mt-1 italic">
                   {section.TagLine}
                 </p>
-                <p className="text-gray-600 overflow-scroll text-sm secondary-font sm:text-base md:text-lg secondary-font leading-relaxed mt-3">
+                <p className="text-gray-600 text-sm sm:text-base md:text-lg secondary-font leading-relaxed mt-3">
                   {section.description}
                 </p>
                 <ScrollableRow
@@ -238,7 +240,7 @@ const SustainabilityPage = () => {
       </div>
 
       {/* Performance & Impact Components */}
-      <div className="px-4 sm:px-6 md:px-8">
+      <div className=" ">
         <PerformanceIndicators />
         <ImpactStatement />
       </div>
