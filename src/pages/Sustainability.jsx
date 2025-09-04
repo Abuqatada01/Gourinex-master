@@ -157,13 +157,13 @@ const SustainabilityPage = () => {
   return (
     <div className="bg-white  min-h-screen font-sans text-gray-800">
       {/* Banner */}
-      <section className="relative h-[75vh] overflow-hidden">
+      <section className="relative h-[90vh] overflow-hidden">
         <img
           src="https://www.signwaves.co.uk/wp/wp-content/uploads/2023/03/Sustainability-at-Signwaves-wording-on-a-cardboard-and-green-background.png"
           alt="Sustainability banner"
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="absolute inset-0 bg-black/20"></div>
         <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}

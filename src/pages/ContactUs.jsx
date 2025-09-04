@@ -79,7 +79,7 @@ const ContactUs = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Hero Banner */}
-      <section className="relative h-[80vh] overflow-hidden">
+      <section className="relative h-[90vh] overflow-hidden">
         <img
           src="https://i.pinimg.com/736x/d2/d2/1b/d2d21b87133ae942fa5eba830130be0c.jpg"
           alt="Sustainability banner"
@@ -172,7 +172,7 @@ const ContactUs = () => {
             </div>
             <div className="h-64 rounded-lg overflow-hidden shadow-md">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3769.2338274708184!2d72.8594064747383!3d19.14377744911788!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b61f5f700015%3A0xc684a3012f7e87e3!2sUltima%20Speciality%20Chemicals%20Pvt.%20Ltd.!5e0!3m2!1sen!2sin!4v1691144223344!5m2!1sen!2sin"
+                src="https://www.google.com/maps?q=201,+Rishi+Tower+2,+A-Wing,+Ghertenpada,+Near+Sant+Mira+Bai+Road,+WE+Highway,+Dahisar+East,+Mumbai+-+400068&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
@@ -250,7 +250,7 @@ const ContactUs = () => {
             </div>
             <div className="h-64 rounded-lg overflow-hidden shadow-md">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15070.49175177628!2d72.9291089687309!3d19.16299940505829!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b7dd4d946c43%3A0xbb7dceb1aae65406!2sMulund%20West%2C%20Mumbai%2C%20Maharashtra%20400080!5e0!3m2!1sen!2sin!4v1691144849005!5m2!1sen!2sin"
+                src="https://www.google.com/maps?q=Plot+no.+2510,+Road+no.+25,+Chemical+Zone,+Sarigam+GIDC,+Valsad+-+396155,+Gujarat,+India&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}

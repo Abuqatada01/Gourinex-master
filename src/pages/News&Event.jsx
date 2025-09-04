@@ -62,13 +62,13 @@ Strategically located near India’s leading textile clusters and agricultural b
   return (
     <div className="w-full min-h-screen bg-news-bg font-['Open_Sans']">
       {/* Hero Section */}
-      <section className="relative h-[80vh] overflow-hidden">
+      <section className="relative h-[90vh] overflow-hidden">
         <img
           src="https://i.pinimg.com/1200x/df/7a/67/df7a67d5f0e19a939bf1acf58394240c.jpg"
           alt="News banner"
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="absolute inset-0 bg-black/20"></div>
         <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}

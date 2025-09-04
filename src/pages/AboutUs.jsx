@@ -158,13 +158,13 @@ const AboutUs = () => {
     <section className="font-birdman w-full bg-white text-black">
       {/* Top Banner */}
       <FadeInWhenVisible>
-        <section className="relative h-[80vh] overflow-hidden">
+        <section className="relative h-[90vh] overflow-hidden">
           <img
             src="https://cdn.britannica.com/14/190914-050-305BD63E/Dow-Chemical-plant-South-Charleston-West-Virginia.jpg"
             alt="Sustainability banner"
             className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
           />
-          <div className="absolute inset-0 bg-black/60"></div>
+          <div className="absolute inset-0 bg-black/20"></div>
           <div className="absolute bottom-4 left-8  md:bottom-8 md:left-8 z-10 max-w-4xl">
             <motion.h2
               variants={fadeIn("up", "tween", 0.1, 0.4)}
