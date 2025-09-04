@@ -157,9 +157,9 @@ const SustainabilityPage = () => {
   return (
     <div className="bg-white  min-h-screen font-sans text-gray-800">
       {/* Banner */}
-      <section className="relative h-[70vh] overflow-hidden">
+      <section className="relative h-[75vh] overflow-hidden">
         <img
-          src="/gourinexbanner.jpg"
+          src="https://www.signwaves.co.uk/wp/wp-content/uploads/2023/03/Sustainability-at-Signwaves-wording-on-a-cardboard-and-green-background.png"
           alt="Sustainability banner"
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
