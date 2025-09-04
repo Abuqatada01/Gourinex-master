@@ -100,12 +100,12 @@ const AboutUs = () => {
 
   const slides = [
     {
-      title: "Mission",
+      title: "🎯 Mission",
       desc: "To deliver next-generation specialty chemical solutions that drive industrial performance, enhance product efficiency, and support sustainable growth through innovation, R&D, and customer-centric excellence.",
       img: "https://atg-prod-scalar.s3.amazonaws.com/studentpower/media/mission.png",
     },
     {
-      title: "Vision",
+      title: "👁️ Vision",
       desc: "To be a pioneering force in the global specialty chemical industry — admired for purity, trusted for performance, and chosen for redefining innovation across vital industrial sectors.",
       img: "http://kecgroup.co.in/wp-content/uploads/2021/02/vision.png",
     },
@@ -158,19 +158,19 @@ const AboutUs = () => {
     <section className="font-birdman w-full bg-white text-black">
       {/* Top Banner */}
       <FadeInWhenVisible>
-        <section className="relative h-[75vh] overflow-hidden">
+        <section className="relative h-[80vh] overflow-hidden">
           <img
             src="https://cdn.britannica.com/14/190914-050-305BD63E/Dow-Chemical-plant-South-Charleston-West-Virginia.jpg"
             alt="Sustainability banner"
             className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/60"></div>
-          <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
+          <div className="absolute bottom-4 left-8  md:bottom-8 md:left-8 z-10 max-w-4xl">
             <motion.h2
               variants={fadeIn("up", "tween", 0.1, 0.4)}
               initial="hidden"
               animate="show"
-              className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+              className="text-3xl bg-[#1381c4] lg:-left-3 text-white p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
             >
               About Us
             </motion.h2>
@@ -189,7 +189,7 @@ const AboutUs = () => {
           >
             {/* Paragraph 1 */}
             <p className="text-lg secondary-font md:text-xl leading-relaxed">
-              Empowering Industry Through Next-Gen Chemistry,
+              Empowering Industry Through Next-Gen Chemistry,&nbsp;
               <span className="font-bold">
                 Gourinex Industries Pvt. Ltd.
               </span>{" "}

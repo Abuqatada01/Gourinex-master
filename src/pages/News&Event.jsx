@@ -12,8 +12,7 @@ export default function Index() {
       title: "Yarnex – Mumbai 2025",
       date: "Thu, 27 Nov, 2025 – Sat, 29 Nov, 2025",
       venue: "Bombay Exhibition Centre, Mumbai, India",
-      image:
-        "https://tse4.mm.bing.net/th/id/OIP.-S51hXahizhy5VJm_QYg-gAAAA?pid=Api&P=0&h=180",
+      image: "http://ipcol.com/wp-content/uploads/img-textiles.jpg",
       description: "Apparel & Fashion | Textiles & Fabrics | Cotton Yarn",
     },
     {
@@ -21,7 +20,7 @@ export default function Index() {
       date: "18 – 19 Dec, 2025 | 9:00 am to 6:00 pm",
       venue: "Bombay Exhibition Centre, Goregaon (East), Mumbai",
       image:
-        "https://tse2.mm.bing.net/th/id/OIP.Uq30VYp4OL90YYvbv0d4nQAAAA?pid=Api&P=0&h=180",
+        "https://agriculturepost.com/wp-content/uploads/2019/11/Agrochemicals-are-safe-fighting-against-diseases-and-climate-changey.jpg",
       description:
         "Specialty chemicals, agrochemicals, fertilizers, lab chemicals, home & personal care ingredients, paint, coatings & inks, dyes, textile chemicals, flavors, fragrances, and water treatment chemicals.",
     },
@@ -30,7 +29,7 @@ export default function Index() {
       date: "29 – 30 April, 2026 | 10:00 am to 6:30 pm",
       venue: "Halls 2, 3, 4 & 6, Bombay Exhibition Centre, Mumbai",
       image:
-        "https://tse4.mm.bing.net/th/id/OIP.cXtBiEfvKFIzgu2Oeu-uhgAAAA?pid=Api&P=0&h=180",
+        "https://uk.ixl.com/~media/0/i7UTls8BCGf-OeXtAlc3lN6HqE60LVLN0bUtYUx_GJg1hO8fH7d3CWJHTxRL6XaF-PG-wX8sygiv8sA4u5jg80g5iB8A1xy5sgC_ZJqra8kmtLjOYg_OFKtL_vcbNxAF.jpg",
       description:
         "Agrochemicals Intermediates | Flavours & Fragrances | Home & Personal Care Ingredients | Specialty Chemicals | Textile Chemicals | Water Treatment Chemicals",
     },
@@ -43,7 +42,7 @@ export default function Index() {
         "Gourinex Industries Pvt Ltd Opens New Textile & Agro Chemical Manufacturing Facility in Gujarat",
       date: "01st September 2025",
       image:
-        "https://sdmntprnorthcentralus.oaiusercontent.com/files/00000000-338c-622f-a7c0-810012e1b1e4/raw?se=2025-09-02T19%3A10%3A47Z&sp=r&sv=2024-08-04&sr=b&scid=161ce654-a36a-57f8-9201-1c09a3e18bfc&skoid=04233560-0ad7-493e-8bf0-1347c317d021&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-09-02T07%3A35%3A07Z&ske=2025-09-03T07%3A35%3A07Z&sks=b&skv=2024-08-04&sig=T%2B2jzPcXr%2BTEZ2sbSnG55h3VV4D2KftOg3QnaEUb/9w%3D",
+        "https://www.mytechmag.com/wp-content/uploads/2020/04/how-tech-innovation-impacts-textile-operations.jpg",
       content: `
 Gourinex Industries Pvt Ltd has officially inaugurated its advanced chemical manufacturing facility in Gujarat, India, marking a major milestone in its journey to serve both the textile and agrochemical industries with sustainable, high-performance solutions.
 
@@ -63,9 +62,9 @@ Strategically located near India’s leading textile clusters and agricultural b
   return (
     <div className="w-full min-h-screen bg-news-bg font-['Open_Sans']">
       {/* Hero Section */}
-      <section className="relative h-[70vh] overflow-hidden">
+      <section className="relative h-[80vh] overflow-hidden">
         <img
-          src="/gourinexbanner.jpg"
+          src="https://i.pinimg.com/1200x/df/7a/67/df7a67d5f0e19a939bf1acf58394240c.jpg"
           alt="News banner"
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
@@ -75,21 +74,21 @@ Strategically located near India’s leading textile clusters and agricultural b
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl bg-white text-black p-4 sm:p-6 md:p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold tracking-tight rounded-md"
+            className="text-3xl bg-[#1381c4]  text-white p-4 sm:p-6 md:p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold tracking-tight rounded-md"
           >
             News And Events
           </motion.h2>
         </div>
       </section>
 
-      <div className="max-w-[1600px] mx-auto">
+      <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12">
         {/* Events Section */}
-        <div className="px-4 sm:px-8 lg:px-20 mt-8 mb-20">
-          <h2 className="text-center uppercase text-[22px] sm:text-[26px] lg:text-[32px] font-bold text-black mb-10">
+        <div className="">
+          <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
             Events
           </h2>
 
-          <div className="relative">
+          <div className="relative px-6 lg:px-[7rem] ">
             {/* Scroll Buttons */}
             <button
               onClick={() =>
@@ -115,12 +114,12 @@ Strategically located near India’s leading textile clusters and agricultural b
             {/* Event Cards */}
             <div
               id="events-scroll"
-              className="flex overflow-x-auto w-full gap-6 px-2 scrollbar-hide [&::-webkit-scrollbar]:hidden scroll-smooth snap-x snap-mandatory"
+              className="flex overflow-x-auto w-full gap-8 lg:gap-18 px-2 scrollbar-hide [&::-webkit-scrollbar]:hidden scroll-smooth snap-x snap-mandatory"
             >
               {events.map((event, index) => (
                 <div
                   key={index}
-                  className="flex-1 min-w-[85%] sm:min-w-[60%] lg:min-w-[45%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
+                  className="flex-1 min-w-[85%] sm:min-w-[60%] lg:min-w-[48%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
                 >
                   <div className="w-full sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-xl overflow-hidden">
                     <img
@@ -150,17 +149,17 @@ Strategically located near India’s leading textile clusters and agricultural b
         </div>
 
         {/* News Section */}
-        <div className="px-4 sm:px-8 lg:px-20 mb-20">
-          <h2 className="text-center uppercase text-[22px] sm:text-[26px] lg:text-[32px] font-bold text-black mb-10">
+        <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12">
+          <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
             News
           </h2>
 
           {news.map((item, index) => (
             <div
               key={index}
-              className="flex flex-col h-[35vh] lg:flex-row gap-8 mb-10 p-6 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300"
+              className="flex flex-col h-[37vh] lg:flex-row gap-8  p-3 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300"
             >
-              <div className="w-full lg:w-[45%] h-[250px] sm:h-[300px] lg:h-[350px] rounded-xl overflow-hidden">
+              <div className="w-full lg:w-[45%] h-[250px] sm:h-[300px] lg:h-[340px] lg:-m-2 rounded-xl overflow-hidden">
                 <img
                   src={item.image}
                   alt={item.title}

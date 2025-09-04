@@ -1,26 +1,97 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import ProductMultiSelect from "../components/ProductMultiSelect";
 import { fadeIn } from "../Reactbits/motion";
 import { motion } from "framer-motion";
+import industriesData from "../data";
+// Mock API call to fetch industries data
+const fetchIndustriesData = () => {
+  return new Promise((resolve) => {
+    setTimeout(() => {
+      resolve(industriesData);
+    }, 500);
+  });
+};
+
 const ContactUs = () => {
   const [selectedProducts, setSelectedProducts] = useState([]);
+  const [industries, setIndustries] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [formData, setFormData] = useState({
+    name: "",
+    company: "",
+    mobile: "",
+    email: "",
+    industry: "",
+    message: "",
+  });
+
+  useEffect(() => {
+    const getIndustriesData = async () => {
+      try {
+        const data = await fetchIndustriesData();
+        setIndustries(data);
+        setLoading(false);
+      } catch (error) {
+        console.error("Error fetching industries data:", error);
+        setLoading(false);
+      }
+    };
+
+    getIndustriesData();
+  }, []);
+
+  const handleInputChange = (e) => {
+    const { id, value } = e.target;
+    setFormData((prevState) => ({
+      ...prevState,
+      [id]: value,
+    }));
+  };
+
+  const handleSubmit = (e) => {
+    e.preventDefault();
+    // Here you would typically send the form data to your backend
+    console.log("Form submitted:", { ...formData, selectedProducts });
+    alert("Thank you for your message. We'll get back to you soon!");
+    // Reset form
+    setFormData({
+      name: "",
+      company: "",
+      mobile: "",
+      email: "",
+      industry: "",
+      message: "",
+    });
+    setSelectedProducts([]);
+  };
+
+  if (loading) {
+    return (
+      <div className="min-h-screen bg-gray-50 flex items-center justify-center">
+        <div className="text-center">
+          <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-green-600 mx-auto"></div>
+          <p className="mt-4 text-gray-600">Loading industries data...</p>
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Hero Banner */}
-      <section className="relative h-[70vh] overflow-hidden">
+      <section className="relative h-[80vh] overflow-hidden">
         <img
-          src="/gourinexbanner.jpg"
+          src="https://i.pinimg.com/736x/d2/d2/1b/d2d21b87133ae942fa5eba830130be0c.jpg"
           alt="Sustainability banner"
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-black/60"></div>
+        <div className="absolute inset-0 bg-black/20"></div>
         <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+            className="text-3xl   bg-[#1381c4] text-white p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
           >
             Contact Us
           </motion.h2>
@@ -29,14 +100,14 @@ const ContactUs = () => {
 
       {/* Main Content */}
       <div className="max-w-7xl mx-auto px-4 py-12">
-        <h2 className="text-3xl font-bold text-center text-green-800 mb-12">
+        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
           Our Offices
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mb-16">
           {/* Address 1 */}
           <div className="bg-white p-6 rounded-xl shadow-md transition-transform duration-300 hover:shadow-lg">
-            <h3 className="text-xl secondary-fontfont-semibold text-green-700 mb-4">
+            <h3 className="text-xl uppercase mb-2 font-bold secondary-font bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
               Corporate Office
             </h3>
             <div className="flex items-start mb-4">
@@ -114,7 +185,7 @@ const ContactUs = () => {
 
           {/* Address 2 */}
           <div className="bg-white p-6 rounded-xl shadow-md transition-transform duration-300 hover:shadow-lg">
-            <h3 className="text-xl secondary-fontfont-semibold text-green-700 mb-4">
+            <h3 className="text-xl font-bold uppercase secondary-font mb-2 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
               Factory Address
             </h3>
             <div className="flex items-start mb-4">
@@ -196,7 +267,7 @@ const ContactUs = () => {
           <h3 className="text-2xl secondary-font font-bold text-center text-green-800 mb-8">
             Get In Touch
           </h3>
-          <form className="space-y-6">
+          <form className="space-y-6" onSubmit={handleSubmit}>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
               <div>
                 <label
@@ -209,6 +280,8 @@ const ContactUs = () => {
                   type="text"
                   id="name"
                   required
+                  value={formData.name}
+                  onChange={handleInputChange}
                   className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
                 />
               </div>
@@ -223,6 +296,8 @@ const ContactUs = () => {
                   type="text"
                   id="company"
                   required
+                  value={formData.company}
+                  onChange={handleInputChange}
                   className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
                 />
               </div>
@@ -237,6 +312,8 @@ const ContactUs = () => {
                   type="tel"
                   id="mobile"
                   required
+                  value={formData.mobile}
+                  onChange={handleInputChange}
                   className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
                 />
               </div>
@@ -251,6 +328,8 @@ const ContactUs = () => {
                   type="email"
                   id="email"
                   required
+                  value={formData.email}
+                  onChange={handleInputChange}
                   className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
                 />
               </div>
@@ -266,26 +345,16 @@ const ContactUs = () => {
               <select
                 id="industry"
                 required
+                value={formData.industry}
+                onChange={handleInputChange}
                 className="w-full px-4 py-2 border text-black border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
               >
                 <option value="">Select Industry</option>
-                <option value="Textile">
-                  Textile, Pretreatment & Finishing
-                </option>
-                <option value="Detergent">
-                  Detergent & Cleaning Chemicals
-                </option>
-                <option value="Manufacturing">
-                  Agrochemical Formulation Aids
-                </option>
-                <option value="Personal">Personal Care & Cosmetic Bases</option>
-                <option value="Industrial">
-                  Industrial & Institutional Cleaning
-                </option>
-                <option value="Paints">Paints, Inks & Coatings</option>
-                <option value="Water">Water Treatment</option>
-                <option value="Oilfield">Oilfield & Lubricant Additives</option>
-                <option value="Leather">Leather, Paper & Pulp</option>
+                {industries.map((industry, index) => (
+                  <option key={index} value={industry.industry}>
+                    {industry.industry}
+                  </option>
+                ))}
               </select>
             </div>
 
@@ -293,6 +362,8 @@ const ContactUs = () => {
               <ProductMultiSelect
                 selected={selectedProducts}
                 setSelected={setSelectedProducts}
+                industries={industries}
+                selectedIndustry={formData.industry}
               />
             </div>
 
@@ -307,6 +378,8 @@ const ContactUs = () => {
                 id="message"
                 rows="4"
                 required
+                value={formData.message}
+                onChange={handleInputChange}
                 className="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-green-500 focus:border-green-500"
               ></textarea>
             </div>
