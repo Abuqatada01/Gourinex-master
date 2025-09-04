@@ -403,7 +403,7 @@ const AboutUs = () => {
               <h4 className="text-3xl lg:text-5xl primary-font uppercase font-bold mb-2 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
                 {stat.count}
               </h4>
-              <p className="text-sm md:text-base text-gray-700 leading-relaxed">
+              <p className="text-sm text-left md:text-base text-gray-700 leading-relaxed">
                 {stat.content}
               </p>
             </div>
