@@ -158,7 +158,7 @@ Strategically located near India’s leading textile clusters and agricultural b
           {news.map((item, index) => (
             <div
               key={index}
-              className="flex flex-col lg:flex-row gap-8 mb-10 p-6 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300"
+              className="flex flex-col h-[35vh] lg:flex-row gap-8 mb-10 p-6 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300"
             >
               <div className="w-full lg:w-[45%] h-[250px] sm:h-[300px] lg:h-[350px] rounded-xl overflow-hidden">
                 <img
@@ -174,7 +174,7 @@ Strategically located near India’s leading textile clusters and agricultural b
                 <p className="text-sm secondary-font text-gray-500 mb-4">
                   {item.date}
                 </p>
-                <p className="text-sm secondary-font sm:text-base lg:text-lg secondary-font text-black leading-relaxed whitespace-pre-line">
+                <p className="text-sm secondary-font overflow-scroll sm:text-base lg:text-lg secondary-font text-black leading-relaxed whitespace-pre-line">
                   {item.content}
                 </p>
               </div>

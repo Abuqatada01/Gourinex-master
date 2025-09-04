@@ -102,12 +102,12 @@ const AboutUs = () => {
     {
       title: "Mission",
       desc: "To deliver next-generation specialty chemical solutions that drive industrial performance, enhance product efficiency, and support sustainable growth through innovation, R&D, and customer-centric excellence.",
-      img: "/green_power.jpg",
+      img: "https://atg-prod-scalar.s3.amazonaws.com/studentpower/media/mission.png",
     },
     {
       title: "Vision",
       desc: "To be a pioneering force in the global specialty chemical industry — admired for purity, trusted for performance, and chosen for redefining innovation across vital industrial sectors.",
-      img: "/green_power.jpg",
+      img: "http://kecgroup.co.in/wp-content/uploads/2021/02/vision.png",
     },
   ];
 
@@ -118,12 +118,12 @@ const AboutUs = () => {
     setCurrent((prev) => (prev - 1 + slides.length) % slides.length);
 
   return (
-    <section className="font-birdman bg-white text-black">
+    <section className="font-birdman w-full bg-white text-black">
       {/* Top Banner */}
       <FadeInWhenVisible>
-        <section className="relative h-[70vh] overflow-hidden">
+        <section className="relative h-[75vh] overflow-hidden">
           <img
-            src="/gourinexbanner.jpg"
+            src="https://cdn.britannica.com/14/190914-050-305BD63E/Dow-Chemical-plant-South-Charleston-West-Virginia.jpg"
             alt="Sustainability banner"
             className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
           />
@@ -143,61 +143,71 @@ const AboutUs = () => {
 
       {/* Intro */}
       <FadeInWhenVisible delay={0.1}>
-        <div className="max-w-7xl mx-auto text-center px-4 py-8">
-          <p className="text-lg secondary-font md:text-xl secondary-fontfont-acumin leading-relaxed">
-            Empowering Industry Through Next-Gen Chemistry{" "}
-            <span className="font-bold text-[#1381c4]">
-              Gourinex Industries Pvt. Ltd. is is an innovation-led chemical
-              manufacturer offering high-performance specialty chemicals to
-              industries that demand precision and purity, engineered for
-              performance-driven industries across textile, agrochemicals,
-              detergents, industrial cleaning, personal care, water treatment,
-              and coatings.
-            </span>{" "}
-            Inspired by the meaning of our name – “Gouri” (pure) + “Nex” (next)
-            – we believe in driving the next generation of chemical solutions
-            rooted in purity, safety, and industrial relevance. Built on our
-            core philosophy of Next-Gen Purity, we combine technical precision,
-            scalable manufacturing, and deep formulation expertise to deliver
-            high-purity emulsifiers, surfactants, chelating agents, stabilizers,
-            and wetting systems tailored to specific industrial needs.{" "}
-            <span className="font-bold text-[#199b9d]">
-              Our flagship brands—GouriNex®, Kridsol®, and Gourilox®—are
-              designed to elevate your product’s efficiency, stability, and
-              sustainability. Whether you’re formulating suspension concentrates
-              (SC), emulsifiable concentrates (EC), high-foam detergents,
-              low-foam wetting agents, or HLB-balanced surfactant blends,
-              Gourinex delivers custom chemistry that performs.
-            </span>{" "}
-            and <span className="font-bold">innovation</span>.Backed by a robust
-            in-house R&D platform, advanced analytical capabilities, and
-            industry-aligned compliance, our team partners with formulators,
-            processors, and global brands to provide chemistry that goes beyond
-            expectations.
-          </p>
-          <p className="text-lg secondary-font md:text-xl secondary-fontfont-bold font-acumin leading-relaxed">
-            With every molecule we create, our goal remains clear:
-            <span>
-              To empower industries with innovation-led, future-ready chemical
-              solutions that transform performance and deliver measurable value.
-            </span>
-          </p>
-        </div>
+        <section className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12">
+          <motion.div
+            variants={fadeIn("up", "tween", 0.1, 0.4)}
+            initial="hidden"
+            animate="show"
+            className="bg-white/10 text-left backdrop-blur-md rounded-2xl p-6 md:p-10  shadow-lg"
+          >
+            <p className="text-lg secondary-font leading-relaxed text-gray-800">
+              <p className="text-lg secondary-font md:text-xl secondary-fontfont-acumin leading-relaxed">
+                Empowering Industry Through Next-Gen Chemistry{" "}
+                <span className="font-bold ">
+                  Gourinex Industries Pvt. Ltd. is is an innovation-led chemical
+                  manufacturer offering high-performance specialty chemicals to
+                  industries that demand precision and purity, engineered for
+                  performance-driven industries across textile, agrochemicals,
+                  detergents, industrial cleaning, personal care, water
+                  treatment, and coatings.
+                </span>{" "}
+                Inspired by the meaning of our name
+                <strong> “Gouri” (pure) + “Nex” (next)</strong> – we believe in
+                driving the next generation of chemical solutions rooted in
+                purity, safety, and industrial relevance. Built on our core
+                philosophy of Next-Gen Purity, we combine technical precision,
+                scalable manufacturing, and deep formulation expertise to
+                deliver high-purity emulsifiers, surfactants, chelating agents,
+                stabilizers, and wetting systems tailored to specific industrial
+                needs.{" "}
+                <span className="font-bold ">
+                  Our flagship brands—GouriNex®, Kridsol®, and Gourilox®—are
+                  designed to elevate your product’s efficiency, stability, and
+                  sustainability. Whether you’re formulating suspension
+                  concentrates (SC), emulsifiable concentrates (EC), high-foam
+                  detergents, low-foam wetting agents, or HLB-balanced
+                  surfactant blends, Gourinex delivers custom chemistry that
+                  performs.
+                </span>{" "}
+                and <span className="font-bold">innovation</span>.Backed by a
+                robust in-house R&D platform, advanced analytical capabilities,
+                and industry-aligned compliance, our team partners with
+                formulators, processors, and global brands to provide chemistry
+                that goes beyond expectations.
+              </p>
+              <p className="text-lg secondary-font md:text-xl secondary-fontfont-bold font-acumin leading-relaxed">
+                With every molecule we create, our goal remains clear:
+                <span>
+                  To empower industries with innovation-led, future-ready
+                  chemical solutions that transform performance and deliver
+                  measurable value.
+                </span>
+              </p>
+            </p>
+          </motion.div>
+        </section>
       </FadeInWhenVisible>
 
       {/* Mission & Vision */}
-      <section className="w-full py-16 px-6 lg:px-20 bg-gray-50">
+      <section className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 ">
         <div className="mb-9 text-center lg:text-left">
-          <p className="italic text-lg secondary-font lg:text-xl secondary-fonttext-gray-500">
-            (01 Mission & Values)
-          </p>
           <h2 className="text-4xl lg:text-6xl h-[4.5rem] mb-2 overflow-hidden font-extrabold  bg-clip-text text-transparent bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7]">
             Creative power for good.
           </h2>
           <hr className="mt-4 border-gray-300 w-24 mx-auto lg:mx-0" />
         </div>
 
-        <div className="grid md:grid-cols-2 gap-10 max-w-7xl mx-auto">
+        <div className="grid md:grid-cols-2 gap-10 w-full mx-auto">
           {slides.map((slide, i) => (
             <div
               key={i}
@@ -229,12 +239,12 @@ const AboutUs = () => {
 
       <FadeInWhenVisible>
         <div className="py-12 bg-gradient-to-br from-blue-50 via-teal-50 to-pink-50">
-          <div className="max-w-6xl mx-auto px-4 text-center">
+          <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 text-center">
             <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold bg-clip-text text-transparent bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7] mb-10">
               Core Values
             </h2>
-            <div className="max-w-4xl mx-auto text-center px-4 py-8">
-              <p className="text-lg secondary-font lg:text-xl secondary-fonttext-gray-700">
+            <div className=" mx-auto text-center ">
+              <p className="text-lg secondary-font lg:text-xl secondary-font text-gray-700">
                 At Gourinex Industries Pvt. Ltd., our foundation is built on
                 values that drive performance, guide relationships, and uphold
                 responsibility — both to our customers and the world.
@@ -261,77 +271,81 @@ const AboutUs = () => {
       {/* Why Us */}
       <motion.div
         variants={fadeIn("up", "spring", 0.4, 0.8)}
-        className="mb-24 px-6 sm:px-8"
+        className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12"
       >
         <h3 className="text-3xl uppercase font-bold text-center mb-6 sm:mb-8 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
           Why Choose Gourinex?
         </h3>
 
-        <p className="text-center text-gray-700 max-w-3xl mx-auto mb-10 sm:mb-12 text-lg secondary-font">
+        <p className="text-center text-gray-700   mb-10 sm:mb-12 text-lg secondary-font">
           Delivering Trust. Backed by Science. At Gourinex Industries, we go
           beyond chemistry — we build value through performance, partnerships,
           and purpose.
         </p>
 
         {/* Bento Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 auto-rows-[200px] gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 auto-rows-[200px] gap-6">
           {[
             {
               title: "Deep Technical Expertise",
               desc: "Backed by years of experience and strong industry references in chemistry, scale-up capability, and market-ready formulations.",
               icon: "🧠",
-              bg: "from-blue-400 to-blue-600",
+              bg: "from-blue-200 to-blue-300",
               size: "lg:col-span-2 lg:row-span-1", // bigger block
+            },
+            {
+              title: "Infrastructure",
+              desc: "Modern automation systems and labs for uncompromised throughput and quality.",
+              icon: "🧰",
+              bg: "from-amber-200 to-amber-300",
+              size: "lg:col-span-2 lg:row-span-1", // tall box
             },
             {
               title: "Agile & Customizable",
               desc: "Quickly adapt to diverse market needs — from textile pretreatment agents to agrochemical emulsifiers.",
               icon: "🔄",
-              bg: "from-teal-400 to-teal-600",
+              bg: "from-teal-200 to-teal-300",
               size: "lg:col-span-2 lg:row-span-1",
             },
             {
               title: "Responsible Manufacturing",
               desc: "Eco-friendly processes: CO₂ reduction, effluent recycling, green chemistry, ISO-compliant safety.",
               icon: "🌱",
-              bg: "from-purple-400 to-purple-600",
-              size: "lg:col-span-2 lg:row-span-1",
+              bg: "from-purple-200 to-purple-300",
+              size: "lg:col-span-3 lg:row-span-1",
             },
-            {
-              title: "Infrastructure",
-              desc: "Modern automation systems and labs for uncompromised throughput and quality.",
-              icon: "🧰",
-              bg: "from-amber-400 to-amber-600",
-              size: "lg:col-span-2 lg:row-span-1", // tall box
-            },
+
             {
               title: "Partner-Oriented",
-              desc: "We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier — we’re your long-term ally.We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier — we’re your long-term ally.",
+              desc: "We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier — we’re your long-term ally.We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier ",
               icon: "🤝",
-              bg: "from-red-400 to-red-600",
-              size: "lg:col-span-4 lg:row-span-1", // wide box
+              bg: "from-red-200 to-red-300",
+              size: "lg:col-span-3 lg:row-span-1", // wide box
             },
           ].map((item, index) => (
             <motion.div
               key={index}
               variants={fadeIn("up", "spring", index * 0.1, 0.8)}
               whileHover={{ scale: 1.03, rotate: 0.5 }}
-              className={`relative p-6 rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 bg-gradient-to-br ${item.bg} text-white flex flex-col justify-between ${item.size}`}
+              className={`relative p-4 h-auto rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 bg-gradient-to-br ${item.bg} text-white flex flex-col justify-between ${item.size}`}
             >
               {/* Icon */}
-              <div className="flex items-center gap-3 mb-">
-                <div className="text-3xl bg-white/20 rounded-lg p-2">
-                  {item.icon}
+              <div className=" ">
+                <div className="flex items-center gap-1 ">
+                  {" "}
+                  <div className="text-3xl bg-white/20 rounded-lg p-2">
+                    {item.icon}
+                  </div>
+                  <h4 className="text-lg text-black secondary-font sm:text-xl secondary-fontlg:text-3xl font-bold">
+                    {item.title}
+                  </h4>
                 </div>
-                <h4 className="text-lg secondary-font sm:text-xl secondary-fontlg:text-3xl font-bold">
-                  {item.title}
-                </h4>
+                <p className="text-sm p-1 secondary-font text-black sm:text-base lg:text-lg secondary-font  leading-relaxed">
+                  {item.desc}
+                </p>
               </div>
 
               {/* Description */}
-              <p className="text-sm secondary-font sm:text-base lg:text-xl secondary-fonttext-white/90 leading-relaxed">
-                {item.desc}
-              </p>
             </motion.div>
           ))}
         </div>

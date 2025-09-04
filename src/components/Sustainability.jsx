@@ -10,15 +10,15 @@ const carouselData = [
       "Committed to reducing our carbon footprint through smart process design, boiler optimization, and renewable energy integration.",
     link: "environment",
     image:
-      "https://tse3.mm.bing.net/th/id/OIP.Cj4KJVdMJOdUB5nubSnSiQHaE7?pid=Api&P=0&h=180",
+      "https://sustain.ubc.ca/sites/default/files/styles/800x448_2x/public/gallery/CAP2030-9.png?itok=VhEKEk3n",
   },
   {
-    title: "🌫️ Emission Footprint (Air Monitoring)",
+    title: "♻️ Emission Footprint (Air Monitoring)",
     description:
       "Advanced stack monitoring systems track and reduce air pollutants from process emissions.",
     link: "environment",
     image:
-      "https://tse4.mm.bing.net/th/id/OIP.2Ayncn2k7VSvl1zFhRGlXwHaE8?pid=Api&P=0&h=180",
+      "http://www.ecomatcher.com/wp-content/uploads/2019/11/CarbonFootprint.jpg",
   },
   {
     title: "💧 Waste & Water Management",
@@ -26,7 +26,7 @@ const carouselData = [
       "Closed-loop water recycling and zero-liquid discharge systems ensure minimal environmental discharge.",
     link: "environment",
     image:
-      "https://tse2.mm.bing.net/th/id/OIP.1zEUBvWN4vtlX8tMawq-uQHaE8?pid=Api&P=0&h=180",
+      "https://tse3.mm.bing.net/th/id/OIP.5L2iTUdhral6uXjdon5sewHaEF?pid=Api&P=0&h=180",
   },
   {
     title: "🛡️ EHS – Environment, Health & Safety",
@@ -34,7 +34,7 @@ const carouselData = [
       "We invest in green R&D to create chemical solutions for a cleaner planet.",
     link: "health",
     image:
-      "https://tse1.mm.bing.net/th/id/OIP.LfSHk2UN43MHt_FCzpYUMAHaE7?pid=Api&P=0&h=180",
+      "https://www.airpf.com/wp-content/uploads/2022/10/EHS-RPF-blog-photo.1912181617550.jpg",
   },
 
   {
@@ -43,7 +43,7 @@ const carouselData = [
       "We empower communities by offering local employment, skills training, education outreach, and gender-inclusive hiring practices.",
     link: "compliance-quality-framework",
     image:
-      "https://tse1.mm.bing.net/th/id/OIP.LfSHk2UN43MHt_FCzpYUMAHaE7?pid=Api&P=0&h=180",
+      "https://static.vecteezy.com/system/resources/thumbnails/046/961/407/small_2x/diversity-equity-and-inclusion-concept-deib-colorful-silhouettes-representing-inclusion-and-diversity-photo.jpg",
   },
 ];
 
@@ -54,10 +54,10 @@ const sectionData = [
       "Committed to reducing our carbon footprint through smart process design, boiler optimization, and renewable energy integration.",
     link: "environment",
     image:
-      "https://tse3.mm.bing.net/th/id/OIP.Cj4KJVdMJOdUB5nubSnSiQHaE7?pid=Api&P=0&h=180",
+      "https://sustain.ubc.ca/sites/default/files/styles/800x448_2x/public/gallery/CAP2030-9.png?itok=VhEKEk3n",
   },
   {
-    title: "💨 Emission Footprint (Air Monitoring)",
+    title: "♻️ Emission Footprint (Air Monitoring)",
     description:
       "Advanced stack monitoring systems track and reduce air pollutants from process emissions.",
     link: "health",
@@ -129,25 +129,31 @@ const Sustainability = () => {
         <div className="relative lg:w-[80%] flex justify-center items-center">
           <button
             onClick={() => scroll("left")}
-            className="absolute left-6 top-1/2 -translate-y-1/2 z-10 p-2 rounded-full bg-[#199b9d] text-white hover:bg-white hover:text-[#199b9d]"
+            className="absolute left-6 top-1/2 lg:-left-13 -translate-y-1/2 z-10 p-2 rounded-full bg-[#199b9d] text-white hover:bg-white hover:text-[#199b9d]"
           >
             <ChevronLeft size={24} />
           </button>
           <button
             onClick={() => scroll("right")}
-            className="absolute right-6 top-1/2 -translate-y-1/2 z-10 p-2 rounded-full bg-[#199b9d] text-white hover:bg-white hover:text-[#199b9d]"
+            className="absolute right-6 top-1/2 lg:-right-13 -translate-y-1/2 z-10 p-2 rounded-full bg-[#199b9d] text-white hover:bg-white hover:text-[#199b9d]"
           >
             <ChevronRight size={24} />
           </button>
 
           <div
             ref={scrollRef}
-            className="flex overflow-x-auto gap-6 px-10 py-4 scrollbar-hide [&::-webkit-scrollbar]:hidden"
+            className="flex overflow-x-auto gap-6 px-4 sm:px-6 lg:px-8 py-4 
+             scrollbar-hide [&::-webkit-scrollbar]:hidden 
+             snap-x snap-mandatory"
           >
             {carouselData.map((item, index) => (
               <div
                 key={index}
-                className="group w-[260px] sm:w-[280px] md:w-[300px] bg-white rounded-2xl shadow-md overflow-hidden flex-shrink-0 hover:scale-105 hover:shadow-xl transition-transform duration-300"
+                className="group w-[260px] lg:w-[18rem] sm:w-[280px] md:w-[300px] 
+                 bg-white rounded-2xl shadow-md overflow-hidden 
+                 flex-shrink-0 hover:scale-105 hover:shadow-xl 
+                 transition-transform duration-300 
+                 snap-start"
               >
                 <Link to={`/sustainability#${item.link}`}>
                   <div className="h-40 sm:h-44 md:h-48 w-full overflow-hidden">

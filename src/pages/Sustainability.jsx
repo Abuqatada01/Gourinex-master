@@ -224,7 +224,7 @@ const SustainabilityPage = () => {
                 <p className="text-gray-500 text-base sm:text-lg secondary-font mt-1 italic">
                   {section.TagLine}
                 </p>
-                <p className="text-gray-600 text-sm secondary-font sm:text-base md:text-lg secondary-font leading-relaxed mt-3">
+                <p className="text-gray-600 overflow-scroll text-sm secondary-font sm:text-base md:text-lg secondary-font leading-relaxed mt-3">
                   {section.description}
                 </p>
                 <ScrollableRow

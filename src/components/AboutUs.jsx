@@ -168,7 +168,7 @@ const AboutUs = () => {
         >
           <div className="absolute -top-8  w-32 h-32 bg-[#199b9d]/10 rounded-full blur-2xl" />
           <img
-            src="/green_power.jpg"
+            src="https://img.freepik.com/premium-photo/chemical-industry-plant-workers_62972-41937.jpg"
             alt="About Gourinex Industries"
             className="rounded-3xl shadow-2xl -right-8 border-4 border-white/20 hover:scale-105 transition-transform duration-500 relative z-10"
           />
