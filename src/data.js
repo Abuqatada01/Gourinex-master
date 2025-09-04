@@ -1,6 +1,8 @@
 const industriesData = [
     {
         industry: "Textile, Pretreatment & Finishing",
+
+        img: "https://i.pinimg.com/736x/b8/94/72/b894726ab1f34c192b3e279c194e7650.jpg",
         description:
             "At Gourinex Industries Pvt. Ltd., we specialize in delivering a comprehensive range of textile auxiliary chemicals designed to enhance performance at every stage of fabric processing. From scouring and bleaching to dyeing and finishing, our advanced formulations help improve fiber preparation, enhance dye uptake, and ensure uniform color development. We support both natural and synthetic fibers—including cotton, polyester, viscose, and blends—while promoting eco-friendly, cost-effective, and sustainable production practices. Our auxiliaries help textile manufacturers achieve brighter shades, softer hand feel, low residue, and batch-to-batch consistency, all while improving process efficiency and reducing environmental impact.",
         image: "/images/textile-industry.jpg",
@@ -169,6 +171,7 @@ const industriesData = [
     },
     {
         industry: "Detergent & Cleaning Chemicals",
+        img: "/industrycard1.jpg",
         description:
             "Our detergent and cleaning auxiliaries are designed to provide high-efficiency wetting, emulsification, and detergency across textile, industrial, and household applications. These solutions enable fast penetration, effective impurity removal, and residue-free cleaning, supporting both premium and cost-effective formulations.",
         image: "/images/detergent-cleaning.jpg",
@@ -317,6 +320,8 @@ const industriesData = [
     },
     {
         industry: "Agrochemical Formulation Aids",
+        img: "/industrycard2.jpg",
+
         description:
             "Our agrochemical formulation aids are engineered to improve the stability, solubility, and performance of pesticide, herbicide, and fungicide formulations. From wetting and dispersion to emulsification and stabilization, our solutions ensure effective delivery and long shelf-life of agrochemical products. Designed to support EC, EW, SC, and other modern formulations, these auxiliaries enhance compatibility and efficiency while supporting sustainable agricultural practices.",
         image: "/images/agrochemical-aids.jpg",
@@ -525,6 +530,7 @@ const industriesData = [
     },
     {
         industry: "Personal Care & Cosmetic Bases",
+        img: "/industrycard3.jpg",
         description:
             "Our personal care and cosmetic base auxiliaries are formulated to deliver mildness, stability, and compatibility for a wide range of skincare, haircare, and body care applications. From solubilization and emulsification to pH stabilization and ion control, our solutions ensure safe, effective, and aesthetically pleasing formulations that meet global cosmetic standards.",
         image: "/images/personal-care.jpg",
@@ -654,6 +660,7 @@ const industriesData = [
 
     {
         industry: "Industrial & Institutional Cleaning (I&I)",
+        img: "/industrycard4.jpg",
         description:
             "Our I&I cleaning auxiliaries are developed for high-performance cleaning, degreasing, and sanitization across industrial plants, commercial kitchens, hospitals, and institutional setups. With advanced wetting, emulsification, and chelation technologies, our solutions provide superior soil removal, foam control, and residue-free cleaning, ensuring hygiene, safety, and efficiency.",
         image: "/images/industrial-cleaning.jpg",
@@ -863,6 +870,7 @@ const industriesData = [
     ,
     {
         industry: "Paints, Inks & Coatings",
+        img: "/industrycard5.jpg",
         description:
             "Our auxiliaries for paints, inks, and coatings are designed to enhance dispersion, emulsification, and stability of pigment and resin systems. These solutions improve grind efficiency, prevent settling, and ensure consistent viscosity, providing durability, brightness, and superior finish across water-based, solvent-based, and hybrid systems.",
         image: "/images/paints-inks-coatings.jpg",
@@ -1012,6 +1020,7 @@ const industriesData = [
     ,
     {
         industry: "Water Treatment",
+        img: "/industrycard6.jpg",
         description:
             "Our water treatment auxiliaries are engineered to provide reliable solutions for scaling control, chelation, pH adjustment, and disinfection support. These products improve water quality, enhance system efficiency, and extend equipment life in industrial, municipal, and institutional water treatment applications.",
         image: "/images/water-treatment.jpg",
@@ -1101,6 +1110,7 @@ const industriesData = [
     ,
     {
         industry: "Oilfield & Lubricant Additives",
+        img: "/industrycard7.jpg",
         description:
             "Our oilfield and lubricant additives are formulated to enhance drilling fluid performance, improve lubricity, stabilize emulsions, and control scaling in oilfield operations. They support drilling, cementing, stimulation, and lubrication processes with superior efficiency, thermal stability, and corrosion protection.",
         image: "/images/oilfield-lubricant.jpg",
@@ -1210,6 +1220,7 @@ const industriesData = [
     ,
     {
         industry: "Leather, Paper & Pulp",
+        img: "/industrycard8.jpg",
         description:
             "Our auxiliaries for leather, paper, and pulp industries provide efficient wetting, degreasing, dispersing, and emulsification solutions. They improve processing efficiency, enhance dye penetration, and stabilize coatings, ensuring superior quality in leather finishing, pulp washing, and paper coating applications.",
         image: "/images/leather-paper-pulp.jpg",

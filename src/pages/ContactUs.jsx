@@ -79,19 +79,19 @@ const ContactUs = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Hero Banner */}
-      <section className="relative h-[90vh] overflow-hidden">
+      <section className="relative h-[70vh] overflow-hidden">
         <img
           src="https://i.pinimg.com/736x/d2/d2/1b/d2d21b87133ae942fa5eba830130be0c.jpg"
           alt="Sustainability banner"
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/20"></div>
-        <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
+        <div className="absolute bottom-4 left-4 lg:bottom-8 md:bottom-8 md:left-8 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl   bg-[#1381c4] text-white p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+            className="text-3xl bg-[#1381c4] px-4 pb-4 pt-5 relative text-center text-white  sm:text-4xl md:text-5xl primary-font uppercase lg:text-5xl font-bold mb- tracking-tight rounded-md"
           >
             Contact Us
           </motion.h2>
@@ -264,7 +264,7 @@ const ContactUs = () => {
 
         {/* Contact Form */}
         <div className="bg-white p-8 rounded-xl shadow-md max-w-8xl mx-auto">
-          <h3 className="text-xl text-center font-bold uppercase secondary-font mb-2 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+          <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
             Get In Touch
           </h3>
           <form className="space-y-6" onSubmit={handleSubmit}>
@@ -386,7 +386,7 @@ const ContactUs = () => {
 
             <button
               type="submit"
-              className="w-full bg-green-700 text-white py-3 rounded-md hover:bg-green-800 transition duration-300 font-semibold"
+              className="w-full bg-[#199b9d] text-white py-3 rounded-md hover:bg-green-800 transition duration-300 font-semibold"
             >
               SEND MESSAGE
             </button>

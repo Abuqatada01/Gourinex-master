@@ -62,9 +62,9 @@ Strategically located near India’s leading textile clusters and agricultural b
   return (
     <div className="w-full min-h-screen bg-news-bg font-['Open_Sans']">
       {/* Hero Section */}
-      <section className="relative h-[90vh] overflow-hidden">
+      <section className="relative h-[70vh] overflow-hidden">
         <img
-          src="https://i.pinimg.com/1200x/df/7a/67/df7a67d5f0e19a939bf1acf58394240c.jpg"
+          src="https://i.pinimg.com/1200x/2d/35/f2/2d35f20051925e4fbd4f47aea1bee900.jpg"
           alt="News banner"
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
@@ -74,7 +74,7 @@ Strategically located near India’s leading textile clusters and agricultural b
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl bg-[#1381c4]  text-white p-4 sm:p-6 md:p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold tracking-tight rounded-md"
+            className="text-3xl bg-[#1381c4] px-4 pb-4 pt-5 relative text-center text-white  sm:text-4xl md:text-5xl primary-font uppercase lg:text-5xl font-bold mb- tracking-tight rounded-md"
           >
             News And Events
           </motion.h2>
@@ -88,7 +88,7 @@ Strategically located near India’s leading textile clusters and agricultural b
             Events
           </h2>
 
-          <div className="relative px-6 lg:px-[7rem] ">
+          <div className="relative px-6 lg:px-[3rem] ">
             {/* Scroll Buttons */}
             <button
               onClick={() =>
@@ -114,12 +114,12 @@ Strategically located near India’s leading textile clusters and agricultural b
             {/* Event Cards */}
             <div
               id="events-scroll"
-              className="flex overflow-x-auto w-full gap-8 lg:gap-18 px-2 scrollbar-hide [&::-webkit-scrollbar]:hidden scroll-smooth snap-x snap-mandatory"
+              className="flex overflow-x-auto w-full gap-8 lg:gap-6 px-2 scrollbar-hide [&::-webkit-scrollbar]:hidden scroll-smooth snap-x snap-mandatory"
             >
               {events.map((event, index) => (
                 <div
                   key={index}
-                  className="flex-1 min-w-[85%] sm:min-w-[60%] lg:min-w-[48%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
+                  className="flex-1 justify-center h-auto items-start min-w-[85%] sm:min-w-[60%] lg:min-w-[32%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
                 >
                   <div className="w-full sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-xl overflow-hidden">
                     <img
@@ -128,7 +128,7 @@ Strategically located near India’s leading textile clusters and agricultural b
                       className="h-full text-black w-full object-cover"
                     />
                   </div>
-                  <div className="flex-1 flex flex-col justify-center">
+                  <div className="flex-1 flex flex-col items-start justify-center">
                     <h3 className="font-semibold text-black text-lg secondary-font lg:text-xl secondary-fontmb-2">
                       {event.title}
                     </h3>

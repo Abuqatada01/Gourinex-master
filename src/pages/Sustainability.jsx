@@ -159,7 +159,7 @@ const SustainabilityPage = () => {
       {/* Banner */}
       <section className="relative h-[70vh] overflow-hidden">
         <img
-          src="https://www.signwaves.co.uk/wp/wp-content/uploads/2023/03/Sustainability-at-Signwaves-wording-on-a-cardboard-and-green-background.png"
+          src="https://amaris.com/wp-content/uploads/2023/02/coe-sustainability-scaled.jpg"
           alt="Sustainability banner"
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
@@ -169,7 +169,7 @@ const SustainabilityPage = () => {
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl bg-[#1381c4] text-white p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+            className="text-3xl bg-[#1381c4] px-4 pb-4 pt-5 relative text-center text-white  sm:text-4xl md:text-5xl primary-font uppercase lg:text-5xl font-bold mb- tracking-tight rounded-md"
           >
             Sustainability
           </motion.h2>
@@ -177,8 +177,8 @@ const SustainabilityPage = () => {
       </section>
 
       {/* Header Intro */}
-      <section className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 bg-white/10 text-left backdrop-blur-md rounded-2xl p-6 md:p-10  shadow-lg ">
-        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+      <section className="lg:mx-[5rem] mt-2 2xl:mx-[6rem] mx-auto px-4 py-12 bg-white/10 text-left backdrop-blur-md rounded-2xl p-6 md:p-10  shadow-lg ">
+        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mt-4 lg:mt-4  bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
           Sustainability at Gourinex Industries Pvt Ltd
         </h2>
         <h3 className="text-lg secondary-font sm:text-xl secondary-font md:text-2xl text-center secondary-font text-gray-700 font-medium mb-4">
@@ -220,7 +220,7 @@ const SustainabilityPage = () => {
                 alt={section.title}
               />
               <div className="w-full md:w-3/5">
-                <h2 className="text-2xl secondary-font sm:text-3xl md:text-4xl font-semibold text-green-900">
+                <h2 className="text-2xl  secondary-font sm:text-3xl md:text-4xl font-semibold text-[#199b9d] ">
                   {section.title}
                 </h2>
                 <p className="text-gray-500 text-base sm:text-lg secondary-font mt-1 italic">

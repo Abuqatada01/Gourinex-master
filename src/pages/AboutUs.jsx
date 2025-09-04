@@ -18,6 +18,9 @@ import {
   textVariant,
   zoomIn,
 } from "../Reactbits/motion";
+import CountUp from "../components/CountUp";
+import useInViewOnce from "../components/useInViewOnce";
+import StatsSection from "../components/StatsSection";
 const FadeInWhenVisible = ({ children, delay = 0 }) => {
   const ref = useRef(null);
   const inView = useInView(ref, { once: true });
@@ -158,7 +161,7 @@ const AboutUs = () => {
     <section className="font-birdman w-full bg-white text-black">
       {/* Top Banner */}
       <FadeInWhenVisible>
-        <section className="relative h-[90vh] overflow-hidden">
+        <section className="relative h-[70vh] overflow-hidden">
           <img
             src="https://cdn.britannica.com/14/190914-050-305BD63E/Dow-Chemical-plant-South-Charleston-West-Virginia.jpg"
             alt="Sustainability banner"
@@ -170,7 +173,7 @@ const AboutUs = () => {
               variants={fadeIn("up", "tween", 0.1, 0.4)}
               initial="hidden"
               animate="show"
-              className="text-3xl bg-[#1381c4] lg:-left-3 text-white p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+              className="text-3xl bg-[#1381c4] px-4 pb-4 pt-5 relative text-center text-white  sm:text-4xl md:text-5xl primary-font uppercase lg:text-5xl font-bold mb- tracking-tight rounded-md"
             >
               About Us
             </motion.h2>
@@ -328,28 +331,28 @@ const AboutUs = () => {
               title: "Deep Technical Expertise",
               desc: "Backed by years of experience and strong industry references in chemistry, scale-up capability, and market-ready formulations.",
               icon: "🧠",
-              bg: "from-blue-200 to-blue-300",
+              bg: "from-blue-100 to-blue-100",
               size: "lg:col-span-2 lg:row-span-1", // bigger block
             },
             {
               title: "Infrastructure",
               desc: "Modern automation systems and labs for uncompromised throughput and quality.",
               icon: "🧰",
-              bg: "from-amber-200 to-amber-300",
+              bg: "from-amber-100 to-amber-100",
               size: "lg:col-span-2 lg:row-span-1", // tall box
             },
             {
               title: "Agile & Customizable",
               desc: "Quickly adapt to diverse market needs — from textile pretreatment agents to agrochemical emulsifiers.",
               icon: "🔄",
-              bg: "from-teal-200 to-teal-300",
+              bg: "from-teal-100 to-teal-100",
               size: "lg:col-span-2 lg:row-span-1",
             },
             {
               title: "Responsible Manufacturing",
               desc: "Eco-friendly processes: CO₂ reduction, effluent recycling, green chemistry, ISO-compliant safety.",
               icon: "🌱",
-              bg: "from-purple-200 to-purple-300",
+              bg: "from-purple-100 to-purple-100",
               size: "lg:col-span-3 lg:row-span-1",
             },
 
@@ -357,7 +360,7 @@ const AboutUs = () => {
               title: "Partner-Oriented",
               desc: "We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier — we’re your long-term ally.We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier ",
               icon: "🤝",
-              bg: "from-red-200 to-red-300",
+              bg: "from-red-100 to-red-100",
               size: "lg:col-span-3 lg:row-span-1", // wide box
             },
           ].map((item, index) => (
@@ -374,7 +377,7 @@ const AboutUs = () => {
                   <div className="text-3xl bg-white/20 rounded-lg p-2">
                     {item.icon}
                   </div>
-                  <h4 className="text-lg text-black secondary-font sm:text-xl secondary-fontlg:text-3xl font-bold">
+                  <h4 className="text-lg text-black secondary-font sm:text-xl lg:text-2xl font-bold">
                     {item.title}
                   </h4>
                 </div>
@@ -390,26 +393,7 @@ const AboutUs = () => {
       </motion.div>
 
       {/* Number Counters */}
-      <div className=" text-black w-full lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 ">
-        <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
-          The Numbers Reflect Our Purpose
-        </h3>
-        <div className="  grid gap-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-8">
-          {stats.map((stat, i) => (
-            <div
-              key={i}
-              className="bg-white shadow-lg rounded-2xl p-6 flex flex-col items-center text-center hover:shadow-xl transition duration-300"
-            >
-              <h4 className="text-3xl lg:text-5xl primary-font uppercase font-bold mb-2 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
-                {stat.count}
-              </h4>
-              <p className="text-sm text-left md:text-base text-gray-700 leading-relaxed">
-                {stat.content}
-              </p>
-            </div>
-          ))}
-        </div>
-      </div>
+      <StatsSection stats={stats} />
     </section>
   );
 };

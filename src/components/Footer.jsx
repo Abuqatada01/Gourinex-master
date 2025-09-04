@@ -74,19 +74,19 @@ const Footer = () => {
             <h4 className="text-xl font-semibold text-[#1381c4]">
               Quick Links
             </h4>
-            <ul className="space-y-2 text-sm mt-1 text-white">
+            <ul className="space-y-2 text-sm mt-1 mr-2 ml-1 text-white">
               <li>
-                <Link to="/" className="hover:text-white">
+                <Link to="/" className="hover:text-white  text-center">
                   Home
                 </Link>
               </li>
               <li>
-                <Link to="/about-us" className="hover:text-white">
+                <Link to="/about-us" className="hover:text-white text-center">
                   About Us
                 </Link>
               </li>
               <li>
-                <Link to="/industry" className="hover:text-white">
+                <Link to="/industry" className="hover:text-white text-center">
                   Industries
                 </Link>
               </li>
@@ -111,7 +111,7 @@ const Footer = () => {
           {/* Legal + Socials */}
           <div>
             <h4 className="text-xl font-semibold text-[#1381c4]">Legal</h4>
-            <ul className="space-y-2 mt-1 text-sm text-white">
+            <ul className="space-y-2 mt-1 text-sm ml-1 text-white">
               <li>
                 <a href="#" className="hover:text-white">
                   Privacy Policy
@@ -125,7 +125,7 @@ const Footer = () => {
             </ul>
             <div className="mt-6">
               <h4 className="font-semibold mb-2 text-[#1381c4]">Follow Us</h4>
-              <div className="flex space-x-4">
+              <div className="flex space-x-4 ml-1">
                 <a href="#" className="hover:text-blue-500">
                   <Facebook size={20} />
                 </a>

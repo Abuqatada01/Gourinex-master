@@ -60,7 +60,7 @@ const Modal = ({ show, onClose, data }) => {
             </div>
             <button
               onClick={handleDownload}
-              className="w-full flex items-center justify-center gap-2 bg-green-700 text-white py-3 rounded-lg hover:bg-green-800 transition-colors font-medium shadow-md"
+              className="w-full flex items-center justify-center gap-2 bg-[#199b9d] text-white py-3 rounded-lg hover:bg-green-800 transition-colors font-medium shadow-md"
             >
               <Download size={18} /> Download TDS
             </button>
@@ -105,20 +105,20 @@ const IndustryDetail = () => {
 
   return (
     <div className="primary-bg w-full min-h-screen font-sans">
-      {/* Hero Section */}
+      {/* Hero Section  */}
       <section className="relative h-[70vh] overflow-hidden">
         <img
-          src="/gourinexbanner.jpg"
+          src={industry.img}
           alt="Industry banner"
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 to-black/40"></div>
-        <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
+        <div className="absolute bottom-4 left-4 lg:bottom-8 md:bottom-8 md:left-8 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl bg-white text-black p-8 sm:text-4xl md:text-5xl primary-font uppercase lg:text-6xl font-bold mb-2 tracking-tight rounded-md"
+            className="text-3xl bg-[#1381c4] px-4 pb-4 pt-5 relative text-center text-white  sm:text-4xl md:text-5xl primary-font uppercase lg:text-5xl font-bold mb- tracking-tight rounded-md"
           >
             {industry.industry}
           </motion.h2>
@@ -141,7 +141,7 @@ const IndustryDetail = () => {
 
       {/* Products */}
       <section className="mx-auto lg:mx-[5rem] 2xl:mx-[6rem] px-4 pb-16">
-        <h2 className="text-4xl font-bold text-center text-white mb-12">
+        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
           Featured Products
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -152,26 +152,29 @@ const IndustryDetail = () => {
               whileHover={{ y: -6 }}
             >
               <div>
-                <div className="inline-block bg-green-700 text-white px-3 py-1 rounded-full text-xs font-semibold mb-4">
-                  {card.category}
-                </div>
-                <h3 className="text-2xl secondary-font font-bold text-white mb-3">
+                <div className="inline-block bg-[#199b9d] text-white px-3 py-1 rounded-full text-xs font-semibold mb-4">
                   {card.name}
-                </h3>
-                <p className="text-sm secondary-font text-gray-800 mb-2">
-                  <strong>Formula:</strong> {card.formula}
+                </div>
+
+                <p className="text-sm -mt-3 secondary-font font-bold text-gray-800 mb-2">
+                  {card.formula}
                 </p>
                 <p className="text-sm secondary-font text-gray-800 mb-4">
                   <strong>Details:</strong> {card.productDetails}
                 </p>
                 {card.benefits && (
                   <ul className="space-y-1 mb-4">
+                    <p className="text-black text-sm secondary-font -mb-[1.5px] font-bold">
+                      {" "}
+                      <strong className="">Benefits:</strong>
+                    </p>
                     {card.benefits.map((b, i) => (
                       <li
                         key={i}
                         className="flex items-center gap-2 text-gray-800 text-sm secondary-font"
                       >
-                        <CheckCircle size={14} className="text-green-500" /> {b}
+                        <CheckCircle size={14} className="text-[#199b9d] " />{" "}
+                        {b}
                       </li>
                     ))}
                   </ul>
@@ -179,7 +182,7 @@ const IndustryDetail = () => {
               </div>
               <button
                 onClick={() => handleShowTDS(card)}
-                className="mt-auto bg-green-700 text-white py-2 rounded-lg hover:bg-green-800 transition-colors font-medium w-full"
+                className="mt-auto bg-[#199b9d] text-white py-2 rounded-lg hover:bg-[#1381c4] transition-colors font-medium w-full"
               >
                 View TDS
               </button>
