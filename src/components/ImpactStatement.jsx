@@ -9,7 +9,7 @@ const ImpactStatement = () => {
           Sustainability Promise
         </h2>
 
-        <p className="text-gray-600 leading-relaxed text-base sm:text-lg secondary-font">
+        <p className="text-gray-600 leading-relaxed text-center text-base sm:text-lg secondary-font">
           We're not just creating chemistry — we're creating impact. Every drop
           we save, every gram of CO₂ we reduce, and every safer product we
           deliver adds to a greener, smarter, and more responsible future .

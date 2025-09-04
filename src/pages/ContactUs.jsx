@@ -264,7 +264,7 @@ const ContactUs = () => {
 
         {/* Contact Form */}
         <div className="bg-white p-8 rounded-xl shadow-md max-w-8xl mx-auto">
-          <h3 className="text-2xl secondary-font font-bold text-center text-green-800 mb-8">
+          <h3 className="text-xl text-center font-bold uppercase secondary-font mb-2 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
             Get In Touch
           </h3>
           <form className="space-y-6" onSubmit={handleSubmit}>
