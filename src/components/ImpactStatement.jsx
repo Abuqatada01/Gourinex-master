@@ -21,7 +21,7 @@ const ImpactStatement = () => {
 
           {/* Quote Style Div */}
 
-          <div className="bg-blue-900/70 lg:w-[90%] flex md:w-[920px] backdrop-blur-[2px] p-10  shadow-md mb-8 border border-blue-400/30 relative">
+          <div className="bg-[#1381c4] lg:w-[90%] flex md:w-[920px] backdrop-blur-[2px] p-10  shadow-md mb-8 border border-blue-400/30 relative">
             <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-blue-400 to-blue-600"></div>
             <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-blue-400 to-blue-600"></div>
 
