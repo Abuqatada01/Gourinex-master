@@ -13,6 +13,7 @@ export default function Index() {
       date: "Thu, 27 Nov, 2025 – Sat, 29 Nov, 2025",
       venue: "Bombay Exhibition Centre, Mumbai, India",
       image: "http://ipcol.com/wp-content/uploads/img-textiles.jpg",
+      icon: "/event1.png",
       description: "Apparel & Fashion | Textiles & Fabrics | Cotton Yarn",
     },
     {
@@ -21,6 +22,7 @@ export default function Index() {
       venue: "Bombay Exhibition Centre, Goregaon (East), Mumbai",
       image:
         "https://agriculturepost.com/wp-content/uploads/2019/11/Agrochemicals-are-safe-fighting-against-diseases-and-climate-changey.jpg",
+      icon: "/event3.png",
       description:
         "Specialty chemicals, agrochemicals, fertilizers, lab chemicals, home & personal care ingredients, paint, coatings & inks, dyes, textile chemicals, flavors, fragrances, and water treatment chemicals.",
     },
@@ -30,6 +32,7 @@ export default function Index() {
       venue: "Halls 2, 3, 4 & 6, Bombay Exhibition Centre, Mumbai",
       image:
         "https://uk.ixl.com/~media/0/i7UTls8BCGf-OeXtAlc3lN6HqE60LVLN0bUtYUx_GJg1hO8fH7d3CWJHTxRL6XaF-PG-wX8sygiv8sA4u5jg80g5iB8A1xy5sgC_ZJqra8kmtLjOYg_OFKtL_vcbNxAF.jpg",
+      icon: "/event2.png",
       description:
         "Agrochemicals Intermediates | Flavours & Fragrances | Home & Personal Care Ingredients | Specialty Chemicals | Textile Chemicals | Water Treatment Chemicals",
     },
@@ -84,7 +87,7 @@ Strategically located near India’s leading textile clusters and agricultural b
       <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12">
         {/* Events Section */}
         <div className="">
-          <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+          <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
             Events
           </h2>
 
@@ -119,16 +122,17 @@ Strategically located near India’s leading textile clusters and agricultural b
               {events.map((event, index) => (
                 <div
                   key={index}
-                  className="flex-1 justify-center h-auto items-start min-w-[85%] sm:min-w-[60%] lg:min-w-[32%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
+                  className="flex-1 justify-center h-[35vh] items-start min-w-[85%] sm:min-w-[60%] lg:min-w-[32%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
                 >
                   <div className="w-full sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-xl overflow-hidden">
                     <img
-                      src={event.image}
+                      src={event.icon}
                       alt={event.title}
-                      className="h-full text-black w-full object-cover"
+                      className="h-auto text-black w-full object-cover"
                     />
                   </div>
                   <div className="flex-1 flex flex-col items-start justify-center">
+                    {/* <img src={event.icon} className="h-[10vh] " /> */}
                     <h3 className="font-semibold text-black text-lg secondary-font lg:text-xl secondary-fontmb-2">
                       {event.title}
                     </h3>
@@ -150,7 +154,7 @@ Strategically located near India’s leading textile clusters and agricultural b
 
         {/* News Section */}
         <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12">
-          <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+          <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
             News
           </h2>
 

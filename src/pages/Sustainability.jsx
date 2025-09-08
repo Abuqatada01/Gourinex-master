@@ -178,7 +178,7 @@ const SustainabilityPage = () => {
 
       {/* Header Intro */}
       <section className="lg:mx-[5rem] mt-2 2xl:mx-[6rem] mx-auto px-4 py-12 bg-white/10 text-left backdrop-blur-md rounded-2xl p-6 md:p-10  shadow-lg ">
-        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mt-4 lg:mt-4  bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mt-4 lg:mt-4  bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
           Sustainability at Gourinex Industries Pvt Ltd
         </h2>
         <h3 className="text-lg secondary-font sm:text-xl secondary-font md:text-2xl text-center secondary-font text-gray-700 font-medium mb-4">

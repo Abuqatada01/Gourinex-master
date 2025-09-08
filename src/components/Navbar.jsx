@@ -84,7 +84,7 @@ const Navbar = () => {
         transition={{ duration: 0.4, ease: "easeInOut" }}
         className="w-full fixed top-0 left-0 z-50 border-b-[0.5px] border-white bg-[#ffffffbe] backdrop-blur-lg "
       >
-        <div className="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
+        <div className="max-w-[1450px] mx-auto px-4 py-2 flex justify-between items-center">
           <Link to="/" className="flex items-center gap-2">
             <img
               src="/logo-01.png" // <-- replace with your logo path

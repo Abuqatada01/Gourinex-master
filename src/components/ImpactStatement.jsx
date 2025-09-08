@@ -5,7 +5,7 @@ const ImpactStatement = () => {
     <div className="relative max-w-8xl mt-4 lg:mt-[2rem] mx-auto p-6  overflow-hidden ">
       {/* Background Image with Overlay */}
       <section className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 bg-white/10 text-left backdrop-blur-md rounded-2xl p-6 md:p-10  shadow-lg ">
-        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center  bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center  bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
           Sustainability Promise
         </h2>
 

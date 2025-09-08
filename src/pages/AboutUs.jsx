@@ -281,7 +281,7 @@ const AboutUs = () => {
       <FadeInWhenVisible>
         <div className="py-12 bg-gradient-to-br from-blue-50 via-teal-50 to-pink-50">
           <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 text-center">
-            <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+            <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
               Core Values
             </h2>
             <div className=" mx-auto text-center ">
@@ -314,7 +314,7 @@ const AboutUs = () => {
         variants={fadeIn("up", "spring", 0.4, 0.8)}
         className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12"
       >
-        <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+        <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d]  bg-clip-text text-transparent">
           Why Choose Gourinex?
         </h3>
 

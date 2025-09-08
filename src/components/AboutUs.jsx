@@ -2,6 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Sparkles, Package, Globe2, Users } from "lucide-react";
 import { Link } from "react-router-dom";
+import StatsWithCountUp from "./CountUpAbout";
 
 const AboutUs = () => {
   const fadeInUp = (delay = 0) => ({
@@ -67,7 +68,7 @@ const AboutUs = () => {
 
       <div className="relative  max-w-[1400px] mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         {/* Left Content */}
-        <motion.div {...fadeInUp(0.1)} className="space-y-6 relative z-10">
+        <motion.div {...fadeInUp(0.1)} className="space-y-4 relative z-10">
           {/* Tag */}
           <div className="flex items-center justify-center w-28 lg:w-[12rem] px-3 py-2 rounded-full uppercase gap-2 border-2 border-[#199b9d] text-black tracking-wide text-lg secondary-font font-semibold bg-white/60 backdrop-blur-sm">
             <Sparkles className="w-5 h-5 text-[#199b9d]" />
@@ -75,8 +76,8 @@ const AboutUs = () => {
           </div>
 
           {/* Heading */}
-          <h2 className="text-4xl md:text-5xl mb-0 primary-font font-bold leading-tight">
-            You’re Not Alone, <br /> We’re Here.
+          <h2 className="text-4xl md:text-5xl mb-[2px] primary-font font-bold ">
+            You’re Not Alone, We’re Here.
           </h2>
 
           {/* Description */}
@@ -107,57 +108,7 @@ const AboutUs = () => {
 
           {/* Stats Section */}
           <div className="mt-10 grid grid-cols-1 sm:grid-cols-3 gap-6">
-            {[
-              { icon: Package, value: "50+", label: "Products" },
-              { icon: Globe2, value: "2+", label: "Locations" },
-              { icon: Users, value: "10+", label: "Customers" },
-            ].map((stat, index) => (
-              <motion.div
-                key={index}
-                {...fadeInUp(0.2 + index * 0.2)}
-                className="flex flex-col border-2 border-[#199b9d] items-center justify-center bg-white p-6 rounded-2xl shadow-lg hover:shadow-xl transition group relative overflow-hidden"
-              >
-                {/* geometric accent behind icon */}
-                <div className="absolute inset-0 opacity-10">
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    className="w-full h-full"
-                  >
-                    <polygon
-                      points="0,100 100,0 200,100"
-                      fill="none"
-                      stroke="url(#gradStroke)"
-                      strokeWidth="1"
-                    />
-                    <defs>
-                      <linearGradient
-                        id="gradStroke"
-                        x1="0%"
-                        y1="0%"
-                        x2="100%"
-                        y2="100%"
-                      >
-                        <stop offset="0%" stopColor="#199b9d" />
-                        <stop offset="100%" stopColor="#1381c4" />
-                      </linearGradient>
-                    </defs>
-                  </svg>
-                </div>
-
-                {/* icon with gradient background */}
-                <div className="w-14 h-14 flex items-center justify-center rounded-full icon-gradient mb-3 group-hover:scale-110 transition-transform relative z-10">
-                  <stat.icon className="w-7 h-7 text-[#199b9d]" />
-                </div>
-
-                {/* value + label */}
-                <h3 className="text-2xl secondary-font font-bold text-gray-900 relative z-10">
-                  {stat.value}
-                </h3>
-                <p className="text-sm secondary-font text-gray-600 relative z-10">
-                  {stat.label}
-                </p>
-              </motion.div>
-            ))}
+            <StatsWithCountUp />
           </div>
         </motion.div>
 

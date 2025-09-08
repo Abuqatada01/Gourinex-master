@@ -100,14 +100,14 @@ const ContactUs = () => {
 
       {/* Main Content */}
       <div className="max-w-7xl mx-auto px-4 py-12">
-        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
           Our Offices
         </h2>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-10 mb-16">
           {/* Address 1 */}
           <div className="bg-white p-6 rounded-xl shadow-md transition-transform duration-300 hover:shadow-lg">
-            <h3 className="text-xl uppercase mb-2 font-bold secondary-font bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+            <h3 className="text-xl uppercase mb-2 font-bold secondary-font bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
               Corporate Office
             </h3>
             <div className="flex items-start mb-4">
@@ -185,7 +185,7 @@ const ContactUs = () => {
 
           {/* Address 2 */}
           <div className="bg-white p-6 rounded-xl shadow-md transition-transform duration-300 hover:shadow-lg">
-            <h3 className="text-xl font-bold uppercase secondary-font mb-2 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+            <h3 className="text-xl font-bold uppercase secondary-font mb-2 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
               Factory Address
             </h3>
             <div className="flex items-start mb-4">
@@ -264,7 +264,7 @@ const ContactUs = () => {
 
         {/* Contact Form */}
         <div className="bg-white p-8 rounded-xl shadow-md max-w-8xl mx-auto">
-          <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+          <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
             Get In Touch
           </h3>
           <form className="space-y-6" onSubmit={handleSubmit}>

@@ -5,7 +5,7 @@ import CountUp from "./CountUp";
 export default function StatsSection({ stats }) {
   return (
     <div className="text-black w-full lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12">
-      <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+      <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
         The Numbers Reflect Our Purpose
       </h3>
 
@@ -31,7 +31,7 @@ function StatCard({ stat, index }) {
       transition={{ duration: 0.5, delay: index * 0.05 }}
       className="bg-white shadow-lg rounded-2xl p-6 flex flex-col items-center text-center hover:shadow-xl transition duration-300"
     >
-      <h4 className="text-3xl lg:text-5xl primary-font uppercase font-bold mb-2 bg-gradient-to-r from-blue-600 via-teal-500 to-purple-600 bg-clip-text text-transparent">
+      <h4 className="text-3xl lg:text-5xl primary-font uppercase font-bold mb-2 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
         <CountUp end={stat.count} start={inView} duration={1500} />
       </h4>
       <p className="text-sm text-left md:text-base text-gray-700 leading-relaxed">

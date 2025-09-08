@@ -58,14 +58,14 @@ const Hero = () => {
       <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-transparent"></div>
 
       {/* Content */}
-      <div className="relative z-10 h-full flex items-center px-4 lg:px-15">
+      <div className="relative z-10 lg:left-[12rem] h-full flex items-center px-4 lg:px-15">
         <motion.div
           key={slides[current].id + "-text"}
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0, y: -30 }}
           transition={{ duration: 0.8 }}
-          className="max-w-2xl space-y-4 text-white"
+          className="max-w-3xl right-2 space-y-4 text-white"
         >
           <h1 className="text-3xl primary-font md:text-5xl primary-font lg:text-6xl capitalize font-bold leading-tight">
             {slides[current].title}
