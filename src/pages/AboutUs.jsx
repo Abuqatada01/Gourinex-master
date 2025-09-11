@@ -105,12 +105,12 @@ const AboutUs = () => {
     {
       title: "🎯 Mission",
       desc: "To deliver next-generation specialty chemical solutions that drive industrial performance, enhance product efficiency, and support sustainable growth through innovation, R&D, and customer-centric excellence.",
-      img: "https://atg-prod-scalar.s3.amazonaws.com/studentpower/media/mission.png",
+      img: "https://static.vecteezy.com/system/resources/previews/010/925/477/non_2x/business-mission-mission-statement-business-goals-and-philosophy-company-vision-core-values-customer-engagement-loyalty-and-satisfaction-flat-design-modern-illustration-vector.jpg",
     },
     {
       title: "👁️ Vision",
       desc: "To be a pioneering force in the global specialty chemical industry — admired for purity, trusted for performance, and chosen for redefining innovation across vital industrial sectors.",
-      img: "http://kecgroup.co.in/wp-content/uploads/2021/02/vision.png",
+      img: "https://i.pinimg.com/736x/c9/8a/31/c98a31068ccfedfd837fa1cc3f310d26.jpg",
     },
   ];
   const stats = [
@@ -165,10 +165,10 @@ const AboutUs = () => {
           <img
             src="https://cdn.britannica.com/14/190914-050-305BD63E/Dow-Chemical-plant-South-Charleston-West-Virginia.jpg"
             alt="Sustainability banner"
-            className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
+            className="absolute inset-0 scale-x-[-1]  mt-4 md:mt-[5rem] w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-black/20"></div>
-          <div className="absolute bottom-4 left-8  md:bottom-8 md:left-8 z-10 max-w-4xl">
+          <div className="absolute bottom-4 left-8 lg:left-35 md:bottom-8 md:left-8 z-10 max-w-4xl">
             <motion.h2
               variants={fadeIn("up", "tween", 0.1, 0.4)}
               initial="hidden"
@@ -252,7 +252,7 @@ const AboutUs = () => {
           {slides.map((slide, i) => (
             <div
               key={i}
-              className="flex flex-col lg:w-[100%] md:flex-row bg-white rounded-2xl shadow-lg overflow-hidden transform transition hover:-translate-y-1 hover:shadow-2xl"
+              className="flex flex-col lg:w-[100%] md:flex-row bg-white rounded-2xl shadow-lg  overflow-hidden transform transition hover:-translate-y-1 hover:shadow-2xl hover:shadow-[#199b9d51] "
             >
               <div className="relative md:w-1/2 h-64 md:h-auto">
                 <img
