@@ -75,7 +75,7 @@ const sustainabilitySections = [
         long: "We are ISO 9001 certified, ensuring globally recognized standards for quality management and customer satisfaction.",
       },
       {
-        title: "🌿 ISO 14001 (Environment)",
+        title: "🌱 ISO 14001 (Environment)",
         short:
           "Committed to sustainable practices and minimizing environmental impact.",
         long: "Our ISO 14001 certification demonstrates our commitment to sustainable practices and minimizing environmental footprint.",
@@ -125,7 +125,7 @@ const ScrollableRow = ({ topics, onCardClick }) => (
         onClick={() => onCardClick(topic)}
         className="bg-[#F5F8F6] text-center rounded-lg border shadow-md border-green-900 p-4 cursor-pointer transition-transform duration-200 hover:shadow-xl hover:scale-[1.02]"
       >
-        <h3 className="text-lg secondary-font font-semibold text-gray-800 mb-2">
+        <h3 className="text-lg lg:text-[25px] secondary-font font-semibold text-gray-800 mb-2">
           {topic.title}
         </h3>
         <p className="text-sm secondary-font text-gray-600 leading-relaxed">
@@ -164,7 +164,7 @@ const SustainabilityPage = () => {
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/20"></div>
-        <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
+        <div className="absolute bottom-4 left-8 lg:left-35 md:bottom-8 md:left-8 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
@@ -210,7 +210,7 @@ const SustainabilityPage = () => {
             <div
               className={`flex flex-col justify-center md:flex-row items-center gap-10 ${
                 index % 2 === 0
-                  ? "md:flex-row text-right md:text-right" // First, third, fifth...
+                  ? "md:flex-row text-left md:text-left" // First, third, fifth...
                   : "md:flex-row-reverse text-left md:text-left" // Second, fourth, sixth...
               }`}
             >
@@ -223,7 +223,7 @@ const SustainabilityPage = () => {
                 <h2 className="text-2xl  secondary-font sm:text-3xl md:text-4xl font-semibold text-[#199b9d] ">
                   {section.title}
                 </h2>
-                <p className="text-gray-500 text-base sm:text-lg secondary-font mt-1 italic">
+                <p className="text-gray-900 font-bold text-base sm:text-lg secondary-font mt-1 italic">
                   {section.TagLine}
                 </p>
                 <p className="text-gray-600 text-sm sm:text-base md:text-lg secondary-font leading-relaxed mt-3">
