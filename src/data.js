@@ -1,1333 +1,945 @@
 const industriesData = [
     {
-        industry: "Textile, Pretreatment & Finishing",
-
-        img: "https://i.pinimg.com/736x/b8/94/72/b894726ab1f34c192b3e279c194e7650.jpg",
-        description:
-            "At Gourinex Industries Pvt. Ltd., we specialize in delivering a comprehensive range of textile auxiliary chemicals designed to enhance performance at every stage of fabric processing. From scouring and bleaching to dyeing and finishing, our advanced formulations help improve fiber preparation, enhance dye uptake, and ensure uniform color development. We support both natural and synthetic fibers—including cotton, polyester, viscose, and blends—while promoting eco-friendly, cost-effective, and sustainable production practices. Our auxiliaries help textile manufacturers achieve brighter shades, softer hand feel, low residue, and batch-to-batch consistency, all while improving process efficiency and reducing environmental impact.",
-        image: "/images/textile-industry.jpg",
+        industry: "Agrochemical Formulation Aids",
+        img: "/industrycard2.jpg",
+        description: "At Gourinex Industries Pvt. Ltd., we specialize in developing high-performance agrochemical formulation aids designed to improve stability, efficiency, and performance of crop protection products. Our product portfolio includes emulsifiers, dispersants, surfactants, stabilizers, buffers, and sequestrants that play a vital role in every stage of pesticide, herbicide, and fungicide formulation. From pre-mixing and wetting of solid actives, to dispersion, emulsification, stabilization, and final pH adjustment, our solutions are engineered to deliver consistency and reliability. These aids help formulators achieve better bioavailability, reduced clumping, long-term suspension stability, and improved compatibility with active ingredients. With a focus on innovation and sustainability, Gourinex ensures that agrochemical manufacturers can meet global quality standards while optimizing their production efficiency.",
+        image: "",
         cards: [
             {
-                category: "Scouring / Dyeing / Sizing",
-                name: "Gourinex CHEL-IR",
-                formula: "Iron Chelation Agent",
-                productDetails:
-                    "Chelating agent that binds and removes traces of iron and heavy metals during textile processing, preventing catalytic damage in bleaching and shade inconsistency.",
-                benefits: [
-                    "Prevents iron stains and yellowing",
-                    "Improves brightness and whiteness",
-                    "Enhances reproducibility of shades",
-                    "Protects fabric strength",
-                ],
+                category: "Anionic/nonionic surfactant blend",
+                name: "Gourilox CV 771",
+                formula: "",
+                productDetails: "An advanced anionic/nonionic surfactant blend that improves the initial wetting and dispersion of solid active ingredients in agrochemical formulations. It ensures smooth incorporation of poorly soluble particles into aqueous systems.",
+                benefits: ["Faster wetting of insoluble actives", "Minimises clumping & agglomeration", "Enhances dispersion in liquid media", "Improves formulation efficiency"],
                 tds: {
-                    fileLink: "/tds/gourinex_chel_ir.pdf",
-                    name: "TDS for Gourinex CHEL-IR",
+                    fileLink: "",
+                    name: "TDS for Gourilox CV 771",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Bleaching & Spinning",
-                name: "Gourinex PSTAB",
-                formula: "Peroxide Stabilizer",
-                productDetails:
-                    "Controls decomposition of hydrogen peroxide in bleaching baths, enabling safe bleaching under controlled conditions.",
-                benefits: [
-                    "Ensures uniform and safe bleaching",
-                    "Prevents fiber degradation",
-                    "Provides higher degree of whiteness",
-                    "Eco-friendly and cost-effective",
-                ],
+                category: "Anionic/nonionic surfactant blend",
+                name: "Gourilox CV 772",
+                formula: "",
+                productDetails: "Specially developed surfactant system for uniform wetting of active ingredients during the pre-dispersion stage. Effective for both pesticide and herbicide formulations requiring quick hydration.",
+                benefits: ["Rapid particle penetration", "Supports even distribution", "Shortens mixing time", "Enhances compatibility with carriers"],
                 tds: {
-                    fileLink: "/tds/gourinex_pstab.pdf",
-                    name: "TDS for Gourinex PSTAB",
+                    fileLink: "",
+                    name: "TDS for Gourilox CV 772",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Mercerising / Finishing / Printing",
-                name: "Gourinex VS",
-                formula: "Buffer Solution / Neutraliser",
-                productDetails:
-                    "Neutralizer that removes residual alkali from fabric after mercerising, bleaching, or dyeing, restoring fabric pH to neutral.",
-                benefits: [
-                    "Maintains fabric softness",
-                    "Prevents uneven dyeing & printing",
-                    "Improves dimensional stability",
-                    "Reduces risk of fabric damage",
-                ],
+                category: "Emulsifier, dispersant in Suspension Concentrate (SC)",
+                name: "Gourilox 551",
+                formula: "",
+                productDetails: "High-efficiency emulsifier and dispersant, ideal for SC formulations. Maintains uniformity of particles by preventing sedimentation and ensuring consistent particle size.",
+                benefits: ["Strong dispersion power", "Prevents settling & sedimentation", "Improves long", "term stability", "Boosts shelf life of SC formulations"],
                 tds: {
-                    fileLink: "/tds/gourinex_vs.pdf",
-                    name: "TDS for Gourinex VS",
+                    fileLink: "",
+                    name: "TDS for Gourilox 551",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Post-Dyeing",
-                name: "Gourinex AJG",
-                formula: "Washing-Off Agent",
-                productDetails:
-                    "Removes unfixed and hydrolyzed dye molecules after dyeing, especially effective with reactive dyes.",
-                benefits: [
-                    "Improves wet fastness",
-                    "Minimizes back-staining",
-                    "Enhances brightness and clarity",
-                    "Reduces water & energy use",
-                ],
+                category: "Emulsifier, dispersant in Suspension Concentrate (SC)",
+                name: "Gourilox 552",
+                formula: "",
+                productDetails: "Advanced dispersant/emulsifier blend designed to provide maximum stability in suspension and oil dispersion (OD) systems. Works across a wide pH range.",
+                benefits: ["Enhances suspension stability", "Maintains uniform particle distribution", "Effective in both aqueous & oil", "based systems", "Increases storage stability"],
                 tds: {
-                    fileLink: "/tds/gourinex_ajg.pdf",
-                    name: "TDS for Gourinex AJG",
+                    fileLink: "",
+                    name: "TDS for Gourilox 552",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Post-Dyeing",
-                name: "Gourinex ORF",
-                formula: "Washing-Off Agent",
-                productDetails:
-                    "Concentrated surfactant blend for removing unfixed dyes after dyeing and printing.",
-                benefits: [
-                    "Produces clearer & brighter shades",
-                    "Ensures reproducibility in bulk dyeing",
-                    "Reduces reworks & re-dyeing",
-                    "Saves time and resources",
-                ],
+                category: "Nonionic surfactant / Non-ionic low foam emulsifier",
+                name: "Kridsol WK",
+                formula: "",
+                productDetails: "Non-ionic, low-foam wetting agent suitable for EC and EW formulations. Provides efficient wetting while preventing excess foaming during processing.",
+                benefits: ["Low foam generation", "Improves spreadability", "Uniform wetting on crop surfaces", "Enhances pesticide efficiency"],
                 tds: {
-                    fileLink: "/tds/gourinex_orf.pdf",
-                    name: "TDS for Gourinex ORF",
+                    fileLink: "",
+                    name: "TDS for Kridsol WK",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Dyeing",
-                name: "Kridsol VAL",
-                formula: "Dyeing Agent",
-                productDetails:
-                    "Auxiliary for promoting better dye penetration and uniform distribution in fibers, effective in reactive & disperse dyeing.",
-                benefits: [
-                    "Ensures level dyeing",
-                    "Improves dye solubility",
-                    "Enhances shade depth",
-                    "Reduces dye migration",
-                ],
+                category: "Oil & Wax removing emulsifier",
+                name: "Kridsol CB Deter",
+                formula: "",
+                productDetails: "A powerful oil/wax removing emulsifier and surface cleaner. Ideal for EC/EW systems and cleaning surfaces before formulation.",
+                benefits: ["Removes oils, waxes, and residues", "Improves emulsification efficiency", "Enhances cleaning of actives", "Increases product consistency"],
                 tds: {
-                    fileLink: "/tds/kridsol_val.pdf",
-                    name: "TDS for Kridsol VAL",
+                    fileLink: "",
+                    name: "TDS for Kridsol CB Deter",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Scouring / Bleaching",
-                name: "Kridsol Quest",
-                formula: "Sequestering Agent",
-                productDetails:
-                    "Chelating agent that binds calcium, magnesium, and hardness salts, improving process efficiency in scouring and bleaching.",
-                benefits: [
-                    "Prevents scaling in equipment",
-                    "Enhances peroxide stability",
-                    "Provides brighter, cleaner fabric",
-                    "Reduces chemical wastage",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_quest.pdf",
-                    name: "TDS for Kridsol Quest",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Bleaching",
+                category: "Pperoxide stabilizer cum Chelating Agent",
                 name: "Kridsol PSCA",
-                formula: "Peroxide Stabilizer cum Chelating Agent",
-                productDetails:
-                    "Dual-function product preventing uncontrolled peroxide breakdown while binding heavy metals in bleaching baths.",
-                benefits: [
-                    "Provides higher whiteness index",
-                    "Protects fibers during bleaching",
-                    "Cost-effective 2-in-1 solution",
-                    "Improves safety and reproducibility",
-                ],
+                formula: "",
+                productDetails: "Dual-function chelating agent and peroxide stabiliser. Protects formulations from metal ion contamination and prevents peroxide degradation.",
+                benefits: ["Controls heavy metal ions", "Prevents agglomeration & sedimentation", "Increases formulation stability", "Extends product shelf life"],
                 tds: {
-                    fileLink: "/tds/kridsol_psca.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol PSCA",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Buffering & stabilising agent / Neutraliser",
+                name: "Gourinex VS",
+                formula: "",
+                productDetails: "Buffering and stabilising agent designed for neutralising formulations and extending their storage stability. Ensures compatibility with sensitive actives.",
+                benefits: ["Neutralises pH variations", "Increases product stability", "Protects pH", "sensitive actives", "Reduces microbial contamination"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourinex VS",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Peroxide stabilizer with pH buffering properties",
+                name: "Gourinex PSTAB",
+                formula: "",
+                productDetails: "Specialised peroxide stabiliser with pH buffering properties. Enhances compatibility and ensures optimum pH for maximum shelf life.",
+                benefits: ["Maintains ideal pH range", "Protects active ingredients from degradation", "Improves performance consistency", "Extends formulation life"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourinex PSTAB",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Sequestering agent",
+                name: "Kridsol Quest",
+                formula: "",
+                productDetails: "A high-performance sequestering agent to control heavy metal ion contamination in agrochemical formulations. Prevents precipitation and degradation of actives.",
+                benefits: ["Prevents unwanted precipitation", "Enhances clarity & stability", "Protects active efficacy", "Improves long", "term shelf life"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol Quest",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
             },
         ],
     },
     {
         industry: "Detergent & Cleaning Chemicals",
         img: "/industrycard1.jpg",
-        description:
-            "Our detergent and cleaning auxiliaries are designed to provide high-efficiency wetting, emulsification, and detergency across textile, industrial, and household applications. These solutions enable fast penetration, effective impurity removal, and residue-free cleaning, supporting both premium and cost-effective formulations.",
-        image: "/images/detergent-cleaning.jpg",
+        description: "At Gourinex Industries Pvt. Ltd., we provide advanced detergent and cleaning auxiliaries designed to optimize textile wet processing. From wetting, desizing, scouring, and bleaching to finishing applications, our formulations deliver deeper penetration, effective impurity removal, and consistent results across cotton, polyester, viscose, blends, and specialty fabrics.\n\nOur range ensures:\n\nSuperior cleaning performance for natural and synthetic fibers\n\nLow foam and eco-friendly formulations suitable for both exhaust and continuous processing\n\nCompatibility with high-alkaline liquors and jet applications\n\nCost-efficient processes with reduced chemical consumption",
+        image: "",
         cards: [
             {
-                category: "Desizing",
+                category: "Wetting auxiliary / Desizing agent",
                 name: "Kridsol Wet 235",
-                formula: "Wetting auxiliary",
-                productDetails:
-                    "A versatile wetting auxiliary designed for desizing and initial cleaning processes, ensuring rapid penetration of water and chemicals into fabric or surfaces.",
-                benefits: [
-                    "Fast wetting action",
-                    "Improves desizing efficiency",
-                    "Supports consistent cleaning",
-                    "Compatible with multiple formulations",
-                ],
+                formula: "",
+                productDetails: "Kridsol\u00ae Wet is a high-performance wetting auxiliary developed for desizing and scouring processes. Retains stability in strong alkaline liquors and supports polyester weight-reduction treatments.",
+                benefits: ["Fast and uniform fabric wetting", "Performs well in alkaline scouring baths", "Enhances desizing efficiency", "Reduces processing time"],
                 tds: {
-                    fileLink: "/tds/kridsol_wet_235.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol Wet 235",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Desizing",
+                category: "Wetting auxiliary / Desizing agent",
                 name: "Kridsol Wet 236",
-                formula: "Wetting auxiliary",
-                productDetails:
-                    "High-performance wetting agent designed to accelerate desizing, providing uniform results and ensuring complete fabric preparation for downstream processes.",
-                benefits: [
-                    "Excellent wetting performance",
-                    "Speeds up desizing operation",
-                    "Ensures uniform penetration",
-                    "Improves reproducibility",
-                ],
+                formula: "",
+                productDetails: "Noniconic versatile wetting and detergent agent designed for scouring and desizing. Provides excellent penetration and stability across wide pH and temperature ranges.",
+                benefits: ["Rapid wetting action", "Improves absorbency of fabrics", "Compatible with cotton, polyester, and blends", "Ensures cleaner substrate for dyeing"],
                 tds: {
-                    fileLink: "/tds/kridsol_wet_236.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol Wet 236",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Scouring",
+                category: "Wetting-detergency (Scouring)",
                 name: "Kridsol HP Premium",
-                formula: "Wetting-detergency",
-                productDetails:
-                    "Premium wetting and detergency agent specially designed for scouring applications. Removes oils, waxes, and impurities while maintaining fiber integrity.",
-                benefits: [
-                    "Superior detergency power",
-                    "Removes natural and synthetic impurities",
-                    "Improves absorbency",
-                    "Provides clean and uniform fabric",
-                ],
+                formula: "",
+                productDetails: "A premium wetting\u2013detergency auxiliary formulated for exhaust processes. Especially effective on knits and yarns, offering superior removal of oils, waxes, and impurities.",
+                benefits: ["Excellent detergent power", "Improves hydrophilicity of fibers", "Reduces uneven dyeing", "Enhances fabric whiteness"],
                 tds: {
-                    fileLink: "/tds/kridsol_hp_premium.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol HP Premium",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Scouring & Dyeing",
+                category: "Non-Ionic Low foam wetting agent (Scouring & Dyeing)",
                 name: "Kridsol WK",
-                formula: "Non-Ionic Low Foam Wetting Agent",
-                productDetails:
-                    "Low-foam, non-ionic wetting agent designed for scouring and dyeing operations. Provides excellent penetration without excessive foaming.",
-                benefits: [
-                    "Low-foam wetting action",
-                    "Ideal for continuous processes",
-                    "Enhances dye uniformity",
-                    "Eco-friendly formulation",
-                ],
+                formula: "",
+                productDetails: "Non-ionic, low-foaming wetting agent for scouring and dyeing. Works efficiently in jet dyeing machines and continuous processes.",
+                benefits: ["Low", "foam profile for jet applications", "High electrolyte and alkali stability", "Ensures level dyeing", "Energy", "efficient"],
                 tds: {
-                    fileLink: "/tds/kridsol_wk.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol WK",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Finishing",
+                category: "Wetting agent cum detergent (Finishing)",
                 name: "Kridsol HP Power",
-                formula: "Wetting agent cum detergent",
-                productDetails:
-                    "Heavy-duty wetting and detergent system designed for finishing processes. Removes residual oils and impurities while ensuring smooth fabric finish.",
-                benefits: [
-                    "Powerful wetting and detergency",
-                    "Removes oils and contaminants",
-                    "Enhances final fabric quality",
-                    "Cost-effective cleaning solution",
-                ],
+                formula: "",
+                productDetails: "Eco-friendly wetting agent + detergent with excellent penetrating power. Specifically designed for scour-bleaching of cotton knits, yarns, and blends, reducing alkali usage.",
+                benefits: ["Dual action: wetting + cleaning", "Penetrates deep into fabric structure", "Reduces alkali consumption", "Improves process sustainability"],
                 tds: {
-                    fileLink: "/tds/kridsol_hp_power.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol HP Power",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Finishing",
+                category: "Powerful wetting agent cum detergent, finishing",
                 name: "Kridsol Wet SQ",
-                formula: "Wetting agent cum detergent",
-                productDetails:
-                    "A powerful surfactant system combining wetting and detergent actions for use in finishing operations. Ensures effective cleaning with minimal residues.",
-                benefits: [
-                    "Strong emulsification and wetting",
-                    "Residue-free cleaning",
-                    "Speeds up finishing cycles",
-                    "Enhances fabric softness and brightness",
-                ],
+                formula: "",
+                productDetails: "High-performance wetting\u2013detergent blend with emulsification properties. Delivers strong cleaning power for stubborn impurities and oils.",
+                benefits: ["Removes dirt, oils, and lubricants", "Enhances process efficiency", "Improves fabric absorbency", "Provides uniform cleaning & dyeing"],
                 tds: {
-                    fileLink: "/tds/kridsol_wet_sq.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol Wet SQ",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Emulsifier",
+                category: "Oil / wax removing Emulsifier",
                 name: "Kridsol CB Deter",
-                formula: "Oil / Wax removing Emulsifier",
-                productDetails:
-                    "Specially formulated emulsifier designed to remove oils, waxes, and hydrophobic impurities from fabrics, surfaces, or industrial equipment.",
-                benefits: [
-                    "Effective oil and wax removal",
-                    "Provides cleaner, brighter substrates",
-                    "Enhances scouring efficiency",
-                    "Improves downstream processing",
-                ],
+                formula: "",
+                productDetails: "Specialized oil and wax removing emulsifier developed for continuous bleaching ranges. Ideal for cellulosics and blended fabrics.",
+                benefits: ["Removes waxes, oils & lubricants", "Improves dye penetration and uniformity", "Maintains fabric softness", "Minimizes reprocessing"],
                 tds: {
-                    fileLink: "/tds/kridsol_cb_deter.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol CB Deter",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
         ],
     },
     {
-        industry: "Agrochemical Formulation Aids",
-        img: "/industrycard2.jpg",
-
-        description:
-            "Our agrochemical formulation aids are engineered to improve the stability, solubility, and performance of pesticide, herbicide, and fungicide formulations. From wetting and dispersion to emulsification and stabilization, our solutions ensure effective delivery and long shelf-life of agrochemical products. Designed to support EC, EW, SC, and other modern formulations, these auxiliaries enhance compatibility and efficiency while supporting sustainable agricultural practices.",
-        image: "/images/agrochemical-aids.jpg",
+        industry: "Industrial & Institutional Cleaning ",
+        img: "/industrycard4.jpg",
+        description: "Our Industrial & Institutional Cleaning (I&I) range is engineered to deliver powerful, reliable, and residue-free cleaning solutions across multiple industries. From heavy-duty degreasers to low-foam surfactants, wetting auxiliaries, chelating agents, and emulsifiers, each product is designed to meet the toughest hygiene and maintenance challenges. These solutions provide deep penetration, grease and soil removal, foam control, and formulation stability, ensuring consistent performance in food processing plants, pharmaceutical facilities, healthcare institutions, hospitality, and industrial operations. With a focus on efficiency, safety, and durability, our cleaning additives enhance formulation quality and reduce operational downtime. By combining advanced chemistry with practical applications, we deliver products that help customers maintain clean, safe, and sustainable environments.",
+        image: "",
         cards: [
             {
-                category: "Pre-Mixing / Wetting Phase",
-                name: "Gourilox CV 771",
-                formula: "Anionic/Nonionic Surfactant Blend",
-                productDetails:
-                    "Specialized surfactant blend that wets solid particles and enables dispersion in liquid media, ensuring smooth pre-mixing of agrochemical actives.",
-                benefits: [
-                    "Ensures uniform wetting of powders",
-                    "Prevents lump formation",
-                    "Improves dispersibility of solids",
-                    "Compatible with multiple agrochemical actives",
-                ],
+                category: "Heavy-duty surface cleaner",
+                name: "Kridsol Wet SQ",
+                formula: "",
+                productDetails: "A high-performance wetting agent combined with detergent action. Designed for breaking surface tension, it penetrates stubborn soils, grease, and industrial dirt quickly. Optimized for use in floor cleaning, equipment washing, and institutional hygiene formulations.",
+                benefits: ["Rapid surface penetration", "Residue", "free cleaning", "Effective on stubborn grease & oil"],
                 tds: {
-                    fileLink: "/tds/gourilox_cv_771.pdf",
-                    name: "TDS for Gourilox CV 771",
+                    fileLink: "",
+                    name: "TDS for Kridsol Wet SQ",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Pre-Mixing / Wetting Phase",
-                name: "Gourilox CV 772",
-                formula: "Anionic/Nonionic Surfactant Blend",
-                productDetails:
-                    "A versatile surfactant system that supports wetting, emulsification, and dispersion of agrochemical formulations, enhancing efficiency of the preparation process.",
-                benefits: [
-                    "Excellent wetting and emulsification",
-                    "Improves formulation consistency",
-                    "Supports EC, EW, and SC systems",
-                    "Increases dispersion speed",
-                ],
-                tds: {
-                    fileLink: "/tds/gourilox_cv_772.pdf",
-                    name: "TDS for Gourilox CV 772",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Dispersion Phase",
-                name: "Gourilox 551",
-                formula: "Emulsifier / Dispersant in Suspension Concentrate",
-                productDetails:
-                    "A high-efficiency emulsifier and dispersant that breaks down solid particles and ensures uniform distribution in suspension concentrate formulations.",
-                benefits: [
-                    "Improves particle dispersion",
-                    "Prevents agglomeration",
-                    "Ensures consistent SC formulation",
-                    "Supports high solid loading",
-                ],
-                tds: {
-                    fileLink: "/tds/gourilox_551.pdf",
-                    name: "TDS for Gourilox 551",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Dispersion Phase",
-                name: "Gourilox 552",
-                formula: "Emulsifier / Dispersant in Suspension Concentrate",
-                productDetails:
-                    "Provides excellent dispersibility and stability to suspension concentrate (SC) formulations, enabling high performance across a wide range of agrochemical actives.",
-                benefits: [
-                    "Uniform particle distribution",
-                    "Prevents sedimentation",
-                    "Stable SC formulation",
-                    "Eco-friendly emulsifier blend",
-                ],
-                tds: {
-                    fileLink: "/tds/gourilox_552.pdf",
-                    name: "TDS for Gourilox 552",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Emulsification Phase",
+                category: "Low-foam surfactant",
                 name: "Kridsol WK",
-                formula: "Nonionic Surfactant (Low Foam Wetting Agent)",
-                productDetails:
-                    "A non-ionic, low-foam emulsifier for stable oil-in-water or water-in-oil emulsions in EC and EW formulations.",
-                benefits: [
-                    "Creates stable emulsions",
-                    "Low-foam formulation",
-                    "Enhances bioavailability of actives",
-                    "Supports both EC and EW systems",
-                ],
+                formula: "",
+                productDetails: "A low-foaming surfactant designed for automated systems like CIP (Clean-in-Place) and floor scrubbers. Ensures cleaning efficiency while preventing foam build-up, making it ideal for food, beverage, and pharmaceutical cleaning applications.",
+                benefits: ["Foam control in automated systems", "Improves cleaning efficiency", "Safe for industrial & institutional use"],
                 tds: {
-                    fileLink: "/tds/kridsol_wk.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol WK",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Emulsification Phase",
-                name: "Kridsol CB Deter",
-                formula: "Oil & Wax Removing Emulsifier",
-                productDetails:
-                    "Efficient emulsifier that removes oils and waxy impurities while enhancing agrochemical formulation compatibility.",
-                benefits: [
-                    "Removes waxes and oils",
-                    "Improves formulation purity",
-                    "Enhances stability of blends",
-                    "Supports cleaner preparation process",
-                ],
+                category: "Wetting auxiliary",
+                name: "Kridsol Wet 235",
+                formula: "",
+                productDetails: "A wetting auxiliary that provides fast and uniform penetration on metal, ceramic, and composite surfaces. Ideal for industrial floor cleaners, degreasers, and multi-purpose cleaning formulations requiring superior wetting action.",
+                benefits: ["Enhances spreadability", "Boosts cleaning speed", "Compatible with multi", "surface cleaners"],
                 tds: {
-                    fileLink: "/tds/kridsol_cb_deter.pdf",
+                    fileLink: "",
+                    name: "TDS for Kridsol Wet 235",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Wetting auxiliary",
+                name: "Kridsol Wet 236",
+                formula: "",
+                productDetails: "A specialized wetting auxiliary for deep penetration on difficult-to-clean surfaces. Suitable for industrial kitchens, factory floors, and heavy-duty maintenance cleaners where film-free rinsing is critical.",
+                benefits: ["Film", "free rinsing", "Quick penetration", "Improves detergent action"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol Wet 236",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Heavy-duty degreasing detergent base",
+                name: "Kridsol HP Power",
+                formula: "",
+                productDetails: "A detergent base and wetting agent with strong degreasing capabilities. Formulated for environments where oil, grease, and food residues accumulate, such as commercial kitchens, industrial plants, and workshops.",
+                benefits: ["Removes oil, grease, and soil", "Works on stubborn industrial residues", "Strong cleaning base for formulations"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol HP Power",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "High-performance detergent",
+                name: "Kridsol HP Premium",
+                formula: "",
+                productDetails: "A high-performance detergent with advanced wetting-detergency. Provides superior stain and soil removal, making it ideal for premium I&I cleaning products in institutional and healthcare environments.",
+                benefits: ["Excellent detergency", "Superior for premium cleaning products", "Effective in healthcare & institutional use"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol HP Premium",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Degreaser / surface cleaner",
+                name: "Kridsol CB Deter",
+                formula: "",
+                productDetails: "A versatile degreaser and emulsifier that targets oils, waxes, and greasy residues. Works effectively in multi-surface cleaners, industrial degreasers, and institutional cleaning solutions.",
+                benefits: ["Emulsifies oils & waxes", "Effective surface cleaning", "Suitable for multi", "purpose cleaners"],
+                tds: {
+                    fileLink: "",
                     name: "TDS for Kridsol CB Deter",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Stabilisation Phase",
+                category: "Peroxide-based cleaners",
                 name: "Kridsol PSCA",
-                formula: "Peroxide Stabilizer cum Chelating Agent",
-                productDetails:
-                    "Dual-function stabilizer and chelating agent that ensures long-term stability of agrochemical formulations and prevents sedimentation or agglomeration.",
-                benefits: [
-                    "Prevents agglomeration and sedimentation",
-                    "Stabilizes sensitive actives",
-                    "Provides dual chelation + stabilization",
-                    "Increases formulation shelf-life",
-                ],
+                formula: "",
+                productDetails: "A chelating and stabilizing agent for use in oxygen/peroxide-based cleaning systems. Prevents scale deposits, enhances surfactant action, and ensures consistent cleaning in food, pharma, and industrial environments.",
+                benefits: ["Softens water by removing metal ions", "Prevents scaling & deposits", "Foam control in CIP systems"],
                 tds: {
-                    fileLink: "/tds/kridsol_psca.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol PSCA",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Buffering & pH Adjustment",
-                name: "Gourinex VS",
-                formula: "Buffering & Neutralising Agent",
-                productDetails:
-                    "Versatile buffering and stabilizing agent that adjusts formulation pH and enhances compatibility of actives.",
-                benefits: [
-                    "Ensures stable pH",
-                    "Improves compatibility of blends",
-                    "Enhances formulation safety",
-                    "Supports longer shelf life",
-                ],
-                tds: {
-                    fileLink: "/tds/gourinex_vs.pdf",
-                    name: "TDS for Gourinex VS",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Buffering & pH Adjustment",
-                name: "Gourinex PSTAB",
-                formula: "Peroxide Stabilizer with pH Buffering Properties",
-                productDetails:
-                    "A stabilizer with added pH buffering capacity, designed for final pH adjustment and compatibility tuning of agrochemical formulations.",
-                benefits: [
-                    "Controls peroxide decomposition",
-                    "Provides stable pH",
-                    "Improves compatibility",
-                    "Extends shelf life of formulation",
-                ],
-                tds: {
-                    fileLink: "/tds/gourinex_pstab.pdf",
-                    name: "TDS for Gourinex PSTAB",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Metal Ion Control",
+                category: "Sequestering agent for metal ions",
                 name: "Kridsol Quest",
-                formula: "Sequestering Agent",
-                productDetails:
-                    "Chelating and sequestering agent that controls contamination from calcium, magnesium, and heavy metal ions during formulation.",
-                benefits: [
-                    "Prevents metal ion contamination",
-                    "Enhances formulation stability",
-                    "Improves performance of actives",
-                    "Reduces chemical wastage",
-                ],
+                formula: "",
+                productDetails: "A chelating and sequestering agent designed to bind hardness ions like Ca, Mg, Fe, improving overall cleaning performance. Suitable for detergent formulations, industrial cleaners, and surface treatment solutions.",
+                benefits: ["Prevents mineral deposits", "Enhances detergent efficiency", "Improves product stability"],
                 tds: {
-                    fileLink: "/tds/kridsol_quest.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol Quest",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Nonionic emulsifier for multi-phase systems",
+                name: "Gourilox CV 772",
+                formula: "",
+                productDetails: "A nonionic surfactant & emulsifier blend optimized for multi-phase cleaning systems such as floor cleaners, degreasers, and industrial detergents. Ensures formulation stability, product clarity, and long shelf life.",
+                benefits: ["Stabilizes emulsions", "Maintains clarity & shelf life", "Improves multi", "phase product performance"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourilox CV 772",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+        ],
+    },
+    {
+        industry: "Leather, Paper & Pulp",
+        img: "/industrycard8.jpg",
+        description: "At Gourinex Industries Pvt. Ltd., we provide advanced specialty chemicals and auxiliaries tailored for the leather, paper, and pulp industries. Our innovative range of wetting agents, emulsifiers, dispersants, dyeing/finishing aids, and coating stabilizers is designed to enhance cleaning, penetration, dye uniformity, and coating stability across multiple applications.\n\nWith a focus on process efficiency, product consistency, and superior finish quality, our solutions help leather processors achieve softness, brightness, and durability, while paper and pulp manufacturers benefit from improved coating adhesion, ink retention, and surface treatment performance.\n\nBy integrating eco-friendly formulations and advanced surfactant technologies, Gourinex ensures reliable results in leather degreasing, pulp washing, paper coating, and finishing treatments. Our chemicals are engineered to deliver cleaner raw materials, uniform dye shades, stable emulsions, and enhanced product longevity, making us a trusted partner for sustainable and high-performance processing.",
+        image: "",
+        cards: [
+            {
+                category: "Wetting agent for leather & pulp",
+                name: "Kridsol Wet BS",
+                formula: "",
+                productDetails: "A specialized wetting agent designed to enhance penetration of water and treatment agents into leather hides and paper pulp.",
+                benefits: ["Improves wetting & penetration in hides & pulp", "Enhances efficiency of degreasing & washing", "Ensures uniform treatment during initial processing"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol Wet BS",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Waxy / oily material emulsifier",
+                name: "Kridsol CB Deter",
+                formula: "",
+                productDetails: "A waxy/oily emulsifier ideal for pre-cleaning & degreasing steps in leather processing and pulp recycling.",
+                benefits: ["Removes fats, oils, waxes, lignin & inks", "Prepares raw material for further processing", "Enhances cleanliness & brightness"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol CB Deter",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Dyeing / finishing aid or Paper Coating",
+                name: "Kridsol VAL",
+                formula: "",
+                productDetails: "A dyeing/finishing aid & dispersant that ensures uniform penetration and stability of dyes, coatings, and finishes.",
+                benefits: ["Provides uniform dye shade", "Improves coating adhesion in paper", "Stabilizes functional additives"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol VAL",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Emulsifier / dispersant blend",
+                name: "Gourilox CV 772",
+                formula: "",
+                productDetails: "A nonionic surfactant blend that stabilizes emulsions of oils, resins, and hydrophobic coatings for leather and paper treatments.",
+                benefits: ["Ensures stable emulsions of oils & resins", "Enhances hydrophobic treatment durability", "Improves surface sizing quality"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourilox CV 772",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Paper Coating / Formulation / leather finishing",
+                name: "Gourilox 551",
+                formula: "",
+                productDetails: "A wax/oil-based coating emulsifier designed for dispersing and stabilizing wax emulsions and coating formulations.",
+                benefits: ["Provides smooth coating finish", "Improves stability of wax emulsions", "Enhances surface properties of leather & paper"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourilox 551",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+        ],
+    },
+    {
+        industry: "Oilfield & Lubricant Additives",
+        img: "/industrycard7.jpg",
+        description: "At Gourinex Industries Pvt. Ltd., we deliver a wide range of oilfield and lubricant additives engineered to meet the demanding requirements of the petroleum, drilling, and lubrication industries. Our portfolio includes nonionic surfactants, dispersants, emulsifiers, chelating agents, and stabilizers that ensure efficient drilling operations, improved lubrication performance, and long-term equipment protection.\n\nIn the oilfield sector, our products support drilling fluids, cementing, well stimulation, and enhanced oil recovery (EOR) applications by reducing interfacial tension, improving wetting, stabilizing emulsions, and preventing scale or corrosion.\n\nFor the lubricant industry, our advanced additive systems enable uniform blending of oils, waxes, and performance enhancers such as viscosity modifiers and friction reducers. They provide thermal stability, extended equipment life, and superior lubrication under extreme operating conditions.\n\nWith a strong focus on efficiency, reliability, and sustainability, our oilfield and lubricant additives are designed to optimize system performance, reduce downtime, and meet industry standards across global energy and industrial markets.",
+        image: "",
+        cards: [
+            {
+                category: "Drilling fluids, cementing, stimulation formulations",
+                name: "Kridsol WK",
+                formula: "",
+                productDetails: "A nonionic surfactant that reduces interfacial tension in aqueous/oil systems, improving penetration and wetting efficiency.",
+                benefits: ["Enhances wetting & dispersion in drilling muds", "Reduces interfacial tension", "Improves fluid compatibility in well operations"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol WK",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Oilfield emulsions",
+                name: "Gourilox CV 771",
+                formula: "",
+                productDetails: "A balanced surfactant system designed to stabilize oil/water emulsions and aid in blending friction modifiers & viscosity index improvers.",
+                benefits: ["Creates stable emulsions (O/W & W/O)", "Ensures uniform blending of lubricant additives", "Improves lubricity & stability in oils and greases"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourilox CV 771",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "More hydrophilic version, ideal for invert emulsions",
+                name: "Gourilox CV 772",
+                formula: "",
+                productDetails: "A more hydrophilic surfactant version of CV 771, specifically for invert emulsion stability in drilling and lubricant systems.",
+                benefits: ["Provides stronger stability in invert emulsions", "Enhances oilfield mud performance", "Increases compatibility with hydrophilic systems"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourilox CV 772",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Oil dispersing agent / Waxy / oily material emulsifier",
+                name: "Kridsol CB Deter",
+                formula: "",
+                productDetails: "An oil dispersing agent & emulsifier that helps blend waxy/oily materials uniformly into base oils and lubricants.",
+                benefits: ["Improves dispersion of heavy/waxy additives", "Prevents phase separation in lubricants", "Enhances thermal & oxidative stability"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol CB Deter",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Chelating / sequestering agent",
+                name: "Kridsol Quest",
+                formula: "",
+                productDetails: "A chelating/sequestering agent that binds hardness ions to prevent scaling and provides anti-corrosion protection.",
+                benefits: ["Controls scale & deposits in wells and pipelines", "Protects against corrosion damage", "Ensures longer equipment life & efficiency"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol Quest",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+        ],
+    },
+    {
+        industry: "Paints, Inks & Coatings",
+        img: "/industrycard5.jpg",
+        description: "The Paints, Inks & Coatings industry demands highly efficient additives that ensure smooth dispersion, stable emulsification, and long-term performance stability. Our specialized product range provides surfactants, dispersants, chelating agents, and emulsifiers designed to optimize pigment wetting, milling, and binder compatibility. These additives improve color development, gloss, and coverage, while preventing issues such as settling, flocculation, and viscosity drift. With solutions tailored for solvent-based, aqueous, and hybrid systems, our products ensure uniform texture, better processability, and enhanced durability. By supporting both formulation efficiency and application performance, we help manufacturers produce high-quality coatings, paints, and inks that meet modern industry standards for stability, appearance, and sustainability.",
+        image: "",
+        cards: [
+            {
+                category: "Excellent emulsifier for pigment grinding and dispersion",
+                name: "Kridsol CB Deter",
+                formula: "",
+                productDetails: "High-performance emulsifier and cleaning agent that improves pigment wetting and dispersion in both solvent and water-based systems. Suitable for pigment milling, resin emulsification, and dispersion stability.",
+                benefits: ["Enhances pigment wetting and grinding efficiency", "Prevents pigment flocculation", "Improves dispersion stability", "Ensures better color strength and gloss"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol CB Deter",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Emulsifier & dispersant for aqueous / solvent systems",
+                name: "Gourilox 551",
+                formula: "",
+                productDetails: "Versatile dispersant and emulsifier designed for stable pigment dispersion in solvent-based as well as aqueous systems. Enhances compatibility with resins and additives.",
+                benefits: ["Provides excellent pigment stabilization", "Improves formulation compatibility", "Prevents settling and agglomeration", "Supports solvent and water", "based systems"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourilox 551",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Emulsifier for pigment systems",
+                name: "Gourilox 552",
+                formula: "",
+                productDetails: "A powerful emulsifier and dispersant formulated for pigment dispersion in water-based suspension concentrate (SC) systems, ensuring uniform particle distribution.",
+                benefits: ["Enables stable pigment emulsification", "Enhances milling and grinding efficiency", "Prevents sedimentation in water", "based systems", "Improves overall coating stability"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourilox 552",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Surfactant blend for binder solubilization",
+                name: "Gourilox CV 771",
+                formula: "",
+                productDetails: "An anionic/nonionic surfactant blend for emulsion stabilization and resin/binder solubilization, ensuring uniform texture and performance in coatings.",
+                benefits: ["Improves resin emulsification", "Ensures binder compatibility", "Prevents viscosity drift and separation", "Enhances coating appearance and stability"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourilox CV 771",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Surfactant for fine emulsion texture",
+                name: "Gourilox CV 772",
+                formula: "",
+                productDetails: "High-efficiency surfactant system that supports fine emulsion texture in aqueous and hybrid resin-based paints, ensuring compatibility with multiple additives.",
+                benefits: ["Improves emulsion stability", "Enhances additive compatibility (waxes, defoamers, UV absorbers)", "Provides fine and uniform emulsion texture", "Extends product shelf life"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourilox CV 772",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Chelating agent for pigment stability",
+                name: "Kridsol Quest",
+                formula: "",
+                productDetails: "Specialized chelating agent designed to bind metal ions that destabilize pigment suspensions, ensuring stable dispersion in paints, inks, and coatings.",
+                benefits: ["Improves pigment stability", "Prevents precipitation caused by metal ions", "Extends shelf", "life and consistency", "Enhances product performance"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol Quest",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Stabiliser & ion-controller",
+                name: "Kridsol PSCA",
+                formula: "",
+                productDetails: "Advanced chelating and stabilizing agent that ensures pigment dispersion remains uniform while preventing degradation in peroxide-based and hybrid coating systems.",
+                benefits: ["Provides strong chelation & stabilization", "Improves pigment dispersion", "Controls unwanted ion interference", "Enhances durability & product stability"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol PSCA",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
             },
         ],
     },
     {
         industry: "Personal Care & Cosmetic Bases",
         img: "/industrycard3.jpg",
-        description:
-            "Our personal care and cosmetic base auxiliaries are formulated to deliver mildness, stability, and compatibility for a wide range of skincare, haircare, and body care applications. From solubilization and emulsification to pH stabilization and ion control, our solutions ensure safe, effective, and aesthetically pleasing formulations that meet global cosmetic standards.",
-        image: "/images/personal-care.jpg",
+        description: "At Gourinex Industries Pvt. Ltd., we offer a specialized range of personal care and cosmetic base ingredients designed to meet the evolving needs of skincare, haircare, and body care formulations. Our portfolio includes mild surfactants, safe emulsifiers, stabilizers, and sequestering agents that enable formulators to create products with superior stability, texture, and performance. Each ingredient is carefully engineered to provide skin-friendly, eco-conscious, and formulation-stable solutions for creams, lotions, serums, shampoos, and body washes.\n\nBy integrating nonionic surfactants, anionic/nonionic blends, and stabilizers, we support manufacturers in developing gentle yet effective formulations that meet consumer demand for safety and performance. Whether it is pre-wetting, emulsification, active integration, or long-term stabilization, our solutions ensure consistency, high compatibility, and enhanced shelf life. With a strong focus on quality, innovation, and sustainability, Gourinex empowers cosmetic brands to deliver products that are not only effective but also environmentally responsible.",
+        image: "",
         cards: [
             {
-                category: "Pre-Wetting / Solubilization of Actives",
+                category: "Non-ionic low-foam surfactant for mild solubilization",
                 name: "Kridsol WK",
-                formula: "Nonionic Low-Foam Surfactant",
-                productDetails:
-                    "A gentle, low-foam non-ionic surfactant suitable for pre-wetting, solubilizing oils, emulsifiers, and actives in face and body care formulations.",
-                benefits: [
-                    "Mild, skin-friendly surfactant",
-                    "Low-foam system for aesthetics",
-                    "Enhances solubilization of oils & actives",
-                    "Versatile for personal care bases",
-                ],
+                formula: "",
+                productDetails: "A low-foam nonionic surfactant with mild solubilization properties, suitable for gentle cleansing and dispersing oils and actives before emulsification.",
+                benefits: ["Gentle on skin, ideal for sensitive formulations", "Enhances solubilization of oils and actives", "Reduces foam for smooth texture", "Supports stability in mild cleansers"],
                 tds: {
-                    fileLink: "/tds/kridsol_wk.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol WK",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Perfume / Actives Integration",
+                category: "Safe emulsifier",
                 name: "Gourilox 552",
-                formula: "Safe Emulsifier",
-                productDetails:
-                    "Safe emulsifier for integrating fragrance, vitamins, and actives into personal care formulations. Ensures even distribution without altering stability.",
-                benefits: [
-                    "Even distribution of fragrance/actives",
-                    "Safe & mild emulsifier",
-                    "Enhances stability of formulations",
-                    "Compatible with oils and vitamins",
-                ],
+                formula: "",
+                productDetails: "An oil-phase emulsifier designed to safely integrate sensitive actives, vitamins, and fragrances into formulations.",
+                benefits: ["Stabilizes fragrance and vitamin actives", "Improves sensory feel of formulations", "Compatible with natural oils", "Ensures even distribution of active ingredients"],
                 tds: {
-                    fileLink: "/tds/gourilox_552.pdf",
+                    fileLink: "",
                     name: "TDS for Gourilox 552",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Emulsion Formation (Oil + Water)",
+                category: "Mild surfactant blend for emulsion system",
                 name: "Gourilox CV 771",
-                formula: "Mild Anionic/Nonionic Surfactant Blend",
-                productDetails:
-                    "Emulsifier system for creating stable O/W or W/O emulsions in skincare and cosmetic formulations.",
-                benefits: [
-                    "Forms stable emulsions",
-                    "Mild surfactant blend",
-                    "Suitable for sensitive skin formulations",
-                    "Improves texture and feel",
-                ],
+                formula: "",
+                productDetails: "A mild anionic/nonionic emulsifier blend that supports stable oil-in-water and water-in-oil emulsions in cosmetic systems.",
+                benefits: ["Ensures smooth and stable emulsions", "Safe for skin and scalp formulations", "Enhances spreadability of creams", "Suitable for a wide pH range"],
                 tds: {
-                    fileLink: "/tds/gourilox_cv_771.pdf",
+                    fileLink: "",
                     name: "TDS for Gourilox CV 771",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Emulsion Support",
+                category: "Surfactant for fine emulsion & dispersion texture",
                 name: "Gourilox CV 772",
-                formula: "Surfactant for Fine Emulsion Texture",
-                productDetails:
-                    "An emulsifier and dispersant system designed to enhance texture, stability, and uniformity in personal care emulsions.",
-                benefits: [
-                    "Supports fine emulsion structure",
-                    "Improves sensory feel",
-                    "Enhances texture stability",
-                    "Works with hybrid oil/water systems",
-                ],
+                formula: "",
+                productDetails: "A surfactant blend designed for enhancing texture and stability in creams, serums, and lotions.",
+                benefits: ["Provides fine emulsion texture", "Improves appearance and uniformity", "Compatible with botanical actives", "Enhances shelf", "life of products"],
                 tds: {
-                    fileLink: "/tds/gourilox_cv_772.pdf",
+                    fileLink: "",
                     name: "TDS for Gourilox CV 772",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Stabilisation & pH Balance",
+                category: "Chelating agent & stabilizer for formulation longevity",
                 name: "Kridsol PSCA",
-                formula: "Chelating + Stabilizing Agent",
-                productDetails:
-                    "Provides stability and pH balance to cosmetic formulations, preventing microbial or chemical degradation and extending shelf life.",
-                benefits: [
-                    "Prevents degradation of actives",
-                    "Stabilizes formulation pH",
-                    "Extends shelf-life",
-                    "Acts as chelating + stabilizing system",
-                ],
+                formula: "",
+                productDetails: "A peroxide stabilizer with chelating functionality that extends formulation life by preventing microbial or chemical degradation.",
+                benefits: ["Maintains formulation stability", "Prevents oxidation and discoloration", "Enhances shelf", "life of products", "Works as pH buffer"],
                 tds: {
-                    fileLink: "/tds/kridsol_psca.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol PSCA",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Ion Protection",
+                category: "Sequestering agent",
                 name: "Kridsol Quest",
-                formula: "Sequestering Agent",
-                productDetails:
-                    "Chelating/sequestering agent that removes hardness ions (Ca, Mg) and protects formulations from contamination.",
-                benefits: [
-                    "Improves water quality",
-                    "Prevents ion contamination",
-                    "Stabilizes cosmetic emulsions",
-                    "Ensures consistent product quality",
-                ],
+                formula: "",
+                productDetails: "A sequestering agent that binds and removes metal ions from water-based cosmetic formulations.",
+                benefits: ["Protects sensitive actives from metal ion contamination", "Improves clarity and stability of formulations", "Enhances performance of preservatives", "Reduces risk of product degradation"],
                 tds: {
-                    fileLink: "/tds/kridsol_quest.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol Quest",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
         ],
     },
-
     {
-        industry: "Industrial & Institutional Cleaning ",
-        img: "/industrycard4.jpg",
-        description:
-            "Our I&I cleaning auxiliaries are developed for high-performance cleaning, degreasing, and sanitization across industrial plants, commercial kitchens, hospitals, and institutional setups. With advanced wetting, emulsification, and chelation technologies, our solutions provide superior soil removal, foam control, and residue-free cleaning, ensuring hygiene, safety, and efficiency.",
-        image: "/images/industrial-cleaning.jpg",
+        industry: "Textile, Pretreatment & Finishing",
+        img: "https://i.pinimg.com/736x/b8/94/72/b894726ab1f34c192b3e279c194e7650.jpg",
+        description: "At Gourinex Industries Pvt. Ltd., we specialize in delivering a comprehensive range of textile auxiliary chemicals designed to enhance performance at every stage of fabric processing. From scouring and bleaching to dyeing and finishing, our advanced formulations help improve fiber preparation, enhance dye uptake, and ensure uniform color development. We support both natural and synthetic fibers\u2014including cotton, polyester, viscose, and blends\u2014while promoting eco-friendly, cost-effective, and sustainable production practices.\n\nOur auxiliaries help textile manufacturers achieve brighter shades, softer hand feel, low residue, and batch-to-batch consistency, all while improving process efficiency and reducing environmental impact. Whether you\u2019re looking for pre-treatment agents, washing-off solutions, or finishing additives, Gourinex ensures performance with precision.\n\nAs one of the emerging textile chemical manufacturers in India, we\u2019re committed to delivering quality, compliance, and technical excellence\u2014making us a trusted partner for mills, dye houses, and textile processors nationwide.",
+        image: "",
         cards: [
             {
-                category: "Surface Wetting & Penetration",
-                name: "Kridsol Wet SQ",
-                formula: "Powerful Wetting Agent cum Detergent",
-                productDetails:
-                    "Heavy-duty cleaner with strong wetting and detergent properties, ensuring quick penetration and effective cleaning of grease, dirt, and soil.",
-                benefits: [
-                    "Breaks surface tension rapidly",
-                    "Ensures quick soil penetration",
-                    "Residue-free cleaning",
-                    "Suitable for industrial surfaces",
-                ],
+                category: "Iron chelation Agent (Scouring, Dyeingb & Sizzing)",
+                name: "Gourinex CHEL-IR",
+                formula: "",
+                productDetails: "A high-efficiency chelating agent designed to bind and remove traces of iron and other heavy metal ions during textile processing. It prevents catalytic damage during peroxide bleaching and maintains shade consistency in dyeing.",
+                benefits: ["Prevents iron stains and yellowing", "Improves brightness and whiteness", "Enhances reproducibility of shades", "Protects fabric strength during processing"],
                 tds: {
-                    fileLink: "/tds/kridsol_wet_sq.pdf",
-                    name: "TDS for Kridsol Wet SQ",
+                    fileLink: "",
+                    name: "TDS for Gourinex CHEL-IR",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Foaming Control / CIP",
-                name: "Kridsol WK",
-                formula: "Low-Foam Nonionic Surfactant",
-                productDetails:
-                    "Low-foam surfactant ideal for use in CIP systems, floor scrubbers, and automated industrial cleaning processes.",
-                benefits: [
-                    "Low-foam action",
-                    "Ideal for automated cleaning",
-                    "Maintains high cleaning efficiency",
-                    "Compatible with alkaline/acidic systems",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_wk.pdf",
-                    name: "TDS for Kridsol WK",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Initial Penetration",
-                name: "Kridsol Wet 235",
-                formula: "Wetting Auxiliary",
-                productDetails:
-                    "A wetting auxiliary designed for quick penetration on hard industrial surfaces, preparing them for effective cleaning.",
-                benefits: [
-                    "Accelerates wetting of hard surfaces",
-                    "Improves detergent action",
-                    "Supports multi-surface applications",
-                    "Speeds up cleaning cycles",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_wet_235.pdf",
-                    name: "TDS for Kridsol Wet 235",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Initial Penetration",
-                name: "Kridsol Wet 236",
-                formula: "Wetting Auxiliary",
-                productDetails:
-                    "A high-efficiency wetting agent for penetration and cleaning of hard surfaces in industrial and institutional environments.",
-                benefits: [
-                    "Rapid surface wetting",
-                    "Enhances detergent cleaning",
-                    "Reduces cleaning time",
-                    "Residue-free action",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_wet_236.pdf",
-                    name: "TDS for Kridsol Wet 236",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Heavy-Duty Degreasing",
-                name: "Kridsol HP Power",
-                formula: "Wetting Agent cum Detergent",
-                productDetails:
-                    "A strong detergent base with wetting and degreasing properties for removal of stubborn grease, oil, and soil in kitchens, factories, and industrial floors.",
-                benefits: [
-                    "Powerful degreasing action",
-                    "Lifts oil, grease & stubborn dirt",
-                    "Ensures deep surface cleaning",
-                    "Compatible with multiple surfaces",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_hp_power.pdf",
-                    name: "TDS for Kridsol HP Power",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Premium Detergency",
-                name: "Kridsol HP Premium",
-                formula: "High-Performance Detergent",
-                productDetails:
-                    "Premium wetting and detergent system for industrial cleaning with excellent soil removal efficiency and high cleaning power.",
-                benefits: [
-                    "Superior detergent strength",
-                    "Removes stubborn dirt & stains",
-                    "Ideal for premium cleaning formulations",
-                    "Supports efficient cleaning cycles",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_hp_premium.pdf",
-                    name: "TDS for Kridsol HP Premium",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Surface Cleaning / Degreasing",
-                name: "Kridsol CB Deter",
-                formula: "Degreaser / Emulsifier",
-                productDetails:
-                    "A powerful emulsifier for oils, waxes, and greasy residues, ensuring clean and oil-free industrial surfaces.",
-                benefits: [
-                    "Emulsifies oils & waxes",
-                    "Removes stubborn greasy residues",
-                    "Effective on multiple surfaces",
-                    "Improves cleaning formulations",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_cb_deter.pdf",
-                    name: "TDS for Kridsol CB Deter",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Water Softening / Chelation",
-                name: "Kridsol PSCA",
-                formula: "Chelating + Stabilizing Agent",
-                productDetails:
-                    "Chelating agent for hardness ions in cleaning formulations, ensuring improved surfactant performance and deposit prevention in CIP systems.",
-                benefits: [
-                    "Removes Ca, Mg, Fe ions",
-                    "Prevents scaling and deposits",
-                    "Improves detergent efficiency",
-                    "Supports peroxide stability",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_psca.pdf",
-                    name: "TDS for Kridsol PSCA",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Chelation / Softening",
-                name: "Kridsol Quest",
-                formula: "Sequestering Agent",
-                productDetails:
-                    "Chelating agent designed for removal of hardness ions, ensuring long-term efficiency of detergents and cleaning solutions.",
-                benefits: [
-                    "Prevents metal ion contamination",
-                    "Ensures consistent cleaning quality",
-                    "Improves cleaning solution stability",
-                    "Reduces rework in cleaning processes",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_quest.pdf",
-                    name: "TDS for Kridsol Quest",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Formulation Stability",
-                name: "Gourilox CV 772",
-                formula: "Nonionic Surfactant/Emulsifier Blend",
-                productDetails:
-                    "An emulsifier blend designed for maintaining clarity, stability, and performance consistency in floor cleaners, degreasers, and industrial formulations.",
-                benefits: [
-                    "Improves product stability",
-                    "Prevents separation in formulations",
-                    "Enhances performance consistency",
-                    "Supports multi-phase cleaning systems",
-                ],
-                tds: {
-                    fileLink: "/tds/gourilox_cv_772.pdf",
-                    name: "TDS for Gourilox CV 772",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-        ],
-    }
-    ,
-    {
-        industry: "Paints, Inks & Coatings",
-        img: "/industrycard5.jpg",
-        description:
-            "Our auxiliaries for paints, inks, and coatings are designed to enhance dispersion, emulsification, and stability of pigment and resin systems. These solutions improve grind efficiency, prevent settling, and ensure consistent viscosity, providing durability, brightness, and superior finish across water-based, solvent-based, and hybrid systems.",
-        image: "/images/paints-inks-coatings.jpg",
-        cards: [
-            {
-                category: "Surface Wetting & Pigment Grinding",
-                name: "Kridsol CB Deter",
-                formula: "Surface Cleaner / Emulsifier",
-                productDetails:
-                    "An excellent emulsifier used in pigment grinding and dispersion processes, ensuring effective wetting and smaller particle size during milling.",
-                benefits: [
-                    "Reduces surface tension",
-                    "Enhances pigment dispersion",
-                    "Improves milling efficiency",
-                    "Supports brighter color development",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_cb_deter.pdf",
-                    name: "TDS for Kridsol CB Deter",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Dispersant / Emulsifier",
-                name: "Gourilox 551",
-                formula: "Dispersant in Solvent-Based / Aqueous Systems",
-                productDetails:
-                    "An efficient emulsifier and dispersant for solvent-based and aqueous systems, supporting uniform pigment distribution.",
-                benefits: [
-                    "Prevents pigment agglomeration",
-                    "Improves stability of solvent systems",
-                    "Supports hybrid formulations",
-                    "Provides brighter and consistent finish",
-                ],
-                tds: {
-                    fileLink: "/tds/gourilox_551.pdf",
-                    name: "TDS for Gourilox 551",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Dispersant / Emulsifier",
-                name: "Gourilox 552",
-                formula: "Emulsifier for Pigment Systems",
-                productDetails:
-                    "A dispersing agent designed for water-based suspension concentrate systems (SC) to stabilize pigments and fillers.",
-                benefits: [
-                    "Provides uniform pigment dispersion",
-                    "Improves stability of SC formulations",
-                    "Prevents settling of pigments",
-                    "Enhances viscosity control",
-                ],
-                tds: {
-                    fileLink: "/tds/gourilox_552.pdf",
-                    name: "TDS for Gourilox 552",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Resin Emulsification / Binder Solubilization",
-                name: "Gourilox CV 771",
-                formula: "Mild Anionic/Nonionic Surfactant Blend",
-                productDetails:
-                    "A surfactant blend that ensures homogeneous dispersion of resins in solvent or water-based systems, preventing phase separation or viscosity drift.",
-                benefits: [
-                    "Stabilizes resin emulsions",
-                    "Prevents separation in formulations",
-                    "Ensures consistent binder solubilization",
-                    "Supports hybrid resin systems",
-                ],
-                tds: {
-                    fileLink: "/tds/gourilox_cv_771.pdf",
-                    name: "TDS for Gourilox CV 771",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Emulsion & Dispersion Support",
-                name: "Gourilox CV 772",
-                formula: "Surfactant for Fine Emulsion Texture",
-                productDetails:
-                    "A versatile surfactant system for aqueous or hybrid resin formulations, supporting fine emulsification and dispersion.",
-                benefits: [
-                    "Supports stable hybrid emulsions",
-                    "Improves resin compatibility",
-                    "Prevents additive separation",
-                    "Ensures consistency in coatings",
-                ],
-                tds: {
-                    fileLink: "/tds/gourilox_cv_772.pdf",
-                    name: "TDS for Gourilox CV 772",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Anti-Settling / Pigment Stability",
-                name: "Kridsol Quest",
-                formula: "Chelating Agent",
-                productDetails:
-                    "Chelating agent used to stabilize pigments, prevent settling, and maintain consistent viscosity of paint and ink formulations.",
-                benefits: [
-                    "Prevents pigment settling",
-                    "Stabilizes dispersion viscosity",
-                    "Improves shelf-life",
-                    "Ensures uniform color tone",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_quest.pdf",
-                    name: "TDS for Kridsol Quest",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Stabiliser / Ion Controller",
-                name: "Kridsol PSCA",
-                formula: "Chelating + Stabilizing Agent",
-                productDetails:
-                    "A dual-function chelating and stabilizing agent designed to control metal ions and improve stability in peroxide-containing coating formulations.",
-                benefits: [
-                    "Chelates hardness ions",
-                    "Prevents resin destabilization",
-                    "Supports peroxide systems",
-                    "Improves overall formulation safety",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_psca.pdf",
-                    name: "TDS for Kridsol PSCA",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-        ],
-    }
-    ,
-    {
-        industry: "Water Treatment",
-        img: "/industrycard6.jpg",
-        description:
-            "Our water treatment auxiliaries are engineered to provide reliable solutions for scaling control, chelation, pH adjustment, and disinfection support. These products improve water quality, enhance system efficiency, and extend equipment life in industrial, municipal, and institutional water treatment applications.",
-        image: "/images/water-treatment.jpg",
-        cards: [
-            {
-                category: "Pre-Treatment / Raw Water Conditioning",
-                name: "Kridsol Quest",
-                formula: "Chelating / Sequestering Agent",
-                productDetails:
-                    "A versatile chelating and sequestering agent for hardness ions (Ca, Mg) and heavy metals, used for anti-scalant treatment in raw water systems.",
-                benefits: [
-                    "Reduces water hardness",
-                    "Prevents scale deposition",
-                    "Improves RO & boiler efficiency",
-                    "Supports long-term equipment life",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_quest.pdf",
-                    name: "TDS for Kridsol Quest",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Buffering / pH Adjustment",
-                name: "Gourinex VS",
-                formula: "Buffer Agent / Neutraliser",
-                productDetails:
-                    "A buffering and neutralizing agent designed for wastewater and effluent treatment applications, ensuring stable pH and improved process efficiency.",
-                benefits: [
-                    "Maintains pH stability",
-                    "Improves treatment efficiency",
-                    "Prevents process fluctuations",
-                    "Eco-friendly buffering system",
-                ],
-                tds: {
-                    fileLink: "/tds/gourinex_vs.pdf",
-                    name: "TDS for Gourinex VS",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Filtration / RO / Membrane Cleaning",
-                name: "Kridsol PSCA",
-                formula: "Peroxide Stabilizer + Chelant",
-                productDetails:
-                    "A dual-function agent combining peroxide stabilization with mild chelation, supporting RO membrane cleaning and filtration systems.",
-                benefits: [
-                    "Prevents scaling in RO membranes",
-                    "Stabilizes peroxide during cleaning",
-                    "Improves filtration efficiency",
-                    "Supports long-term system reliability",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_psca.pdf",
-                    name: "TDS for Kridsol PSCA",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Disinfection / Oxidation",
+                category: "Peroxide stabilizer (Bleaching & Spinning)",
                 name: "Gourinex PSTAB",
-                formula: "Peroxide Stabilizer",
-                productDetails:
-                    "A stabilizer for peroxide-based disinfection systems (chlorination, UV, ozone), ensuring safe and effective microbial control.",
-                benefits: [
-                    "Improves peroxide stability",
-                    "Enhances microbial disinfection",
-                    "Prevents uncontrolled peroxide breakdown",
-                    "Supports safe effluent treatment",
-                ],
+                formula: "",
+                productDetails: "A specially formulated stabilizer that controls the decomposition of hydrogen peroxide in bleaching baths. It allows safe bleaching under controlled pH and temperature conditions, extending bath stability.",
+                benefits: ["Ensures uniform and safe bleaching", "Prevents fiber degradation", "Provides higher degree of whiteness", "Eco", "friendly and cost", "effective"],
                 tds: {
-                    fileLink: "/tds/gourinex_pstab.pdf",
+                    fileLink: "",
                     name: "TDS for Gourinex PSTAB",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
-        ],
-    }
-    ,
-    {
-        industry: "Oilfield & Lubricant Additives",
-        img: "/industrycard7.jpg",
-        description:
-            "Our oilfield and lubricant additives are formulated to enhance drilling fluid performance, improve lubricity, stabilize emulsions, and control scaling in oilfield operations. They support drilling, cementing, stimulation, and lubrication processes with superior efficiency, thermal stability, and corrosion protection.",
-        image: "/images/oilfield-lubricant.jpg",
-        cards: [
             {
-                category: "Surfactant Wetting & Tension Reduction",
-                name: "Kridsol WK",
-                formula: "Nonionic Surfactant",
-                productDetails:
-                    "A low-foam nonionic surfactant designed to reduce interfacial tension in aqueous and oil systems. Improves wetting in drilling muds, cementing fluids, and well stimulation formulations.",
-                benefits: [
-                    "Reduces interfacial tension",
-                    "Improves drilling fluid performance",
-                    "Enhances wetting of surfaces",
-                    "Stable under high pressure & temperature",
-                ],
+                category: "Buffer Solution / Neutraliser (Mercerising, Finishing, Printing)",
+                name: "Gourinex VS",
+                formula: "",
+                productDetails: "A balanced acid buffer and  core alkali neutraliser  that removes residual alkali from fabric after mercerising, bleaching, or dyeing. It restores fabric pH to neutral and improves process consistency.",
+                benefits: ["Maintains fabric softness and handle", "Prevents uneven dyeing and printing defects", "Improves dimensional stability", "Reduces risk of fabric damage"],
                 tds: {
-                    fileLink: "/tds/kridsol_wk.pdf",
-                    name: "TDS for Kridsol WK",
+                    fileLink: "",
+                    name: "TDS for Gourinex VS",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Emulsification / Oil-Water Systems",
-                name: "Gourilox CV 771",
-                formula: "Surfactant System for Emulsions",
-                productDetails:
-                    "A versatile surfactant system used in dispersing friction modifiers and viscosity index improvers. Ensures stable oil-in-water or water-in-oil emulsions in drilling fluids and lubricants.",
-                benefits: [
-                    "Forms stable O/W and W/O emulsions",
-                    "Improves dispersibility of additives",
-                    "Enhances lubricant blending",
-                    "Supports gear oils, greases & hydraulic fluids",
-                ],
+                category: "Washing-off agent (Post-dyeing)",
+                name: "Gourinex AJG",
+                formula: "",
+                productDetails: "A high-performance washing-off agent that removes unfixed and hydrolyzed dye molecules from the fabric surface after dyeing. Specially designed for reactive dye systems.",
+                benefits: ["Improves wet fastness properties", "Minimizes back", "staining", "Enhances brightness and shade clarity", "Reduces water and energy consumption"],
                 tds: {
-                    fileLink: "/tds/gourilox_cv_771.pdf",
-                    name: "TDS for Gourilox CV 771",
+                    fileLink: "",
+                    name: "TDS for Gourinex AJG",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Invert Emulsions",
-                name: "Gourilox CV 772",
-                formula: "Hydrophilic Surfactant Blend",
-                productDetails:
-                    "A more hydrophilic surfactant system ideal for invert emulsions used in advanced oilfield drilling applications.",
-                benefits: [
-                    "Improves invert emulsion stability",
-                    "Enhances oilfield drilling efficiency",
-                    "Provides superior emulsion control",
-                    "Supports high-performance mud systems",
-                ],
+                category: "Washing-off agent (Post-dyeing)",
+                name: "Gourinex ORF",
+                formula: "",
+                productDetails: "A concentrated washing agent based on surfactant blend that ensures complete removal of unfixed dyes after dyeing and printing processes.",
+                benefits: ["Produces clearer and brighter shades", "Excellent reproducibility for bulk dyeing", "Reduces reworks and re", "dyeing", "Saves time and resources in washing cycles"],
                 tds: {
-                    fileLink: "/tds/gourilox_cv_772.pdf",
-                    name: "TDS for Gourilox CV 772",
+                    fileLink: "",
+                    name: "TDS for Gourinex ORF",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Lubricant Base Blending",
-                name: "Kridsol CB Deter",
-                formula: "Oil Dispersing Agent",
-                productDetails:
-                    "An emulsifier and dispersant for waxy and oily materials, ensuring uniform blending of lubricant additives.",
-                benefits: [
-                    "Improves lubricity of formulations",
-                    "Ensures uniform dispersion of additives",
-                    "Enhances thermal stability",
-                    "Effective in gear oils, greases & hydraulics",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_cb_deter.pdf",
-                    name: "TDS for Kridsol CB Deter",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Anti-Corrosion / Anti-Scaling",
-                name: "Kridsol Quest",
-                formula: "Chelating / Sequestering Agent",
-                productDetails:
-                    "Chelating and sequestering agent designed for corrosion resistance and scale prevention in oilfield equipment.",
-                benefits: [
-                    "Prevents salt scaling",
-                    "Protects equipment from corrosion",
-                    "Improves system efficiency",
-                    "Ensures long-term stability of oilfield systems",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_quest.pdf",
-                    name: "TDS for Kridsol Quest",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-        ],
-    }
-    ,
-    {
-        industry: "Leather, Paper & Pulp",
-        img: "/industrycard8.jpg",
-        description:
-            "Our auxiliaries for leather, paper, and pulp industries provide efficient wetting, degreasing, dispersing, and emulsification solutions. They improve processing efficiency, enhance dye penetration, and stabilize coatings, ensuring superior quality in leather finishing, pulp washing, and paper coating applications.",
-        image: "/images/leather-paper-pulp.jpg",
-        cards: [
-            {
-                category: "Leather Degreasing / Paper Pulp Washing",
-                name: "Kridsol Wet BS",
-                formula: "Wetting Agent",
-                productDetails:
-                    "A wetting agent designed for leather degreasing and paper pulp washing, ensuring quick penetration of water and chemicals.",
-                benefits: [
-                    "Improves wetting of leather & pulp",
-                    "Enhances penetration of treatment agents",
-                    "Speeds up initial processing",
-                    "Supports efficient washing cycles",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_wet_bs.pdf",
-                    name: "TDS for Kridsol Wet BS",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Surface Cleaning / Impurity Removal",
-                name: "Kridsol CB Deter",
-                formula: "Oil & Wax Emulsifier",
-                productDetails:
-                    "An emulsifier designed for removing fats, oils, waxes, and residual impurities from leather hides or recycled paper pulp.",
-                benefits: [
-                    "Effective degreasing action",
-                    "Removes natural fats and waxes",
-                    "Improves pulp cleanliness",
-                    "Supports eco-friendly processes",
-                ],
-                tds: {
-                    fileLink: "/tds/kridsol_cb_deter.pdf",
-                    name: "TDS for Kridsol CB Deter",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Dyeing / Finishing / Coating",
+                category: "Dyeing agent",
                 name: "Kridsol VAL",
-                formula: "Dyeing & Finishing Aid",
-                productDetails:
-                    "A dispersant that ensures uniform penetration and shade stability in leather dyeing and paper coating formulations.",
-                benefits: [
-                    "Provides level dyeing",
-                    "Improves shade uniformity",
-                    "Enhances stability of coatings",
-                    "Compatible with multiple dyes",
-                ],
+                formula: "",
+                productDetails: "Kridsol\u00ae VAL versatile dyeing auxiliary that promotes better dye penetration and uniform distribution inside fibers. Works effectively in reactive and disperse dyeing systems. ",
+                benefits: ["Ensures level dyeing and prevents patchiness", "Improves dye solubility and diffusion", "Enhances shade depth and consistency", "Reduces chances of dye migration"],
                 tds: {
-                    fileLink: "/tds/kridsol_val.pdf",
+                    fileLink: "",
                     name: "TDS for Kridsol VAL",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Emulsification of Oils, Waxes & Resins",
-                name: "Gourilox CV 772",
-                formula: "Nonionic Surfactant Blend",
-                productDetails:
-                    "A surfactant and dispersant system for stabilizing coatings, resins, and finishing oils in leather and paper treatments.",
-                benefits: [
-                    "Stabilizes finishing oils & resins",
-                    "Improves dispersion in sizing",
-                    "Enhances coating consistency",
-                    "Supports leather & paper finishing",
-                ],
+                category: "Sequestering agent (Scouring, Bleaching)",
+                name: "Kridsol Quest",
+                formula: "",
+                productDetails: "A powerful organic chelating and sequestering agent that binds calcium, magnesium, and other water hardness salts. Improves process efficiency in scouring and bleaching stages.",
+                benefits: ["Prevents scaling in equipment", "Enhances stability of peroxide bleach", "Provides brighter, cleaner fabric", "Reduces chemical wastage", "excellent dispersing properties"],
                 tds: {
-                    fileLink: "/tds/gourilox_cv_772.pdf",
-                    name: "TDS for Gourilox CV 772",
+                    fileLink: "",
+                    name: "TDS for Kridsol Quest",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
             {
-                category: "Paper Coating / Leather Finishing",
-                name: "Gourilox 551",
-                formula: "Coating Emulsifier",
-                productDetails:
-                    "An emulsifier and dispersant for coating systems, such as wax emulsions, used in leather and paper finishing.",
-                benefits: [
-                    "Emulsifies oils, waxes, and coatings",
-                    "Ensures smooth paper surface sizing",
-                    "Improves adhesion of coatings",
-                    "Provides stable emulsions",
-                ],
+                category: "Peroxide stabilizer cum Chelating Agent (Bleaching)",
+                name: "Kridsol PSCA",
+                formula: "",
+                productDetails: "A dual-function product combining peroxide stabilization and chelation. Prevents uncontrolled peroxide breakdown while simultaneously binding heavy metals in bleaching baths.",
+                benefits: ["Provides higher whiteness index", "Protects fibers against harsh bleaching", "Cost", "effective 2", "in", "1 solution", "Improves safety and reproducibility"],
                 tds: {
-                    fileLink: "/tds/gourilox_551.pdf",
-                    name: "TDS for Gourilox 551",
+                    fileLink: "",
+                    name: "TDS for Kridsol PSCA",
                     companies: "Available upon request",
                     email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
+                    number: "+91 1234567890"
+                }
             },
         ],
-    }
-    ,
+    },
+    {
+        industry: "Water Treatment",
+        img: "/industrycard6.jpg",
+        description: "At Gourinex Industries Pvt. Ltd., we provide advanced water treatment solutions designed to ensure clean, safe, and sustainable water for industrial, municipal, and commercial applications. Our specialized range of chelating agents, pH buffers, and peroxide stabilizers helps in raw water conditioning, effluent treatment, RO/membrane cleaning, and disinfection processes.\n\nBy addressing critical challenges like scaling, corrosion, microbial growth, and chemical instability, our formulations improve treatment efficiency, extend equipment life, and reduce operational costs. With expertise in both industrial water systems and wastewater management, we deliver performance-driven products that ensure regulatory compliance and environmental protection.\n\nFrom anti-scalants and chelants to advanced peroxide stabilizers, our water treatment portfolio is engineered to provide consistent water quality, system reliability, and sustainable operations.",
+        image: "",
+        cards: [
+            {
+                category: "Chelating / sequestering agent",
+                name: "Kridsol Quest",
+                formula: "",
+                productDetails: "A highly effective chelating agent that binds hardness-causing ions (Ca, Mg, Fe) in raw and process water. Designed for pre-treatment and RO/boiler feed applications to prevent scaling and fouling.",
+                benefits: ["Improves raw water quality", "Prevents scale formation in pipelines & RO membranes", "Enhances equipment life & efficiency", "Reduces maintenance and cleaning costs"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol Quest",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Buffer agent",
+                name: "Gourinex VS",
+                formula: "",
+                productDetails: "A versatile buffering agent for pH regulation in industrial and municipal water treatment systems. Helps maintain optimal conditions for chemical reactions, biological processes, and pollutant removal.",
+                benefits: ["Maintains stable pH in treatment systems", "Improves wastewater treatment efficiency", "Reduces corrosion risk in pipelines", "Ensures compliance with discharge standards"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourinex VS",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Peroxide stabilizer with mild chelating action",
+                name: "Kridsol PSCA",
+                formula: "",
+                productDetails: "Dual-function stabilizer with mild chelating properties, designed to stabilize oxidizing agents like hydrogen peroxide and support RO/membrane cleaning formulations. Prevents scaling and enhances disinfection.",
+                benefits: ["Provides chelation of hardness ions", "Improves cleaning performance", "Reduces chemical wastage"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Kridsol PSCA",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+            {
+                category: "Peroxide stabilizer",
+                name: "Gourinex PSTAB",
+                formula: "",
+                productDetails: "A specialized stabilizer for hydrogen peroxide and other oxidizing disinfectants, ensuring effective and controlled microbial disinfection in water systems.",
+                benefits: ["Enhances disinfection efficiency (UV, Ozone, Chlorination)", "Prevents premature peroxide breakdown", "Improves microbial control", "Extends shelf life of oxidizing agents"],
+                tds: {
+                    fileLink: "",
+                    name: "TDS for Gourinex PSTAB",
+                    companies: "Available upon request",
+                    email: "contact@gourinex.com",
+                    number: "+91 1234567890"
+                }
+            },
+        ],
+    },
 ];
+
 
 export default industriesData;
