@@ -86,7 +86,7 @@ const ContactUs = () => {
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/20"></div>
-        <div className="absolute bottom-4 left-4 lg:bottom-8 md:bottom-8 md:left-8 z-10 max-w-4xl">
+        <div className="absolute bottom-4 left-8 lg:left-35 md:bottom-8 md:left-8 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
@@ -172,7 +172,7 @@ const ContactUs = () => {
             </div>
             <div className="h-64 rounded-lg overflow-hidden shadow-md">
               <iframe
-                src="https://www.google.com/maps?q=201,+Rishi+Tower+2,+A-Wing,+Ghertenpada,+Near+Sant+Mira+Bai+Road,+WE+Highway,+Dahisar+East,+Mumbai+-+400068&output=embed"
+                src="https://www.google.com/maps?q=19.251677,72.868651&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
@@ -250,7 +250,7 @@ const ContactUs = () => {
             </div>
             <div className="h-64 rounded-lg overflow-hidden shadow-md">
               <iframe
-                src="https://www.google.com/maps?q=Plot+no.+2510,+Road+no.+25,+Chemical+Zone,+Sarigam+GIDC,+Valsad+-+396155,+Gujarat,+India&output=embed"
+                src="https://www.google.com/maps?q=20.289552, 72.838088&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
