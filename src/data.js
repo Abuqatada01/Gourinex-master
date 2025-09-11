@@ -659,7 +659,7 @@ const industriesData = [
     },
 
     {
-        industry: "Industrial & Institutional Cleaning (I&I)",
+        industry: "Industrial & Institutional Cleaning ",
         img: "/industrycard4.jpg",
         description:
             "Our I&I cleaning auxiliaries are developed for high-performance cleaning, degreasing, and sanitization across industrial plants, commercial kitchens, hospitals, and institutional setups. With advanced wetting, emulsification, and chelation technologies, our solutions provide superior soil removal, foam control, and residue-free cleaning, ensuring hygiene, safety, and efficiency.",
