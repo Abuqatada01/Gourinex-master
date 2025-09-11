@@ -92,7 +92,7 @@ const IndustryDetail = () => {
           to="/"
           className="text-green-700 underline text-lg secondary-font hover:text-green-800 transition-colors"
         >
-          Back to Industries
+          Back To Industries
         </Link>
       </div>
     );
@@ -113,7 +113,7 @@ const IndustryDetail = () => {
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 to-black/40"></div>
-        <div className="absolute bottom-4 left-4 lg:bottom-8 md:bottom-8 md:left-8 z-10 max-w-4xl">
+        <div className="absolute bottom-4 left-8 lg:left-35 md:bottom-8 md:left-8 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
@@ -152,7 +152,7 @@ const IndustryDetail = () => {
               whileHover={{ y: -6 }}
             >
               <div>
-                <div className="inline-block bg-[#199b9d] text-white px-3 py-1 rounded-full text-xs font-semibold mb-4">
+                <div className="inline-block bg-[#199b9d] text-white px-3 py-1 lg:text-lg rounded-full text-xs font-semibold mb-4">
                   {card.name}
                 </div>
 
@@ -160,7 +160,7 @@ const IndustryDetail = () => {
                   {card.formula}
                 </p>
                 <p className="text-sm secondary-font text-gray-800 mb-4">
-                  <strong>Details:</strong> {card.productDetails}
+                  {card.productDetails}
                 </p>
                 {card.benefits && (
                   <ul className="space-y-1 mb-4">
