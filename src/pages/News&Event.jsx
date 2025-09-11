@@ -72,7 +72,7 @@ Strategically located near India’s leading textile clusters and agricultural b
           className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/20"></div>
-        <div className="absolute bottom-4 left-4 md:bottom-8 md:left-8 z-10 max-w-4xl">
+        <div className="absolute bottom-4 left-8 lg:left-35 md:bottom-8 md:left-8 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
@@ -122,9 +122,9 @@ Strategically located near India’s leading textile clusters and agricultural b
               {events.map((event, index) => (
                 <div
                   key={index}
-                  className="flex-1 justify-center h-[35vh] items-start min-w-[85%] sm:min-w-[60%] lg:min-w-[32%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
+                  className="flex-1 justify-center h-[42vh] items-start min-w-[85%] sm:min-w-[60%] lg:min-w-[32%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
                 >
-                  <div className="w-full sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-xl overflow-hidden">
+                  <div className="w-full flex flex-col justify-center items-center sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-xl overflow-hidden">
                     <img
                       src={event.icon}
                       alt={event.title}
@@ -142,7 +142,7 @@ Strategically located near India’s leading textile clusters and agricultural b
                     <p className="text-sm secondary-font text-gray-600 mb-2">
                       {event.venue}
                     </p>
-                    <p className="text-sm secondary-font text-gray-800 leading-relaxed">
+                    <p className="text-sm secondary-font bg-[#199b9d] text-white p-2 leading-relaxed">
                       {event.description}
                     </p>
                   </div>
@@ -161,9 +161,9 @@ Strategically located near India’s leading textile clusters and agricultural b
           {news.map((item, index) => (
             <div
               key={index}
-              className="flex flex-col h-[37vh] lg:flex-row gap-8  p-3 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300"
+              className="flex flex-col h-[45vh] lg:flex-row gap-8  p-3 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300"
             >
-              <div className="w-full lg:w-[45%] h-[250px] sm:h-[300px] lg:h-[340px] lg:-m-2 rounded-xl overflow-hidden">
+              <div className="w-full lg:w-[46%] h-[250px] sm:h-[300px] lg:h-[43vh] lg:-m-2 rounded-xl overflow-hidden">
                 <img
                   src={item.image}
                   alt={item.title}
@@ -177,7 +177,7 @@ Strategically located near India’s leading textile clusters and agricultural b
                 <p className="text-sm secondary-font text-gray-500 mb-4">
                   {item.date}
                 </p>
-                <p className="text-sm secondary-font overflow-scroll sm:text-base lg:text-lg secondary-font text-black leading-relaxed whitespace-pre-line">
+                <p className="text-sm cursor-all-scroll secondary-font overflow-y-scroll sm:text-base lg:text-lg text-black leading-relaxed whitespace-pre-line  custom-scrollbar">
                   {item.content}
                 </p>
               </div>
