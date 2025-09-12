@@ -2,7 +2,7 @@ import React, { useRef, useEffect, useState } from "react";
 import { ChevronLeft, ChevronRight, ArrowUpRight } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 
-// Example data
+// --- carouselData & sectionData unchanged (copy from your file) ---
 const carouselData = [
   {
     title: "🌡️ Climate Action & Energy Management",
@@ -91,30 +91,114 @@ const sectionData = [
   },
 ];
 
-const Sustainability = () => {
-  const scrollRef = useRef(null);
-  const location = useLocation();
+// --- Mobile version: stacked full-width cards ---
+const MobileSustainability = ({ data }) => {
+  const scrollerRef = useRef(null);
+  const isDragging = useRef(false);
+  const startX = useRef(0);
+  const scrollLeftStart = useRef(0);
 
-  // Smooth scroll on hash change
   useEffect(() => {
-    if (location.hash) {
-      const id = location.hash.replace("#", "");
-      const element = document.getElementById(id);
-      if (element) {
-        element.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
-    }
-  }, [location]);
+    const scroller = scrollerRef.current;
+    if (!scroller) return;
 
-  const scroll = (dir) => {
-    if (scrollRef.current) {
-      scrollRef.current.scrollBy({
-        left: dir === "left" ? -300 : 300,
-        behavior: "smooth",
-      });
-    }
+    // Prevent native overscroll glow on iOS when dragging horizontally
+    scroller.style.WebkitOverflowScrolling = "touch";
+    scroller.style.touchAction = "pan-x";
+
+    // Cleanup not required for inline styles, but keep consistent pattern
+    return () => {};
+  }, []);
+
+  const pointerDown = (clientX) => {
+    isDragging.current = true;
+    startX.current = clientX;
+    scrollLeftStart.current = scrollerRef.current
+      ? scrollerRef.current.scrollLeft
+      : 0;
+    document.body.style.userSelect = "none";
   };
 
+  const pointerMove = (clientX) => {
+    if (!isDragging.current || !scrollerRef.current) return;
+    const dx = clientX - startX.current;
+    scrollerRef.current.scrollLeft = scrollLeftStart.current - dx;
+  };
+
+  const pointerUp = () => {
+    isDragging.current = false;
+    document.body.style.userSelect = "";
+  };
+
+  return (
+    <section className="w-full px-4 py-8">
+      <div
+        ref={scrollerRef}
+        className="flex flex-row gap-4 w-full overflow-x-auto snap-x snap-center scrollbar-hide"
+        // Mouse (desktop) handlers
+        onMouseDown={(e) => pointerDown(e.clientX)}
+        onMouseMove={(e) => pointerMove(e.clientX)}
+        onMouseUp={pointerUp}
+        onMouseLeave={pointerUp}
+        // Touch handlers
+        onTouchStart={(e) => pointerDown(e.touches[0].clientX)}
+        onTouchMove={(e) => pointerMove(e.touches[0].clientX)}
+        onTouchEnd={pointerUp}
+        style={{
+          WebkitOverflowScrolling: "touch",
+          scrollPaddingLeft: "16px",
+        }}
+      >
+        {data.map((item, idx) => (
+          <article
+            key={idx}
+            className="bg-white rounded-2xl shadow-md overflow-hidden flex-shrink-0
+                       min-w-[85%] sm:min-w-[320px] max-w-[92%] snap-center"
+            aria-label={item.title}
+          >
+            <Link to={`/sustainability#${item.link}`}>
+              <div className="w-full h-44 overflow-hidden">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  className="w-full h-full object-cover"
+                  loading="lazy"
+                />
+              </div>
+            </Link>
+
+            <div className="p-4">
+              <h3 className="text-lg font-semibold mb-2 break-words">
+                {item.title}
+              </h3>
+              <p className="text-sm opacity-80 leading-relaxed">
+                {item.description}
+              </p>
+
+              <div className="mt-4">
+                <Link
+                  to={`/sustainability#${item.link}`}
+                  className="inline-flex items-center text-sm font-semibold text-[#1381c4] hover:underline"
+                >
+                  Read More
+                  <ArrowUpRight size={18} className="ml-2 rotate-45" />
+                </Link>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  );
+};
+
+// --- Desktop carousel (keeps your original design + improved alignment) ---
+const DesktopSustainability = ({
+  data,
+  scrollRef,
+  onScrollLeft,
+  onScrollRight,
+}) => {
   return (
     <div className="bg-gray-100  font-sans text-gray-800">
       {/* Carousel Section */}
@@ -192,6 +276,77 @@ const Sustainability = () => {
           </div>
         </div>
       </section>
+    </div>
+  );
+};
+
+// --- Main component: chooses mobile vs desktop ---
+const Sustainability = () => {
+  const scrollRef = useRef(null);
+  const location = useLocation();
+  const [isMobile, setIsMobile] = useState(false);
+
+  // detect mobile via matchMedia and listen to changes
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 768px)");
+    const onChange = (e) => setIsMobile(e.matches);
+    setIsMobile(mq.matches);
+    if (mq.addEventListener) {
+      mq.addEventListener("change", onChange);
+    } else {
+      // fallback for older browsers
+      mq.addListener(onChange);
+    }
+    return () => {
+      if (mq.removeEventListener) {
+        mq.removeEventListener("change", onChange);
+      } else {
+        mq.removeListener(onChange);
+      }
+    };
+  }, []);
+
+  // Smooth scroll on hash change (works for both layouts)
+  useEffect(() => {
+    if (location.hash) {
+      const id = location.hash.replace("#", "");
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }
+  }, [location]);
+
+  const scroll = (dir) => {
+    if (scrollRef.current) {
+      scrollRef.current.scrollBy({
+        left: dir === "left" ? -300 : 300,
+        behavior: "smooth",
+      });
+    }
+  };
+
+  // Render mobile stacked component when isMobile true
+  if (isMobile) {
+    return (
+      <div className="bg-gray-100 font-sans text-gray-800">
+        <h2 className="text-3xl primary-font uppercase font-bold text-center my-6 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
+          Sustainability
+        </h2>
+        <MobileSustainability data={sectionData} />
+      </div>
+    );
+  }
+
+  // Desktop carousel
+  return (
+    <div className="bg-gray-100 font-sans text-gray-800">
+      <DesktopSustainability
+        data={carouselData}
+        scrollRef={scrollRef}
+        onScrollLeft={() => scroll("left")}
+        onScrollRight={() => scroll("right")}
+      />
     </div>
   );
 };
