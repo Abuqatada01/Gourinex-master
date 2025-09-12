@@ -267,7 +267,7 @@ const Navbar = () => {
               <Link
                 to="/contact"
                 onClick={() => setOpen(false)}
-                className="mt-10 block w-full bg-[#1381c4] text-[#1381c4] rounded-full py-3 font-semibold hover:bg-blue-800 transition text-center"
+                className="mt-10 block w-full bg-[#1381c4] text-white rounded-full py-3 font-semibold hover:bg-blue-800 transition text-center"
               >
                 Contact us
               </Link>
