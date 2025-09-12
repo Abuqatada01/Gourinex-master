@@ -153,52 +153,36 @@ Strategically located near India’s leading textile clusters and agricultural b
         </div>
 
         {/* News Section */}
-        {/* News Section */}
         <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12">
           <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
             News
           </h2>
 
-          <div className="space-y-6">
-            {news.map((item, index) => (
-              <article
-                key={index}
-                className="flex flex-col lg:flex-row gap-6 p-4 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300"
-              >
-                {/* Image - full width on mobile, fixed-ish height on larger screens */}
-                <div className="w-full lg:w-1/2 rounded-xl overflow-hidden flex-shrink-0">
-                  {/* Use responsive heights so mobile doesn't get clipped */}
-                  <div className="w-full h-56 sm:h-64 lg:h-[43vh]">
-                    <img
-                      src={item.image}
-                      alt={item.title}
-                      className="w-full h-full object-cover"
-                      loading="lazy"
-                    />
-                  </div>
-                </div>
-
-                {/* Content */}
-                <div className="flex-1 flex flex-col">
-                  <h3 className="font-semibold text-lg lg:text-xl text-black mb-2">
-                    {item.title}
-                  </h3>
-
-                  <p className="text-sm text-gray-500 mb-4">{item.date}</p>
-
-                  {/* 
-            On mobile we allow content to expand naturally.
-            On large screens we limit height so the card keeps a tidy equal height and allow inner-scroll.
-          */}
-                  <div className="text-sm sm:text-base lg:text-lg text-black leading-relaxed whitespace-pre-line">
-                    <p className="lg:max-h-[34vh] lg:overflow-auto lg:pr-2">
-                      {item.content}
-                    </p>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
+          {news.map((item, index) => (
+            <div
+              key={index}
+              className="flex flex-col h-[80vh] lg:h-[45vh] lg:flex-row gap-8  p-3 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300"
+            >
+              <div className="w-full lg:w-[46%] h-[250px] sm:h-[300px] lg:h-[43vh] lg:-m-2 rounded-xl overflow-hidden">
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  className="w-full text-black h-full object-cover"
+                />
+              </div>
+              <div className="flex-1 flex flex-col justify-start">
+                <h3 className="font-semibold text-lg secondary-font lg:text-xl secondary-fontmb-2 text-black">
+                  {item.title}
+                </h3>
+                <p className="text-sm secondary-font text-gray-500 mb-4">
+                  {item.date}
+                </p>
+                <p className="text-sm h-[13rem] lg:h-[19rem] cursor-all-scroll secondary-font overflow-y-scroll sm:text-base lg:text-lg text-black leading-relaxed whitespace-pre-line  custom-scrollbar">
+                  {item.content}
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
     </div>
