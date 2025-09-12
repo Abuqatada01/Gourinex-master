@@ -234,16 +234,16 @@ const Navbar = () => {
                             exit={{ opacity: 0, height: 0 }}
                             className="pl-4 mt-2 space-y-2 text-sm secondary-font"
                           >
-                            {industryOptions.map((item) => (
-                              <li key={item}>
+                            {industryOptions.map(({ title }) => (
+                              <li key={title}>
                                 <Link
-                                  to={`/industry/${item
+                                  to={`/industry/${title
                                     .toLowerCase()
                                     .replace(/[^a-z0-9]+/g, "-")}`}
                                   className="block hover:text-blue-900"
                                   onClick={() => setOpen(false)}
                                 >
-                                  {item}
+                                  {title}
                                 </Link>
                               </li>
                             ))}
