@@ -177,7 +177,7 @@ const Navbar = () => {
           </div>
 
           {/* Mobile Menu Icon */}
-          <div className="md:hidden text-[#EFF3DF]">
+          <div className="md:hidden text-[#199b9d]">
             <Menu
               onClick={() => setOpen(true)}
               size={28}
