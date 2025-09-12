@@ -381,7 +381,7 @@ const AboutUs = () => {
                     {item.title}
                   </h4>
                 </div>
-                <p className="text-sm p-1 secondary-font text-black sm:text-base lg:text-lg secondary-font  leading-relaxed">
+                <p className="text-sm h-[14vh] lg:h-auto lg:overflow-auto overflow-scroll p-1 secondary-font text-black sm:text-base lg:text-lg secondary-font  leading-relaxed">
                   {item.desc}
                 </p>
               </div>
