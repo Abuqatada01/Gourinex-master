@@ -27,7 +27,7 @@ const ImpactStatement = () => {
 
             <div className="text-center relative">
               <svg
-                className="w-12 h-12 text-blue-30/50 absolute md:-top-6 md:-left-5 -top-3 left-11 lg:-top-5 lg:-left-10 transform -rotate-[12] "
+                className="w-12 h-12 text-blue-30/50 absolute md:-top-6 md:-left-5 -top-3 -left-2 lg:-top-5 lg:-left-10 transform -rotate-[12] "
                 fill="currentColor"
                 viewBox="0 0 24 24"
               >
