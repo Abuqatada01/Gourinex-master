@@ -329,8 +329,8 @@ const Sustainability = () => {
   // Render mobile stacked component when isMobile true
   if (isMobile) {
     return (
-      <div className="bg-gray-100 font-sans text-gray-800">
-        <h2 className="text-3xl primary-font uppercase font-bold text-center my-6 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
+      <div className=" font-sans text-gray-800">
+        <h2 className="text-3xl mt-[2rem] primary-font uppercase font-bold text-center my-6 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
           Sustainability
         </h2>
         <MobileSustainability data={sectionData} />
