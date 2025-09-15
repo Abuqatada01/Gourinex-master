@@ -157,7 +157,7 @@ const SustainabilityPage = () => {
   return (
     <div className="bg-white  min-h-screen font-sans text-gray-800">
       {/* Banner */}
-      <section className="relative h-[70vh] overflow-hidden">
+      <section className="relative lg:h-[70vh] h-[50vh] overflow-hidden">
         <img
           src="https://amaris.com/wp-content/uploads/2023/02/coe-sustainability-scaled.jpg"
           alt="Sustainability banner"
