@@ -36,7 +36,7 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="relative h-[90vh] w-full overflow-hidden">
+    <section className="relative lg:h-[90vh] h-[50vh] w-full overflow-hidden">
       {/* Background Video */}
       <AnimatePresence mode="wait">
         <motion.img
@@ -46,7 +46,7 @@ const Hero = () => {
           muted
           loop
           playsInline
-          className="absolute inset-0 w-full mt-4 lg:mt-6 h-full object-cover"
+          className="absolute inset-0 lg:w-full mt-4 lg:mt-6 lg:h-full h-[50vh] object-cover"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
@@ -67,16 +67,16 @@ const Hero = () => {
           transition={{ duration: 0.8 }}
           className="max-w-3xl right-2 space-y-4 text-white"
         >
-          <h1 className="text-3xl primary-font md:text-5xl primary-font lg:text-6xl capitalize font-bold leading-tight">
+          <h1 className="text-2xl primary-font md:text-5xl primary-font lg:text-6xl capitalize font-bold leading-tight">
             {slides[current].title}
           </h1>
-          <p className="text-lg secondary-font lg:text-2xl secondary-font">
+          <p className="text-md secondary-font lg:text-2xl secondary-font">
             {slides[current].desc}
           </p>
 
           <a
             href="#"
-            className="inline-flex items-center lg:text-xl secondary-font px-6 py-3 lg:px-2 lg:py-1 tertiary-bg text-white font-semibold rounded-full shadow-lg hover:bg-orange-600 transition"
+            className="inline-flex items-center text-md lg:text-xl secondary-font px-2 py-1 lg:px-2 lg:py-1 tertiary-bg text-white font-semibold rounded-full shadow-lg hover:bg-orange-600 transition"
           >
             {slides[current].cta} →
           </a>
