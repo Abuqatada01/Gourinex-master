@@ -161,7 +161,7 @@ const AboutUs = () => {
     <section className="font-birdman w-full bg-white text-black">
       {/* Top Banner */}
       <FadeInWhenVisible>
-        <section className="relative h-[70vh] overflow-hidden">
+        <section className="relative lg:h-[70vh] h-[50vh] overflow-hidden">
           <img
             src="https://cdn.britannica.com/14/190914-050-305BD63E/Dow-Chemical-plant-South-Charleston-West-Virginia.jpg"
             alt="Sustainability banner"
