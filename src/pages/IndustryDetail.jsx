@@ -106,7 +106,7 @@ const IndustryDetail = () => {
   return (
     <div className="primary-bg w-full min-h-screen font-sans">
       {/* Hero Section  */}
-      <section className="relative h-[70vh] overflow-hidden">
+      <section className="relative lg:h-[70vh] h-[50vh] overflow-hidden">
         <img
           src={industry.img}
           alt="Industry banner"
@@ -118,7 +118,7 @@ const IndustryDetail = () => {
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl bg-[#1381c4] px-4 pb-4 pt-5 relative text-center text-white  sm:text-4xl md:text-5xl primary-font uppercase lg:text-5xl font-bold mb- tracking-tight rounded-md"
+            className="text-xl bg-[#1381c4] px-4 pb-4 pt-5 relative text-center text-white  sm:text-4xl md:text-5xl primary-font uppercase lg:text-5xl font-bold mb- tracking-tight rounded-md"
           >
             {industry.industry}
           </motion.h2>
@@ -133,7 +133,7 @@ const IndustryDetail = () => {
           animate="show"
           className="bg-white/10 backdrop-blur-md rounded-2xl p-6 md:p-10 text-center shadow-lg"
         >
-          <p className="text-lg secondary-font leading-relaxed text-gray-800">
+          <p className="text-lg secondary-font text-left lg:text-center leading-relaxed text-gray-800">
             {industry.description}
           </p>
         </motion.div>
