@@ -77,28 +77,29 @@ const PerformanceIndicators = () => {
           Sustainability and Progress Metrics (2025–2035)
         </p>
 
-        <div className="rounded-xl shadow-md border border-gray-200 overflow-hidden">
+        <div className="rounded-xl shadow-md border border-gray-200 overflow-hidden h-full sm:h-full md:h-auto lg:h-auto">
           {/* keeps the table centered but scrollable on very small screens */}
-          <div className="overflow-x-auto">
-            <table className="w-full table-fixed">
+          <div className="overflow-x-auto sm:overflow-x-auto md:overflow-x-visible lg:overflow-x-visible">
+            <table className="w-full table-fixed sm:table-fixed md:table-auto lg:table-auto">
               <colgroup>
-                <col className="w-[34%]" />
-                <col className="w-[18%]" />
-                <col className="w-[18%]" />
-                <col className="w-[30%]" />
+                <col className="w-[40%] sm:w-[40%] md:w-[30%] lg:w-[25%]" />
+                <col className="w-[25%] sm:w-[40%] md:w-[25%] lg:w-[25%]" />
+                <col className="w-[20%] sm:w-[20%] md:w-[20%] lg:w-[20%]" />
+                <col className="w-[37%] sm:w-[30%] md:w-[25%] lg:w-[30%]" />
               </colgroup>
+
               <thead>
                 <tr className="bg-gradient-to-r from-blue-600 to-indigo-700 text-white">
-                  <th className="px-6 py-4 text-left font-bold text-xs sm:text-sm uppercase tracking-wider">
+                  <th className="px-4 sm:px-6 py-3 sm:py-4 text-left font-bold text-xs sm:text-sm uppercase tracking-wider">
                     Parameter
                   </th>
-                  <th className="px-6 py-4 text-left font-bold text-xs sm:text-sm uppercase tracking-wider">
+                  <th className="px-4 sm:px-6 py-3 sm:py-4 text-left font-bold text-xs sm:text-sm uppercase tracking-wider">
                     Current (2025)
                   </th>
-                  <th className="px-6 py-4 text-left font-bold text-xs sm:text-sm uppercase tracking-wider">
+                  <th className="px-4 sm:px-6 py-3 sm:py-4 text-left font-bold text-xs sm:text-sm uppercase tracking-wider">
                     2026 Target
                   </th>
-                  <th className="px-6 py-4 text-left font-bold text-xs sm:text-sm uppercase tracking-wider">
+                  <th className="px-4 sm:px-6 py-3 sm:py-4 text-left font-bold text-xs sm:text-sm uppercase tracking-wider">
                     Long-Term Vision
                   </th>
                 </tr>
@@ -110,25 +111,25 @@ const PerformanceIndicators = () => {
                     key={i}
                     className={`${indicator.color} ${indicator.textColor} ${indicator.borderColor} border-b transition-colors duration-200 hover:bg-white/60`}
                   >
-                    <td className="px-6 py-4 font-semibold break-words">
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 text-sm lg:text-lg font-semibold break-words">
                       {indicator.parameter}
                     </td>
 
                     {/* keep badges, but allow wrapping to prevent overflow */}
-                    <td className="px-6 py-4 align-top">
-                      <span className="inline-block py-1 px-3 rounded-full font-bold shadow-sm bg-white/70">
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 align-top">
+                      <span className="inline-block text-xs sm:text-sm lg:text-lg py-1 px-2 sm:px-3 rounded-full font-bold shadow-sm bg-white/70">
                         {indicator.current}
                       </span>
                     </td>
 
-                    <td className="px-6 py-4 align-top">
-                      <span className="inline-block py-1 px-3 rounded-full font-bold shadow-sm bg-white/70">
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 align-top">
+                      <span className="inline-block text-xs sm:text-sm lg:text-lg py-1 px-2 sm:px-3 rounded-full font-bold shadow-sm bg-white/70">
                         {indicator.target2026}
                       </span>
                     </td>
 
-                    <td className="px-6 py-4 break-words">
-                      <span className="inline-block py-1 px-3 rounded-full font-bold shadow-sm bg-white/70">
+                    <td className="px-4 sm:px-6 py-3 sm:py-4 break-words">
+                      <span className="inline-block text-xs sm:text-sm lg:text-lg py-1 px-2 sm:px-3 rounded-full font-bold shadow-sm bg-white/70">
                         {indicator.longTerm}
                       </span>
                     </td>
@@ -140,9 +141,9 @@ const PerformanceIndicators = () => {
         </div>
 
         {/* subtle center helper for ultra-wide screens */}
-        <div className="mt-2 text-center text-xs text-gray-400">
+        {/* <div className="mt-2 text-center text-xs text-gray-400">
           Table width capped at 7xl for perfect centering.
-        </div>
+        </div> */}
       </div>
     </div>
   );
