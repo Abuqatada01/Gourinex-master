@@ -79,7 +79,7 @@ const ContactUs = () => {
   return (
     <div className="min-h-screen bg-gray-50">
       {/* Hero Banner */}
-      <section className="relative h-[70vh] overflow-hidden">
+      <section className="relative lg:h-[70vh] h-[50vh] overflow-hidden">
         <img
           src="https://i.pinimg.com/736x/d2/d2/1b/d2d21b87133ae942fa5eba830130be0c.jpg"
           alt="Sustainability banner"
