@@ -68,7 +68,7 @@ const Navbar = () => {
         initial={{ y: 0 }}
         animate={{ y: scrollDir === "down" ? -100 : 0 }}
         transition={{ duration: 0.4, ease: "easeInOut" }}
-        className="w-full fixed top-0 left-0 z-50 border-b border-white bg-white/80 backdrop-blur-md"
+        className="w-full fixed top-0 left-0 z-50 border-b border-gray-200 bg-white"
       >
         <div className="max-w-screen-xl mx-auto px-4 md:px-6 py-2 flex justify-between items-center">
           {/* Logo */}
@@ -87,7 +87,7 @@ const Navbar = () => {
                 <div key={link} className="relative industry-dropdown">
                   <button
                     onClick={() => setIsIndustryOpen(!isIndustryOpen)}
-                    className="flex items-center gap-1 font-semibold text-black hover:text-[#1381c4] transition text-sm md:text-base lg:text-lg"
+                    className="flex items-center gap-1 font-semibold text-black hover:text-gray-700 transition text-sm md:text-base lg:text-lg"
                   >
                     Industries
                     <ChevronDown
@@ -99,36 +99,40 @@ const Navbar = () => {
                   {isIndustryOpen && (
                     <div className="absolute top-full left-0 mt-2 w-[90vw] md:w-[35rem] lg:w-[45rem] bg-white border rounded-lg shadow-lg p-4 flex flex-col md:flex-row gap-6 z-50">
                       <ul className="space-y-2 flex-1 text-sm md:text-base lg:text-lg">
-                        {industryOptions.slice(0, 5).map(({ title, icon: Icon }) => (
-                          <li key={title}>
-                            <Link
-                              to={`/industry/${title
-                                .toLowerCase()
-                                .replace(/[^a-z0-9]+/g, "-")}`}
-                              className="flex items-center gap-2 border p-2 rounded-lg hover:bg-[#199b9d] hover:text-white transition"
-                              onClick={() => setIsIndustryOpen(false)}
-                            >
-                              <Icon className="w-4 h-4 text-[#199b9d] group-hover:text-white" />
-                              {title}
-                            </Link>
-                          </li>
-                        ))}
+                        {industryOptions
+                          .slice(0, 5)
+                          .map(({ title, icon: Icon }) => (
+                            <li key={title}>
+                              <Link
+                                to={`/industry/${title
+                                  .toLowerCase()
+                                  .replace(/[^a-z0-9]+/g, "-")}`}
+                                className="flex items-center gap-2 border p-2 rounded-lg hover:bg-gray-100 transition"
+                                onClick={() => setIsIndustryOpen(false)}
+                              >
+                                <Icon className="w-4 h-4 text-black" />
+                                {title}
+                              </Link>
+                            </li>
+                          ))}
                       </ul>
                       <ul className="space-y-2 flex-1 text-sm md:text-base lg:text-lg">
-                        {industryOptions.slice(5).map(({ title, icon: Icon }) => (
-                          <li key={title}>
-                            <Link
-                              to={`/industry/${title
-                                .toLowerCase()
-                                .replace(/[^a-z0-9]+/g, "-")}`}
-                              className="flex items-center gap-2 border p-2 rounded-lg hover:bg-[#199b9d] hover:text-white transition"
-                              onClick={() => setIsIndustryOpen(false)}
-                            >
-                              <Icon className="w-4 h-4 text-[#199b9d] group-hover:text-white" />
-                              {title}
-                            </Link>
-                          </li>
-                        ))}
+                        {industryOptions
+                          .slice(5)
+                          .map(({ title, icon: Icon }) => (
+                            <li key={title}>
+                              <Link
+                                to={`/industry/${title
+                                  .toLowerCase()
+                                  .replace(/[^a-z0-9]+/g, "-")}`}
+                                className="flex items-center gap-2 border p-2 rounded-lg hover:bg-gray-100 transition"
+                                onClick={() => setIsIndustryOpen(false)}
+                              >
+                                <Icon className="w-4 h-4 text-black" />
+                                {title}
+                              </Link>
+                            </li>
+                          ))}
                       </ul>
                     </div>
                   )}
@@ -137,23 +141,23 @@ const Navbar = () => {
                 <Link
                   key={link}
                   to={`/${link.toLowerCase().replace(/ /g, "-")}`}
-                  className="relative font-semibold text-black hover:text-[#1381c4] text-sm md:text-base lg:text-lg group"
+                  className="relative font-semibold text-black hover:text-gray-700 text-sm md:text-base lg:text-lg group"
                 >
                   {link}
-                  <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-blue-900 transition-all duration-300 group-hover:w-full"></span>
+                  <span className="absolute left-0 -bottom-1 w-0 h-[2px] bg-black transition-all duration-300 group-hover:w-full"></span>
                 </Link>
               )
             )}
             <Link
               to="/contact"
-              className="px-5 py-2 bg-[#1381c4] text-white rounded-full font-bold hover:bg-[#199b9d] transition text-sm md:text-base lg:text-lg"
+              className="px-5 py-2 bg-[#1381c4] text-white rounded-full font-bold hover:bg-gray-800 transition text-sm md:text-base lg:text-lg"
             >
               Contact us
             </Link>
           </div>
 
           {/* Mobile Menu Icon */}
-          <div className="md:hidden text-[#199b9d]">
+          <div className="md:hidden text-black">
             <Menu
               onClick={() => setOpen(true)}
               size={28}
@@ -175,16 +179,23 @@ const Navbar = () => {
             >
               <div className="flex justify-between items-center mb-8">
                 <img src="/logo-01.png" alt="Logo" className="h-10" />
-                <X onClick={() => setOpen(false)} className="cursor-pointer" size={26} aria-label="Close menu" />
+                <X
+                  onClick={() => setOpen(false)}
+                  className="cursor-pointer"
+                  size={26}
+                  aria-label="Close menu"
+                />
               </div>
 
-              <div className="flex flex-col gap-6 text-base font-medium">
+              <div className="flex flex-col gap-6 text-base font-medium text-black">
                 {links.map((link) =>
                   link === "Industry" ? (
                     <div key={link}>
                       <button
                         className="flex justify-between items-center w-full"
-                        onClick={() => setMobileIndustryOpen(!mobileIndustryOpen)}
+                        onClick={() =>
+                          setMobileIndustryOpen(!mobileIndustryOpen)
+                        }
                       >
                         <span>Industry</span>
                         <ChevronDown
@@ -207,7 +218,7 @@ const Navbar = () => {
                                   to={`/industry/${title
                                     .toLowerCase()
                                     .replace(/[^a-z0-9]+/g, "-")}`}
-                                  className="block hover:text-blue-900"
+                                  className="block hover:text-gray-700"
                                   onClick={() => setOpen(false)}
                                 >
                                   {title}
@@ -223,7 +234,7 @@ const Navbar = () => {
                       key={link}
                       to={`/${link.toLowerCase().replace(/ /g, "-")}`}
                       onClick={() => setOpen(false)}
-                      className="hover:text-blue-900"
+                      className="hover:text-gray-700"
                     >
                       {link}
                     </Link>
@@ -234,7 +245,7 @@ const Navbar = () => {
               <Link
                 to="/contact"
                 onClick={() => setOpen(false)}
-                className="mt-10 block w-full bg-[#1381c4] text-white rounded-full py-3 font-semibold hover:bg-[#199b9d] transition text-center"
+                className="mt-10 block w-full bg-[#1381c4] text-white rounded-full py-3 font-semibold hover:bg-gray-800 transition text-center"
               >
                 Contact us
               </Link>
@@ -247,7 +258,7 @@ const Navbar = () => {
       {showScroll && (
         <button
           onClick={scrollToTop}
-          className="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-[#1381c4] text-white shadow-lg hover:bg-[#199b9d] transition"
+          className="fixed bottom-6 right-6 z-40 p-3 rounded-full bg-[#1381c4] text-white shadow-lg hover:bg-gray-800 transition"
         >
           <ArrowUp className="w-5 h-5" />
         </button>
