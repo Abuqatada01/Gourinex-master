@@ -1,4 +1,10 @@
-import React, { useRef, useEffect, useState, useCallback, useMemo } from "react";
+import React, {
+  useRef,
+  useEffect,
+  useState,
+  useCallback,
+  useMemo,
+} from "react";
 import { ChevronLeft, ChevronRight, ArrowUpRight } from "lucide-react";
 import { Link, useLocation } from "react-router-dom";
 
@@ -128,8 +134,13 @@ const MobileSustainability = ({ data }) => {
     if (!scroller) return;
     const card = scroller.querySelector(".snap-center");
     const gap = 16;
-    const distance = card ? card.clientWidth + gap : scroller.clientWidth * 0.95;
-    scroller.scrollBy({ left: dir === "left" ? -distance : distance, behavior: "smooth" });
+    const distance = card
+      ? card.clientWidth + gap
+      : scroller.clientWidth * 0.95;
+    scroller.scrollBy({
+      left: dir === "left" ? -distance : distance,
+      behavior: "smooth",
+    });
   };
 
   return (
@@ -166,14 +177,21 @@ const MobileSustainability = ({ data }) => {
             key={idx}
             className=" rounded-2xl shadow-md overflow-hidden flex-shrink-0 snap-center"
             aria-label={item.title}
-            style={{  maxWidth: "100%", boxSizing: "border-box" }}
+            style={{ maxWidth: "100%", boxSizing: "border-box" }}
           >
             <Link to={`/sustainability#${item.link}`}>
-              <div style={{ width: "100%", height: "11rem", overflow: "hidden" }}>
+              <div
+                style={{ width: "100%", height: "11rem", overflow: "hidden" }}
+              >
                 <img
                   src={item.image}
                   alt={item.title}
-                  style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+                  style={{
+                    width: "100%",
+                    height: "100%",
+                    objectFit: "cover",
+                    display: "block",
+                  }}
                   loading="lazy"
                   decoding="async"
                 />
@@ -181,10 +199,17 @@ const MobileSustainability = ({ data }) => {
             </Link>
 
             <div className="p-4">
-              <h3 className="text-lg font-semibold mb-2 break-words">{item.title}</h3>
-              <p className="text-sm opacity-80 leading-relaxed">{item.description}</p>
+              <h3 className="text-lg font-semibold mb-2 break-words">
+                {item.title}
+              </h3>
+              <p className="text-sm opacity-80 leading-relaxed">
+                {item.description}
+              </p>
               <div className="mt-4">
-                <Link to={`/sustainability#${item.link}`} className="inline-flex items-center text-sm font-semibold text-[#1381c4] hover:underline">
+                <Link
+                  to={`/sustainability#${item.link}`}
+                  className="inline-flex items-center text-sm font-semibold text-[#1381c4] hover:underline"
+                >
                   Read More
                   <ArrowUpRight size={18} className="ml-2 rotate-45" />
                 </Link>
@@ -216,7 +241,7 @@ const DesktopSustainability = ({ data, scrollRef }) => {
     // decide cardsCount: 4 on wide desktop, 3 on tablet/laptop
     const desired = cw >= 1400 ? 4 : 3;
     setCardsCount(desired);
-    const centerWidth = cw * 0.80; // 70% center to keep 15% left + 15% right
+    const centerWidth = cw * 0.6; // 70% center to keep 15% left + 15% right
     const cardW = Math.floor(centerWidth / desired);
     setCardWidthPx(cardW);
   }, []);
@@ -263,8 +288,14 @@ const DesktopSustainability = ({ data, scrollRef }) => {
   }, [scrollRef, handleLeft, handleRight]);
 
   return (
-    <div className="bg-gray-100 font-sans text-gray-800" ref={containerRef}>
-      <section id="sustainability" className="w-full flex flex-col justify-center items-center py-16">
+    <div
+      className="bg-gray-100 w-full page-container flex flex-col justify-center items-center   font-sans text-gray-800"
+      ref={containerRef}
+    >
+      <section
+        id="sustainability"
+        className="w-full flex flex-col justify-center items-center py-16"
+      >
         <GradientHeading>Sustainability</GradientHeading>
 
         <div className="relative w-full flex justify-center items-center">
@@ -272,7 +303,7 @@ const DesktopSustainability = ({ data, scrollRef }) => {
             type="button"
             onClick={handleLeft}
             aria-label="Scroll left"
-            className="absolute left-4 md:left-8 lg:left-[6%] top-1/2 -translate-y-1/2 z-10 p-3 rounded-full bg-[#199b9d] text-white hover:bg-white hover:text-[#199b9d] shadow-md"
+            className="absolute -left-14 md:-left-12 lg:left-[6%] xl:-left-14 top-1/2 -translate-y-1/2 z-10 p-3  rounded-full bg-[#199b9d] text-white hover:bg-white hover:text-[#199b9d] shadow-md"
           >
             <ChevronLeft size={20} />
           </button>
@@ -281,7 +312,7 @@ const DesktopSustainability = ({ data, scrollRef }) => {
             type="button"
             onClick={handleRight}
             aria-label="Scroll right"
-            className="absolute right-4 md:right-8 lg:right-[6%] top-1/2 -translate-y-1/2 z-10 p-3 rounded-full bg-[#199b9d] text-white hover:bg-white hover:text-[#199b9d] shadow-md"
+            className="absolute right-4 md:-right-12 lg:right-[6%] xl:-right-14 top-1/2 -translate-y-1/2 z-10 p-3 rounded-full bg-[#199b9d] text-white hover:bg-white hover:text-[#199b9d] shadow-md"
           >
             <ChevronRight size={20} />
           </button>
@@ -291,10 +322,10 @@ const DesktopSustainability = ({ data, scrollRef }) => {
             tabIndex={0}
             className="flex gap-6 py-4 overflow-x-auto scrollbar-hide"
             style={{
-              paddingLeft: "5vw",
-              paddingRight: "5vw",
-              scrollPaddingLeft: "15vw",
-              scrollPaddingRight: "15vw",
+              // paddingLeft: "5vw",
+              // paddingRight: "5vw",
+              scrollPaddingLeft: "5vw",
+              scrollPaddingRight: "5vw",
               scrollSnapType: "x mandatory",
               WebkitOverflowScrolling: "touch",
             }}
@@ -312,11 +343,14 @@ const DesktopSustainability = ({ data, scrollRef }) => {
                 }}
               >
                 <Link to={`/sustainability#${item.link}`}>
-                  <div className="w-full" style={{ height: "12rem", overflow: "hidden" }}>
+                  <div
+                    className="w-full"
+                    style={{ height: "12rem", overflow: "hidden" }}
+                  >
                     <img
                       src={item.image}
                       alt={item.title}
-                      className="w-full h-full object-cover transition-transform duration-500"
+                      className="w-full h-full object-cover rounded-t-2xl transition-transform duration-500"
                       style={{ display: "block" }}
                       loading="lazy"
                       decoding="async"
@@ -326,13 +360,23 @@ const DesktopSustainability = ({ data, scrollRef }) => {
 
                 <div className="p-4 flex flex-col justify-between h-[220px]">
                   <div>
-                    <h3 className="text-base md:text-lg lg:text-xl font-semibold mb-2 break-words">{item.title}</h3>
-                    <p className="text-xs md:text-sm lg:text-base opacity-80 leading-relaxed line-clamp-3">{item.description}</p>
+                    <h3 className="text-base md:text-lg lg:text-xl font-semibold mb-2 break-words">
+                      {item.title}
+                    </h3>
+                    <p className="text-xs md:text-sm lg:text-base opacity-80 leading-relaxed line-clamp-3">
+                      {item.description}
+                    </p>
                   </div>
                   <div className="mt-4">
-                    <Link to={`/sustainability#${item.link}`} className="flex items-center text-xs md:text-sm lg:text-base font-semibold text-[#1381c4] hover:underline">
+                    <Link
+                      to={`/sustainability#${item.link}`}
+                      className="flex items-center text-xs md:text-sm lg:text-base font-semibold text-[#1381c4] hover:underline"
+                    >
                       Read More
-                      <ArrowUpRight size={20} className="ml-1 md:ml-2 rotate-45" />
+                      <ArrowUpRight
+                        size={20}
+                        className="ml-1 md:ml-2 rotate-45"
+                      />
                     </Link>
                   </div>
                 </div>
@@ -379,7 +423,9 @@ const Sustainability = () => {
   if (isSmallPhone) {
     return (
       <div className="font-sans text-gray-800">
-        <GradientHeading className="mt-[2rem] my-6">Sustainability</GradientHeading>
+        <GradientHeading className="mt-[2rem] my-6">
+          Sustainability
+        </GradientHeading>
         <MobileSustainability data={carouselData} />
       </div>
     );
