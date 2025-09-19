@@ -75,13 +75,8 @@ const AboutUs = () => {
         {/* Left Content */}
         <motion.div {...fadeInUp(0.08)} className="relative z-10">
           {/* Tag */}
-<<<<<<< HEAD
           <div className="inline-flex items-center gap-3 px-3 py-2 rounded-full border-2 border-[#199b9d] bg-white/60 backdrop-blur-sm text-black tracking-wide text-sm md:text-base font-semibold">
             <Sparkles className="w-4 h-4 text-[#199b9d]" />
-=======
-          <div className="flex items-center justify-center w-50 lg:w-[12rem] px-3 py-2 rounded-full uppercase gap-2 border-2 border-[#199b9d] text-black tracking-wide text-lg secondary-font font-semibold bg-white/60 backdrop-blur-sm">
-            <Sparkles className="w-5 h-5 text-[#199b9d]" />
->>>>>>> 6408d4d7aedc7b609f5f40bf0c6a1d205a34e3d7
             About Us
           </div>
 
@@ -139,7 +134,6 @@ const AboutUs = () => {
           {...fadeInUp(0.26)}
           className="flex flex-col justify-center items-center md:top-[4.2rem] top-[2rem] relative z-10 gap-8"
         >
-<<<<<<< HEAD
           <div className="relative w-full max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl">
             <div className="hidden md:block absolute -top-8 right-8 w-32 h-32 bg-[#199b9d]/10 rounded-full blur-2xl pointer-events-none" />
             <img
@@ -158,14 +152,6 @@ const AboutUs = () => {
               <StatsWithCountUp />
             </div>
           </div>
-=======
-          <div className="absolute lg:-top-8  lg:w-32 lg:h-32 bg-[#199b9d]/10 rounded-full blur-2xl" />
-          <img
-            src="https://img.freepik.com/premium-photo/chemical-industry-plant-workers_62972-41937.jpg"
-            alt="About Gourinex Industries"
-            className="rounded-3xl shadow-2xl lg:-right-8 border-4 border-white/20 hover:scale-105 transition-transform duration-500 relative z-10"
-          />
->>>>>>> 6408d4d7aedc7b609f5f40bf0c6a1d205a34e3d7
         </motion.div>
       </div>
     </section>
