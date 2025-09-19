@@ -239,7 +239,6 @@ const AboutUs = () => {
         </section>
       </FadeInWhenVisible>
 
-
       {/* Mission & Vision */}
       <section className="page-container py-12 w-full">
         <div className="mb-9 text-center lg:text-left">
@@ -256,20 +255,26 @@ const AboutUs = () => {
               className="flex flex-col lg:flex-row bg-white rounded-2xl shadow-lg overflow-hidden transform transition hover:-translate-y-1 hover:shadow-2xl"
             >
               <div className="relative lg:w-1/2 h-64 lg:h-auto">
-                <img src={slide.img} alt={slide.title} className="w-full h-full object-cover" />
+                <img
+                  src={slide.img}
+                  alt={slide.title}
+                  className="w-full h-full object-cover"
+                />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
               </div>
 
               <div className="p-8 lg:w-1/2 flex flex-col justify-center">
-                <h3 className="text-2xl lg:text-3xl font-bold mb-4 text-[#199b9d]">{slide.title}</h3>
-                <p className="text-base lg:text-lg text-gray-700 leading-relaxed">{slide.desc}</p>
+                <h3 className="text-2xl lg:text-3xl font-bold mb-4 text-[#199b9d]">
+                  {slide.title}
+                </h3>
+                <p className="text-base lg:text-lg text-gray-700 leading-relaxed">
+                  {slide.desc}
+                </p>
               </div>
             </div>
           ))}
         </div>
       </section>
-
-
 
       {/* Core Values */}
 
@@ -281,8 +286,9 @@ const AboutUs = () => {
             </h2>
 
             <p className="mx-auto text-base md:text-lg lg:text-xl text-gray-700 max-w-[900px] leading-relaxed mb-8">
-              At Gourinex Industries Pvt. Ltd., our foundation is built on values that drive performance,
-              guide relationships, and uphold responsibility — both to our customers and the world.
+              At Gourinex Industries Pvt. Ltd., our foundation is built on
+              values that drive performance, guide relationships, and uphold
+              responsibility — both to our customers and the world.
             </p>
 
             {/* grid: 1 col on mobile, 3 cols from md and up (tablet/laptop/desktop) */}
@@ -313,13 +319,12 @@ const AboutUs = () => {
         </div>
       </FadeInWhenVisible>
 
-
       {/* Why Us */}
       <motion.div
         variants={fadeIn("up", "spring", 0.4, 0.8)}
         className="page-container"
       >
-        <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d]  bg-clip-text text-transparent">
+        <h3 className="text-3xl md:mt-12 mt-4 lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d]  bg-clip-text text-transparent">
           Why Choose Gourinex?
         </h3>
 
@@ -394,8 +399,6 @@ const AboutUs = () => {
                     {item.desc}
                   </p>
                 </div>
-
-
               </div>
 
               {/* Description */}
