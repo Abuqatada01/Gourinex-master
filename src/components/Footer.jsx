@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 const Footer = () => {
   return (
     <footer className="relative mt-[7rem] lg:mt-[10rem] bg-black text-white">
-      {/* Get inn Touch Section - overlapping on black footer */}
+      {/* Get in Touch Section - overlapping on black footer */}
       <div className="absolute -top-24 left-1/2 transform -translate-x-1/2 w-[92%] md:w-[90%] bg-[#1381c4] rounded-md shadow-md px-6 py-8 md:py-10 lg:py-12">
         <div className="flex flex-col md:flex-row md:justify-between md:items-center text-center md:text-left gap-6">
           <div>
@@ -34,7 +34,7 @@ const Footer = () => {
         {/* Logo */}
         <div className="flex justify-start lg:justify-start mb-8">
           <img
-            src="/gourinexlogo.png"
+            src="/logowhite.png"
             alt="logo"
             className="h-12 sm:h-14 lg:h-16 object-contain"
           />
