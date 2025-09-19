@@ -241,7 +241,7 @@ const DesktopSustainability = ({ data, scrollRef }) => {
     // decide cardsCount: 4 on wide desktop, 3 on tablet/laptop
     const desired = cw >= 1400 ? 4 : 3;
     setCardsCount(desired);
-    const centerWidth = cw * 0.6; // 70% center to keep 15% left + 15% right
+    const centerWidth = cw * 0.65; // 70% center to keep 15% left + 15% right
     const cardW = Math.floor(centerWidth / desired);
     setCardWidthPx(cardW);
   }, []);
@@ -289,16 +289,16 @@ const DesktopSustainability = ({ data, scrollRef }) => {
 
   return (
     <div
-      className="bg-gray-100 w-full page-container flex flex-col justify-center items-center   font-sans text-gray-800"
+      className="bg-white w-full page-container flex flex-col justify-center items-center   font-sans text-gray-800"
       ref={containerRef}
     >
       <section
         id="sustainability"
-        className="w-full flex flex-col justify-center items-center py-16"
+        className="w-full bg-white flex flex-col justify-center items-center py-16"
       >
         <GradientHeading>Sustainability</GradientHeading>
 
-        <div className="relative w-full flex justify-center items-center">
+        <div className="relative bg-white w-full flex justify-center items-center">
           <button
             type="button"
             onClick={handleLeft}
@@ -360,7 +360,7 @@ const DesktopSustainability = ({ data, scrollRef }) => {
 
                 <div className="p-4 flex flex-col justify-between h-[220px]">
                   <div>
-                    <h3 className="text-base md:text-lg lg:text-xl font-semibold mb-2 break-words">
+                    <h3 className="text-base md:text-md lg:text-lg font-semibold mb-2 break-words">
                       {item.title}
                     </h3>
                     <p className="text-xs md:text-sm lg:text-base opacity-80 leading-relaxed line-clamp-3">
