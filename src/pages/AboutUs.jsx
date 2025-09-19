@@ -191,7 +191,7 @@ const AboutUs = () => {
             className="bg-white/10 text-left backdrop-blur-md rounded-2xl p-6 md:p-10  shadow-lg"
           >
             {/* Paragraph 1 */}
-            <p className="text-lg secondary-font md:text-xl leading-relaxed">
+            <p className="text-md secondary-font md:text-xl leading-relaxed">
               Empowering Industry Through Next-Gen Chemistry,&nbsp;
               <span className="font-bold">
                 Gourinex Industries Pvt. Ltd.
@@ -205,7 +205,7 @@ const AboutUs = () => {
             </p>
             <br />
             {/* Paragraph 2 */}
-            <p className="text-lg secondary-font md:text-xl leading-relaxed">
+            <p className="text-md secondary-font md:text-xl leading-relaxed">
               Inspired by our name{" "}
               <strong>“Gouri” (pure) + “Nex” (next)</strong>, we believe in
               creating the next generation of chemical solutions rooted in
@@ -219,7 +219,7 @@ const AboutUs = () => {
             </p>
             <br />
             {/* Paragraph 3 */}
-            <p className="text-lg secondary-font md:text-xl leading-relaxed">
+            <p className="text-md secondary-font md:text-xl leading-relaxed">
               Our flagship brands —{" "}
               <span className="font-bold">
                 GouriNex®, Kridsol®, and Gourilox®
@@ -239,69 +239,73 @@ const AboutUs = () => {
         </section>
       </FadeInWhenVisible>
 
+
       {/* Mission & Vision */}
-      <section className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 ">
+      <section className="page-container py-12 w-full">
         <div className="mb-9 text-center lg:text-left">
-          <h2 className="text-4xl lg:text-6xl h-[4.5rem] mb-2 overflow-hidden font-extrabold  bg-clip-text text-transparent bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7]">
+          <h2 className="text-3xl lg:text-5xl font-extrabold mb-2 text-transparent bg-clip-text bg-gradient-to-r from-[#1381c4] via-[#199b9d] to-[#b05bf7]">
             Creative power for good.
           </h2>
           <hr className="mt-4 border-gray-300 w-24 mx-auto lg:mx-0" />
         </div>
 
-        <div className="grid md:grid-cols-2 gap-10 w-full mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 w-full mx-auto">
           {slides.map((slide, i) => (
             <div
               key={i}
-              className="flex flex-col lg:w-[100%] md:flex-row bg-white rounded-2xl shadow-lg  overflow-hidden transform transition hover:-translate-y-1 hover:shadow-2xl hover:shadow-[#199b9d51] "
+              className="flex flex-col lg:flex-row bg-white rounded-2xl shadow-lg overflow-hidden transform transition hover:-translate-y-1 hover:shadow-2xl"
             >
-              <div className="relative md:w-1/2 h-64 md:h-auto">
-                <img
-                  src={slide.img}
-                  alt={slide.title}
-                  className="w-full h-full object-cover"
-                />
-                {/* Subtle gradient overlay for better text readability */}
+              <div className="relative lg:w-1/2 h-64 lg:h-auto">
+                <img src={slide.img} alt={slide.title} className="w-full h-full object-cover" />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
               </div>
-              <div className="p-8 md:w-1/2 flex flex-col justify-center">
-                <h3 className="text-3xl lg:text-4xl font-bold mb-4 text-[#199b9d]">
-                  {slide.title}
-                </h3>
-                <p className="text-lg secondary-font lg:text-xl secondary-fonttext-gray-700 leading-relaxed">
-                  {slide.desc}
-                </p>
+
+              <div className="p-8 lg:w-1/2 flex flex-col justify-center">
+                <h3 className="text-2xl lg:text-3xl font-bold mb-4 text-[#199b9d]">{slide.title}</h3>
+                <p className="text-base lg:text-lg text-gray-700 leading-relaxed">{slide.desc}</p>
               </div>
             </div>
           ))}
         </div>
       </section>
 
+
+
       {/* Core Values */}
 
       <FadeInWhenVisible>
         <div className="py-12 bg-gradient-to-br from-blue-50 via-teal-50 to-pink-50">
-          <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12 text-center">
-            <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
+          <div className="page-container text-center">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl primary-font uppercase font-bold mb-6 md:mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
               Core Values
             </h2>
-            <div className=" mx-auto text-center ">
-              <p className="text-lg secondary-font lg:text-xl secondary-font text-gray-700">
-                At Gourinex Industries Pvt. Ltd., our foundation is built on
-                values that drive performance, guide relationships, and uphold
-                responsibility — both to our customers and the world.
-              </p>
-            </div>
+
+            <p className="mx-auto text-base md:text-lg lg:text-xl text-gray-700 max-w-[900px] leading-relaxed mb-8">
+              At Gourinex Industries Pvt. Ltd., our foundation is built on values that drive performance,
+              guide relationships, and uphold responsibility — both to our customers and the world.
+            </p>
+
+            {/* grid: 1 col on mobile, 3 cols from md and up (tablet/laptop/desktop) */}
             <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
               {values.map((val, i) => (
                 <div
                   key={i}
-                  className={`rounded-lg p-6 flex flex-col items-center justify-center shadow-lg transform transition hover:scale-105 ${val.color}`}
+                  className={`rounded-lg p-2 flex flex-col items-center justify-start shadow-lg transform transition hover:scale-105 ${val.color}`}
                 >
-                  {val.icon}
-                  <h3 className="text-xl secondary-fontfont-bold mb-2">
+                  {/* icon wrapper — scales with breakpoints */}
+                  <div className="w-14 h-14 md:w-14 md:h-14 lg:w-18 lg:h-18 flex items-center justify-center rounded-full bg-white/20 mb-4">
+                    <div className="text-[22px] md:text-[24px] lg:text-[26px]">
+                      {val.icon}
+                    </div>
+                  </div>
+
+                  <h3 className="text-lg md:text-xl font-bold mb-2 secondary-font text-black text-center">
                     {val.title}
                   </h3>
-                  <p className="text-sm secondary-font">{val.desc}</p>
+
+                  <p className="text-sm md:text-base text-gray-800 text-center">
+                    {val.desc}
+                  </p>
                 </div>
               ))}
             </div>
@@ -309,10 +313,11 @@ const AboutUs = () => {
         </div>
       </FadeInWhenVisible>
 
+
       {/* Why Us */}
       <motion.div
         variants={fadeIn("up", "spring", 0.4, 0.8)}
-        className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12"
+        className="page-container"
       >
         <h3 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d]  bg-clip-text text-transparent">
           Why Choose Gourinex?
@@ -332,21 +337,21 @@ const AboutUs = () => {
               desc: "Backed by years of experience and strong industry references in chemistry, scale-up capability, and market-ready formulations.",
               icon: "🧠",
               bg: "from-blue-100 to-blue-100",
-              size: "lg:col-span-2 lg:row-span-1", // bigger block
+              size: "lg:col-span-3 lg:row-span-1", // bigger block
             },
             {
               title: "Infrastructure",
               desc: "Modern automation systems and labs for uncompromised throughput and quality.",
               icon: "🧰",
               bg: "from-amber-100 to-amber-100",
-              size: "lg:col-span-2 lg:row-span-1", // tall box
+              size: "lg:col-span-3 lg:row-span-1", // tall box
             },
             {
               title: "Agile & Customizable",
               desc: "Quickly adapt to diverse market needs — from textile pretreatment agents to agrochemical emulsifiers.",
               icon: "🔄",
               bg: "from-teal-100 to-teal-100",
-              size: "lg:col-span-2 lg:row-span-1",
+              size: "lg:col-span-3 lg:row-span-1",
             },
             {
               title: "Responsible Manufacturing",
@@ -361,14 +366,14 @@ const AboutUs = () => {
               desc: "We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier — we’re your long-term ally.We believe in growing with our partners. Our commitment to service, technical support, and co-development opportunities makes us more than just a supplier ",
               icon: "🤝",
               bg: "from-red-100 to-red-100",
-              size: "lg:col-span-3 lg:row-span-1", // wide box
+              size: "lg:col-span-6 md:col-span-2 ", // wide box
             },
           ].map((item, index) => (
             <motion.div
               key={index}
               variants={fadeIn("up", "spring", index * 0.1, 0.8)}
               whileHover={{ scale: 1.03, rotate: 0.5 }}
-              className={`relative p-4 h-auto rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 bg-gradient-to-br ${item.bg} text-white flex flex-col justify-between ${item.size}`}
+              className={`relative p-3 h-auto rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 bg-gradient-to-br ${item.bg} text-white flex flex-col justify-between ${item.size}`}
             >
               {/* Icon */}
               <div className=" ">
@@ -377,13 +382,20 @@ const AboutUs = () => {
                   <div className="text-3xl bg-white/20 rounded-lg p-2">
                     {item.icon}
                   </div>
-                  <h4 className="text-lg text-black secondary-font sm:text-xl lg:text-2xl font-bold">
+                  <h4 className="text-lg text-black secondary-font sm:text-lg md:text-md lg:text-xl font-bold">
                     {item.title}
                   </h4>
                 </div>
-                <p className="text-sm h-[14vh] lg:h-auto lg:overflow-auto overflow-scroll p-1 secondary-font text-black sm:text-base lg:text-lg secondary-font  leading-relaxed">
-                  {item.desc}
-                </p>
+                <div className="flex flex-col justify-between h-full">
+                  <p
+                    className="text-sm p-1 secondary-font text-black sm:text-base lg:text-lg leading-relaxed 
+               max-h-[7.75rem] overflow-y-auto md:max-h-none md:overflow-visible"
+                  >
+                    {item.desc}
+                  </p>
+                </div>
+
+
               </div>
 
               {/* Description */}
