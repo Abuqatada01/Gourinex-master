@@ -156,7 +156,7 @@ const IndustryDetail = () => {
                   {card.name}
                 </div>
 
-                <p className="text-sm -mt-3 secondary-font font-bold text-gray-800 mb-2">
+                <p className="text-sm -mt-3 secondary-font font-semibold sm:font-bold text-black mb-2">
                   {card.formula}
                 </p>
                 <p className="text-sm secondary-font text-gray-800 mb-4">
@@ -166,7 +166,7 @@ const IndustryDetail = () => {
                   <ul className="space-y-1 mb-4">
                     <p className="text-black text-sm secondary-font -mb-[1.5px] font-bold">
                       {" "}
-                      <strong className="">Benefits:</strong>
+                      <span className="font-semibold">Benefits:</span>
                     </p>
                     {card.benefits.map((b, i) => (
                       <li
