@@ -68,7 +68,7 @@ const Navbar = () => {
         initial={{ y: 0 }}
         animate={{ y: scrollDir === "down" ? -100 : 0 }}
         transition={{ duration: 0.4, ease: "easeInOut" }}
-        className="w-full fixed top-0 left-0 z-50 border-b border-gray-200 bg-white"
+        className="w-full fixed top-0 left-0 z-50 border-b border-gray-200 text-black bg-white"
       >
         <div className="max-w-screen-xl mx-auto px-4 md:px-6 py-2 flex justify-between items-center">
           {/* Logo */}
@@ -97,7 +97,12 @@ const Navbar = () => {
                     />
                   </button>
                   {isIndustryOpen && (
-                    <div className="absolute top-full left-0 mt-2 w-[90vw] md:w-[35rem] lg:w-[45rem] bg-white border rounded-lg shadow-lg p-4 flex flex-col md:flex-row gap-6 z-50">
+                    <div
+                      className="absolute top-full left-1/2 -translate-x-1/2 mt-2 
+   w-[90vw] md:w-[35rem] lg:w-[45rem] 
+  bg-white border rounded-lg shadow-lg 
+  p-4 flex flex-col md:flex-row gap-6 z-50"
+                    >
                       <ul className="space-y-2 flex-1 text-sm md:text-base lg:text-lg">
                         {industryOptions
                           .slice(0, 5)
