@@ -74,7 +74,7 @@ Strategically located near India’s leading textile clusters and agricultural b
   };
 
   return (
-    <div className="w-full min-h-screen bg-news-bg font-['Open_Sans']">
+    <div className="w-full bg-white min-h-screen bg-news-bg font-['Open_Sans']">
       {/* Hero Section */}
       <section className="relative h-[40vh] sm:h-[50vh] lg:h-[65vh] overflow-hidden">
         <img
