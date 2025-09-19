@@ -289,90 +289,90 @@ const industriesData = [
                     number: "+91 1234567890"
                 }
             },
-            {
-                category: "Nonionic surfactant / Non-ionic low foam emulsifier",
-                name: "Kridsol WK",
-                formula: "Non-Ionic Low foam wetting agent (Scouring & Dyeing)",
-                productDetails: "Non-ionic, low-foam wetting agent suitable for EC and EW formulations. Provides efficient wetting while preventing excess foaming during processing.",
-                benefits: ["Low foam generation", "Improves spreadability", "Uniform wetting on crop surfaces", "Enhances pesticide efficiency"],
-                tds: {
-                    fileLink: "",
-                    name: "TDS for Kridsol WK",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890"
-                }
-            },
-            {
-                category: "Oil & Wax removing emulsifier",
-                name: "Kridsol CB Deter",
-                formula: "Oil & Wax removing emulsifier",
-                productDetails: "A powerful oil/wax removing emulsifier and surface cleaner. Ideal for EC/EW systems and cleaning surfaces before formulation.",
-                benefits: ["Removes oils, waxes, and residues", "Improves emulsification efficiency", "Enhances cleaning of actives", "Increases product consistency"],
-                tds: {
-                    fileLink: "",
-                    name: "TDS for Kridsol CB Deter",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890"
-                }
-            },
-            {
-                category: "Pperoxide stabilizer cum Chelating Agent",
-                name: "Kridsol PSCA",
-                formula: "Peroxide stabilizer cum Chelating Agent (Bleaching)",
-                productDetails: "Dual-function chelating agent and peroxide stabiliser. Protects formulations from metal ion contamination and prevents peroxide degradation.",
-                benefits: ["Controls heavy metal ions", "Prevents agglomeration & sedimentation", "Increases formulation stability", "Extends product shelf life"],
-                tds: {
-                    fileLink: "",
-                    name: "TDS for Kridsol PSCA",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890"
-                }
-            },
-            {
-                category: "Buffering & stabilising agent / Neutraliser",
-                name: "Gourinex VS",
-                formula: "Buffering & stabilising agent / Neutraliser",
-                productDetails: "Buffering and stabilising agent designed for neutralising formulations and extending their storage stability. Ensures compatibility with sensitive actives.",
-                benefits: ["Neutralises pH variations", "Increases product stability", "Protects pH", "sensitive actives", "Reduces microbial contamination"],
-                tds: {
-                    fileLink: "",
-                    name: "TDS for Gourinex VS",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890"
-                }
-            },
-            {
-                category: "Peroxide stabilizer with pH buffering properties",
-                name: "Gourinex PSTAB",
-                formula: "Peroxide stabilizer with pH buffering properties",
-                productDetails: "Specialised peroxide stabiliser with pH buffering properties. Enhances compatibility and ensures optimum pH for maximum shelf life.",
-                benefits: ["Maintains ideal pH range", "Protects active ingredients from degradation", "Improves performance consistency", "Extends formulation life"],
-                tds: {
-                    fileLink: "",
-                    name: "TDS for Gourinex PSTAB",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890"
-                }
-            },
-            {
-                category: "Sequestering agent",
-                name: "Kridsol Quest",
-                formula: "Sequestering agent (Scouring, Bleaching)",
-                productDetails: "A high-performance sequestering agent to control heavy metal ion contamination in agrochemical formulations. Prevents precipitation and degradation of actives.",
-                benefits: ["Prevents unwanted precipitation", "Enhances clarity & stability", "Protects active efficacy", "Improves long", "term shelf life"],
-                tds: {
-                    fileLink: "",
-                    name: "TDS for Kridsol Quest",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890"
-                }
-            },
+            // {
+            //     category: "Nonionic surfactant / Non-ionic low foam emulsifier",
+            //     name: "Kridsol WK",
+            //     formula: "Non-Ionic Low foam wetting agent (Scouring & Dyeing)",
+            //     productDetails: "Non-ionic, low-foam wetting agent suitable for EC and EW formulations. Provides efficient wetting while preventing excess foaming during processing.",
+            //     benefits: ["Low foam generation", "Improves spreadability", "Uniform wetting on crop surfaces", "Enhances pesticide efficiency"],
+            //     tds: {
+            //         fileLink: "",
+            //         name: "TDS for Kridsol WK",
+            //         companies: "Available upon request",
+            //         email: "contact@gourinex.com",
+            //         number: "+91 1234567890"
+            //     }
+            // },
+            // {
+            //     category: "Oil & Wax removing emulsifier",
+            //     name: "Kridsol CB Deter",
+            //     formula: "Oil & Wax removing emulsifier",
+            //     productDetails: "A powerful oil/wax removing emulsifier and surface cleaner. Ideal for EC/EW systems and cleaning surfaces before formulation.",
+            //     benefits: ["Removes oils, waxes, and residues", "Improves emulsification efficiency", "Enhances cleaning of actives", "Increases product consistency"],
+            //     tds: {
+            //         fileLink: "",
+            //         name: "TDS for Kridsol CB Deter",
+            //         companies: "Available upon request",
+            //         email: "contact@gourinex.com",
+            //         number: "+91 1234567890"
+            //     }
+            // },
+            // {
+            //     category: "Pperoxide stabilizer cum Chelating Agent",
+            //     name: "Kridsol PSCA",
+            //     formula: "Peroxide stabilizer cum Chelating Agent (Bleaching)",
+            //     productDetails: "Dual-function chelating agent and peroxide stabiliser. Protects formulations from metal ion contamination and prevents peroxide degradation.",
+            //     benefits: ["Controls heavy metal ions", "Prevents agglomeration & sedimentation", "Increases formulation stability", "Extends product shelf life"],
+            //     tds: {
+            //         fileLink: "",
+            //         name: "TDS for Kridsol PSCA",
+            //         companies: "Available upon request",
+            //         email: "contact@gourinex.com",
+            //         number: "+91 1234567890"
+            //     }
+            // },
+            // {
+            //     category: "Buffering & stabilising agent / Neutraliser",
+            //     name: "Gourinex VS",
+            //     formula: "Buffering & stabilising agent / Neutraliser",
+            //     productDetails: "Buffering and stabilising agent designed for neutralising formulations and extending their storage stability. Ensures compatibility with sensitive actives.",
+            //     benefits: ["Neutralises pH variations", "Increases product stability", "Protects pH", "sensitive actives", "Reduces microbial contamination"],
+            //     tds: {
+            //         fileLink: "",
+            //         name: "TDS for Gourinex VS",
+            //         companies: "Available upon request",
+            //         email: "contact@gourinex.com",
+            //         number: "+91 1234567890"
+            //     }
+            // },
+            // {
+            //     category: "Peroxide stabilizer with pH buffering properties",
+            //     name: "Gourinex PSTAB",
+            //     formula: "Peroxide stabilizer with pH buffering properties",
+            //     productDetails: "Specialised peroxide stabiliser with pH buffering properties. Enhances compatibility and ensures optimum pH for maximum shelf life.",
+            //     benefits: ["Maintains ideal pH range", "Protects active ingredients from degradation", "Improves performance consistency", "Extends formulation life"],
+            //     tds: {
+            //         fileLink: "",
+            //         name: "TDS for Gourinex PSTAB",
+            //         companies: "Available upon request",
+            //         email: "contact@gourinex.com",
+            //         number: "+91 1234567890"
+            //     }
+            // },
+            // {
+            //     category: "Sequestering agent",
+            //     name: "Kridsol Quest",
+            //     formula: "Sequestering agent (Scouring, Bleaching)",
+            //     productDetails: "A high-performance sequestering agent to control heavy metal ion contamination in agrochemical formulations. Prevents precipitation and degradation of actives.",
+            //     benefits: ["Prevents unwanted precipitation", "Enhances clarity & stability", "Protects active efficacy", "Improves long", "term shelf life"],
+            //     tds: {
+            //         fileLink: "",
+            //         name: "TDS for Kridsol Quest",
+            //         companies: "Available upon request",
+            //         email: "contact@gourinex.com",
+            //         number: "+91 1234567890"
+            //     }
+            // },
         ],
     },
     {
