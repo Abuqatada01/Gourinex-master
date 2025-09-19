@@ -3,72 +3,113 @@ import { Link } from "react-router-dom";
 import { useInView } from "react-intersection-observer";
 
 // Lazy load icons
-const ShirtIcon = lazy(() => import("lucide-react").then((m) => ({ default: m.ShirtIcon })));
-const BrushCleaning = lazy(() => import("lucide-react").then((m) => ({ default: m.BrushCleaning })));
-const TreePalm = lazy(() => import("lucide-react").then((m) => ({ default: m.TreePalm })));
-const BrushIcon = lazy(() => import("lucide-react").then((m) => ({ default: m.BrushIcon })));
-const School2Icon = lazy(() => import("lucide-react").then((m) => ({ default: m.School2Icon })));
-const PaintBucket = lazy(() => import("lucide-react").then((m) => ({ default: m.PaintBucket })));
-const GlassWaterIcon = lazy(() => import("lucide-react").then((m) => ({ default: m.GlassWaterIcon })));
-const CarFront = lazy(() => import("lucide-react").then((m) => ({ default: m.CarFront })));
-const Box = lazy(() => import("lucide-react").then((m) => ({ default: m.Box })));
+const ShirtIcon = lazy(() =>
+  import("lucide-react").then((m) => ({ default: m.ShirtIcon }))
+);
+const BrushCleaning = lazy(() =>
+  import("lucide-react").then((m) => ({ default: m.BrushCleaning }))
+);
+const TreePalm = lazy(() =>
+  import("lucide-react").then((m) => ({ default: m.TreePalm }))
+);
+const BrushIcon = lazy(() =>
+  import("lucide-react").then((m) => ({ default: m.BrushIcon }))
+);
+const School2Icon = lazy(() =>
+  import("lucide-react").then((m) => ({ default: m.School2Icon }))
+);
+const PaintBucket = lazy(() =>
+  import("lucide-react").then((m) => ({ default: m.PaintBucket }))
+);
+const GlassWaterIcon = lazy(() =>
+  import("lucide-react").then((m) => ({ default: m.GlassWaterIcon }))
+);
+const CarFront = lazy(() =>
+  import("lucide-react").then((m) => ({ default: m.CarFront }))
+);
+const Box = lazy(() =>
+  import("lucide-react").then((m) => ({ default: m.Box }))
+);
 
-const IndustryCard = React.memo(({ icon: Icon, title, description, keyProducts, img, iconColor = "white" }) => {
-  const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.1 });
-  const [imageLoaded, setImageLoaded] = useState(false);
+const IndustryCard = React.memo(
+  ({
+    icon: Icon,
+    title,
+    description,
+    keyProducts,
+    img,
+    iconColor = "white",
+  }) => {
+    const { ref, inView } = useInView({ triggerOnce: true, threshold: 0.1 });
+    const [imageLoaded, setImageLoaded] = useState(false);
 
-  React.useEffect(() => {
-    if (!img) return;
-    const preload = new Image();
-    preload.src = img;
-    preload.onload = () => setImageLoaded(true);
-  }, [img]);
+    React.useEffect(() => {
+      if (!img) return;
+      const preload = new Image();
+      preload.src = img;
+      preload.onload = () => setImageLoaded(true);
+    }, [img]);
 
-  return (
-    <div
-      ref={ref}
-      className="relative w-full h-[10rem] md:h-[13rem] lg:h-[18rem] rounded-2xl overflow-hidden shadow-md hover:shadow-lg 
+    return (
+      <div
+        ref={ref}
+        className="relative w-full h-[10rem] md:h-[13rem] lg:h-[18rem] rounded-2xl overflow-hidden shadow-md hover:shadow-lg 
                  transition flex items-center justify-center text-center group"
-    >
-      <Link
-        to={`/industry/${title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
-        className="block w-full h-full"
       >
-        {/* Background Image */}
-        {img && (
-          <div
-            className="absolute inset-0 bg-cover bg-center filter blur-[3px] scale-110"
-            style={{ backgroundImage: `url(${img})` }}
-          />
-        )}
-        {/* Dark Overlay */}
-        <div className="absolute inset-0 bg-black/60" />
-
-        {/* Default Content */}
-        <div className="relative z-10 p-2 flex flex-col items-center justify-center gap-2 md:gap-3 transition-opacity duration-300 group-hover:opacity-0">
-          {Icon && (
-            <div className="w-10 h-10 md:w-12 md:h-12 lg:w-16 lg:h-16 p-2 border border-white flex items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
-              <Icon className="w-5 h-5 md:w-6 md:h-6 lg:w-10 lg:h-10" stroke="none" fill={iconColor} />
-            </div>
+        <Link
+          to={`/industry/${title.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`}
+          className="block w-full h-full"
+        >
+          {/* Background Image */}
+          {img && (
+            <div
+              className="absolute inset-0 bg-cover bg-center filter blur-[3px] scale-110"
+              style={{ backgroundImage: `url(${img})` }}
+            />
           )}
-          <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-white drop-shadow-lg">{title}</h3>
-          <p className="text-xs md:text-sm lg:text-base font-normal text-white/90 drop-shadow line-clamp-3">{description}</p>
-        </div>
+          {/* Dark Overlay */}
+          <div className="absolute inset-0 bg-black/60" />
 
-        {/* Hover Content */}
-        <div className="absolute inset-0 flex items-center justify-center bg-blue-600/90 text-white px-4 md:px-6 text-sm md:text-base lg:text-lg opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-          <ul className="grid grid-cols-2 gap-x-4 gap-y-1 list-disc list-inside text-left">
-            {keyProducts.split("|").map((product, idx) => (
-              <li key={idx} className="text-xs md:text-sm lg:text-base">
-                {product.trim()}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </Link>
-    </div>
-  );
-});
+          {/* Default Content */}
+          <div className="relative z-10 p-2 flex flex-col items-center justify-center gap-2 md:gap-3 transition-opacity duration-300 group-hover:opacity-0">
+            {Icon && (
+              <div className="w-10 h-10 md:w-12 md:h-12 lg:w-16 lg:h-16 p-2 border border-white flex items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
+                <Icon
+                  className="w-5 h-5 md:w-6 md:h-6 lg:w-10 lg:h-10"
+                  stroke="none"
+                  fill={iconColor}
+                />
+              </div>
+            )}
+            <h3 className="text-lg md:text-xl lg:text-2xl font-bold text-white drop-shadow-lg">
+              {title}
+            </h3>
+            <p className="text-xs md:text-sm lg:text-base font-normal text-white/90 drop-shadow line-clamp-3">
+              {description}
+            </p>
+          </div>
+
+          {/* Hover Content */}
+          <div
+            className="absolute inset-0 flex items-center justify-center bg-blue-600/90 text-white px-4 md:px-2
+             opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+          >
+            <ul className="grid grid-cols-2 gap-x-4 gap-y-2 list-outside justify-items-center place-items-center p-0 m-0">
+              {keyProducts.split("|").map((product, idx) => (
+                <ul
+                  key={idx}
+                  className="text-xs md:text-sm lg:text-sm  max-w-[180px] break-words"
+                >
+                  {product.trim()}
+                </ul>
+              ))}
+            </ul>
+          </div>
+        </Link>
+      </div>
+    );
+  }
+);
 
 IndustryCard.displayName = "IndustryCard";
 
