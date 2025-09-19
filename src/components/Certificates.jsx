@@ -135,12 +135,7 @@ const Certificates = () => {
                 className={`flex flex-col items-center justify-center flex-shrink-0 rounded-xl p-2`}
                 style={{ minWidth: 130 }}
               >
-                <img
-                  src={cert.src}
-                  alt={cert.alt}
-                  loading="lazy"
-                  className="w-28 h-28 object-contain"
-                />
+                <img src={cert.src} alt={cert.alt} loading="lazy" className="w-28 h-28 object-contain" />
                 <p className="mt-3 text-sm secondary-font text-gray-800 font-semibold text-center whitespace-nowrap">
                   {cert.alt}
                 </p>
@@ -155,12 +150,7 @@ const Certificates = () => {
                 style={{ minWidth: 130 }}
                 aria-hidden
               >
-                <img
-                  src={cert.src}
-                  alt=""
-                  loading="lazy"
-                  className="w-28 h-28 object-contain"
-                />
+                <img src={cert.src} alt="" loading="lazy" className="w-28 h-28 object-contain" />
                 <p className="mt-3 text-sm secondary-font text-gray-800 font-semibold text-center whitespace-nowrap">
                   {cert.alt}
                 </p>
