@@ -118,17 +118,17 @@ const sustainabilitySections = [
 ];
 
 const ScrollableRow = ({ topics, onCardClick }) => (
-  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 mt-6">
+  <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 mt-4">
     {topics.map((topic, i) => (
       <div
         key={i}
         onClick={() => onCardClick(topic)}
-        className="bg-[#F5F8F6] text-center rounded-lg border shadow-md border-green-900 p-4 cursor-pointer transition-transform duration-200 hover:shadow-xl hover:scale-[1.02]"
+        className="bg-[#F5F8F6] text-center rounded-lg border shadow-md border-green-900 p-2 cursor-pointer transition-transform duration-200 hover:shadow-xl hover:scale-[1.02]"
       >
-        <h3 className="text-lg lg:text-[25px] secondary-font font-semibold text-gray-800 mb-2">
+        <h3 className="text-sm md:text-md lg:text-lg secondary-font font-semibold text-gray-800 mb-2">
           {topic.title}
         </h3>
-        <p className="text-sm secondary-font text-gray-600 leading-relaxed">
+        <p className="text-xs md:text-xs text-left lg:text-sm secondary-font text-gray-600 leading-relaxed">
           {topic.short}
         </p>
       </div>
@@ -216,17 +216,17 @@ const SustainabilityPage = () => {
             >
               <img
                 src={section.img}
-                className="w-full md:w-2/6 rounded-lg shadow-lg object-cover"
+                className="w-full md:w-3/6 rounded-lg shadow-lg object-cover"
                 alt={section.title}
               />
               <div className="w-full md:w-3/5">
-                <h2 className="text-2xl  secondary-font sm:text-3xl md:text-4xl font-semibold text-[#199b9d] ">
+                <h2 className="text-lg  secondary-font sm:text-lg md:text-xl lg:text-2xl font-semibold text-[#199b9d] ">
                   {section.title}
                 </h2>
-                <p className="text-gray-900 font-bold text-base sm:text-lg secondary-font mt-1 italic">
+                <p className="text-gray-900 text-md  secondary-font sm:text-ms md:text-lg lg:text-xl font-semibold italic">
                   {section.TagLine}
                 </p>
-                <p className="text-gray-600 text-sm sm:text-base md:text-lg secondary-font leading-relaxed mt-3">
+                <p className="text-gray-600 text-sm sm:text-base md:text-sm secondary-font leading-relaxed mt-1">
                   {section.description}
                 </p>
                 <ScrollableRow
