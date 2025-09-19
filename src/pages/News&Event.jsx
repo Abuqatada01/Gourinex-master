@@ -62,127 +62,135 @@ Strategically located near India’s leading textile clusters and agricultural b
     },
   ];
 
+  // helper for scrolling events container
+  const scrollEvents = (direction = "left") => {
+    const el = document.getElementById("events-scroll");
+    if (!el) return;
+    const amount = Math.max(el.clientWidth * 0.6, 320);
+    el.scrollBy({
+      left: direction === "left" ? -amount : amount,
+      behavior: "smooth",
+    });
+  };
+
   return (
     <div className="w-full min-h-screen bg-news-bg font-['Open_Sans']">
       {/* Hero Section */}
-      <section className="relative lg:h-[70vh] h-[50vh] overflow-hidden">
+      <section className="relative h-[40vh] sm:h-[50vh] lg:h-[65vh] overflow-hidden">
         <img
           src="https://i.pinimg.com/1200x/2d/35/f2/2d35f20051925e4fbd4f47aea1bee900.jpg"
           alt="News banner"
-          className="absolute inset-0 mt-4 md:mt-[5rem] w-full h-full object-cover"
+          className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/20"></div>
-        <div className="absolute bottom-4 left-8 lg:left-35 md:bottom-8 md:left-8 z-10 max-w-4xl">
+        <div className="absolute bottom-6 left-6 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
             animate="show"
-            className="text-3xl bg-[#1381c4] px-4 pb-4 pt-5 relative text-center text-white  sm:text-4xl md:text-5xl primary-font uppercase lg:text-5xl font-bold mb- tracking-tight rounded-md"
+            className="text-2xl sm:text-4xl lg:text-5xl font-bold bg-[#1381c4] px-4 py-3 relative text-center text-white uppercase rounded-md"
           >
             News And Events
           </motion.h2>
         </div>
       </section>
 
-      <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12">
+      <div className="max-w-[1400px] mx-auto px-4 py-12">
         {/* Events Section */}
         <div className="">
-          <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
+          <h2 className="text-2xl sm:text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
             Events
           </h2>
 
-          <div className="relative px-6 lg:px-[3rem] ">
+          <div className="relative px-2 lg:px-6">
             {/* Scroll Buttons */}
             <button
-              onClick={() =>
-                document
-                  .getElementById("events-scroll")
-                  .scrollBy({ left: -320, behavior: "smooth" })
-              }
-              className="absolute left-0 -translate-y-1/2 top-1/2 z-10 p-2 bg-[#199b9d] text-black rounded-full shadow-md hover:bg-white hover:text-[#199b9d] transition"
+              onClick={() => scrollEvents("left")}
+              aria-label="Scroll left"
+              className="absolute left-0 top-1/2 -translate-y-1/2 z-10 p-2 bg-[#199b9d] text-black rounded-full shadow-md hover:bg-white hover:text-[#199b9d] transition hidden md:flex"
             >
               <ChevronLeft />
             </button>
             <button
-              onClick={() =>
-                document
-                  .getElementById("events-scroll")
-                  .scrollBy({ left: 320, behavior: "smooth" })
-              }
-              className="absolute right-0 -translate-y-1/2 top-1/2 z-10 p-2 bg-[#199b9d] text-black rounded-full shadow-md hover:bg-white hover:text-[#199b9d] transition"
+              onClick={() => scrollEvents("right")}
+              aria-label="Scroll right"
+              className="absolute right-0 top-1/2 -translate-y-1/2 z-10 p-2 bg-[#199b9d] text-black rounded-full shadow-md hover:bg-white hover:text-[#199b9d] transition hidden md:flex"
             >
               <ChevronRight />
             </button>
 
-            {/* Event Cards */}
+            {/* Event Cards Container */}
             <div
               id="events-scroll"
-              className="flex overflow-x-auto w-full gap-8 lg:gap-6 px-2 scrollbar-hide [&::-webkit-scrollbar]:hidden scroll-smooth snap-x snap-mandatory"
+              className="flex overflow-x-auto gap-6 px-2 py-4 snap-x snap-mandatory scroll-smooth [&::-webkit-scrollbar]:hidden scrollbar-hide"
             >
               {events.map((event, index) => (
-                <div
+                <article
                   key={index}
-                  className="flex-1 justify-center h-[42vh] items-start min-w-[85%] sm:min-w-[60%] lg:min-w-[32%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-6 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
+                  className="min-w-[90%] sm:min-w-[60%] md:min-w-[45%] lg:min-w-[32%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-4 flex flex-col sm:flex-row gap-4 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
                 >
-                  <div className="w-full flex flex-col justify-center items-center sm:w-[45%] lg:w-[40%] h-[200px] lg:h-[260px] rounded-xl overflow-hidden">
+                  <div className="w-full sm:w-[40%] lg:w-[38%] h-[160px] sm:h-[180px] md:h-[200px] lg:h-[220px] rounded-xl overflow-hidden flex items-center justify-center bg-white">
                     <img
                       src={event.icon}
                       alt={event.title}
-                      className="h-auto text-black w-full object-cover"
+                      className="w-full h-full object-contain"
                     />
                   </div>
-                  <div className="flex-1 flex flex-col items-start justify-center">
-                    {/* <img src={event.icon} className="h-[10vh] " /> */}
-                    <h3 className="font-semibold text-black text-lg secondary-font lg:text-xl secondary-fontmb-2">
+
+                  <div className="flex-1 flex flex-col justify-center">
+                    <h3 className="font-semibold text-black text-base md:text-lg lg:text-xl mb-2">
                       {event.title}
                     </h3>
-                    <p className="text-sm secondary-font text-gray-600 mb-1">
+                    <p className="text-xs md:text-sm text-gray-600 mb-1">
                       {event.date}
                     </p>
-                    <p className="text-sm secondary-font text-gray-600 mb-2">
+                    <p className="text-xs md:text-sm text-gray-600 mb-3">
                       {event.venue}
                     </p>
-                    <p className="text-sm secondary-font bg-[#199b9d] text-white p-2 leading-relaxed">
+                    <p className="text-xs md:text-sm bg-[#199b9d] text-white p-2 rounded leading-relaxed">
                       {event.description}
                     </p>
                   </div>
-                </div>
+                </article>
               ))}
             </div>
           </div>
         </div>
 
         {/* News Section */}
-        <div className="lg:mx-[5rem] 2xl:mx-[6rem] mx-auto px-4 py-12">
-          <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
+        <div className="mt-12">
+          <h2 className="text-2xl sm:text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d] bg-clip-text text-transparent">
             News
           </h2>
 
-          {news.map((item, index) => (
-            <div
-              key={index}
-              className="flex flex-col h-[80vh] lg:h-[45vh] lg:flex-row gap-8  p-3 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300"
-            >
-              <div className="w-full lg:w-[46%] h-[250px] sm:h-[300px] lg:h-[43vh] lg:-m-2 rounded-xl overflow-hidden">
-                <img
-                  src={item.image}
-                  alt={item.title}
-                  className="w-full text-black h-full object-cover"
-                />
-              </div>
-              <div className="flex-1 flex flex-col justify-start">
-                <h3 className="font-semibold text-lg secondary-font lg:text-xl secondary-fontmb-2 text-black">
-                  {item.title}
-                </h3>
-                <p className="text-sm secondary-font text-gray-500 mb-4">
-                  {item.date}
-                </p>
-                <p className="text-sm h-[13rem] lg:h-[19rem] cursor-all-scroll secondary-font overflow-y-scroll sm:text-base lg:text-lg text-black leading-relaxed whitespace-pre-line  custom-scrollbar">
-                  {item.content}
-                </p>
-              </div>
-            </div>
-          ))}
+          <div className="flex flex-col gap-8">
+            {news.map((item, index) => (
+              <article
+                key={index}
+                className="flex flex-col lg:flex-row gap-6 p-4 rounded-2xl border border-gray-200 bg-[#F5F8F6] shadow-md hover:shadow-xl transition-all duration-300"
+              >
+                <div className="w-full lg:w-[45%] h-[220px] sm:h-[260px] lg:h-auto rounded-xl overflow-hidden">
+                  <img
+                    src={item.image}
+                    alt={item.title}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+
+                <div className="flex-1 flex flex-col">
+                  <h3 className="font-semibold text-base md:text-lg lg:text-xl text-black mb-2">
+                    {item.title}
+                  </h3>
+                  <p className="text-xs md:text-sm text-gray-500 mb-4">
+                    {item.date}
+                  </p>
+                  <div className="text-sm md:text-base lg:text-lg text-black leading-relaxed overflow-y-auto max-h-[260px] lg:max-h-[360px] whitespace-pre-line custom-scrollbar">
+                    {item.content}
+                  </div>
+                </div>
+              </article>
+            ))}
+          </div>
         </div>
       </div>
     </div>
