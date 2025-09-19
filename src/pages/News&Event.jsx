@@ -127,7 +127,7 @@ Strategically located near India’s leading textile clusters and agricultural b
               {events.map((event, index) => (
                 <article
                   key={index}
-                  className="min-w-[90%] sm:min-w-[60%] md:min-w-[45%] lg:min-w-[32%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-4 flex flex-col sm:flex-row gap-4 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
+                  className="min-w-[90%] sm:min-w-[60%] md:min-w-[45%] lg:min-w-[32%] bg-[#F5F8F6] border border-gray-200 rounded-2xl p-4 flex flex-col justify-center items-center sm:flex-row gap-4 shadow-md hover:shadow-xl transition-all duration-300 snap-start"
                 >
                   <div className="w-full sm:w-[40%] lg:w-[38%] h-[160px] sm:h-[180px] md:h-[200px] lg:h-[220px] rounded-xl overflow-hidden flex items-center justify-center bg-white">
                     <img
