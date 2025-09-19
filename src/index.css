@@ -1,10 +1,24 @@
 @import "tailwindcss";
 @import 'keen-slider/keen-slider.min.css';
+/* index.css (or your global stylesheet) */
+/* index.css */
+@layer utilities {
+  .page-container {
+    @apply w-full mx-auto px-4; /* mobile default */
+  }
+  @media (min-width: 768px) {
+    .page-container {
+      padding-left: 7%;
+      padding-right: 7%;
+    }
+  }
+}
+
 
 html {
   scroll-behavior: smooth;
   /* color: #EFF3DF !important; */
-  background-color: #ffffff;
+  background-color: #ffffff00;
 }
 
 /* Hide only the page scrollbar */
@@ -132,10 +146,16 @@ body::-webkit-scrollbar {
 .secondary-font {
   font-family: "Work Sans", sans-serif;
   font-optical-sizing: auto;
-  font-weight: 500;
-  font-style: normal;
+  
   text-size-adjust: inherit
 }
+
+  .page-container {
+     w-full
+      mx-auto 
+      px-4 md:px-[15%] lg:px-[15%];
+  }
+
 
 .primary-gradient {
   background: linear-gradient(135deg, #199b9d 0%, #1381c4 100%);
