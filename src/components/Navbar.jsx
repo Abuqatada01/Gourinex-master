@@ -70,7 +70,7 @@ const Navbar = () => {
         transition={{ duration: 0.4, ease: "easeInOut" }}
         className="w-full fixed top-0 left-0 z-50 border-b border-gray-200 text-black bg-white"
       >
-        <div className="max-w-screen-xl mx-auto px-4 md:px-6 py-2 flex justify-between items-center">
+        <div className="max-w-screen-xl mx-auto px-2 lg:px-0 md:px-8 py-2 flex justify-between items-center">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2">
             <img
