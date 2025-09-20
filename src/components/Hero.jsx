@@ -37,7 +37,7 @@ const Hero = () => {
 
   return (
     <section
-      className="relative xl:px-10 md:px-7 w-full overflow-hidden"
+      className="relative 2xl:px-28 xl:px-10 md:px-7 w-full overflow-hidden"
       /* make hero height responsive: taller on large screens */
     >
       {/* Make the hero occupy a large portion of viewport height while remaining
