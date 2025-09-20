@@ -83,7 +83,7 @@ Strategically located near India’s leading textile clusters and agricultural b
           className="absolute inset-0 w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-black/20"></div>
-        <div className="absolute bottom-6 left-6 z-10 max-w-4xl">
+        <div className="absolute bottom-6 xl:left-10 2xl:left-[10rem] left-6 z-10 max-w-4xl">
           <motion.h2
             variants={fadeIn("up", "tween", 0.1, 0.4)}
             initial="hidden"
