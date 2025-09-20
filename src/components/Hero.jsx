@@ -37,7 +37,7 @@ const Hero = () => {
 
   return (
     <section
-      className="relative xl:px-8 w-full overflow-hidden"
+      className="relative xl:px-10 md:px-7 w-full overflow-hidden"
       /* make hero height responsive: taller on large screens */
     >
       {/* Make the hero occupy a large portion of viewport height while remaining
@@ -68,7 +68,7 @@ const Hero = () => {
           - Use responsive padding and responsive text sizes
       */}
       <div
-        className="relative z-10 flex items-center h-[50vh] md:h-[65vh] lg:h-[85vh] px-4 md:px-8 lg:px-12"
+        className="relative z-10 flex items-center h-[50vh] md:h-[50vh] lg:h-[60vh] xl:h-[70vh] px-4 md:px-8 lg:px-12"
         aria-hidden={false}
       >
         <motion.div
@@ -82,7 +82,7 @@ const Hero = () => {
                - max-w-[85%] on mobile/tablet -> leaves ~15% right whitespace
                - lg:max-w-[80%] on large screens -> still within 15-20% target
           */
-          className="max-w-[85%] lg:max-w-[80%] w-full"
+          className="max-w-[80%] lg:max-w-[75%] w-full"
           style={{
             /* tighter left positioning on large screens */
             paddingLeft: 0,
