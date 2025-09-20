@@ -343,7 +343,7 @@ const AboutUs = () => {
               icon: "🧠",
               bg: "from-blue-100 to-blue-100",
               size: "lg:col-span-3 lg:row-span-1", // bigger block
-              height: "h-[180px]",
+              height: "h-[180px] lg:h-[160px] md:h-[180px] ",
             },
             {
               title: "Infrastructure",
@@ -351,7 +351,7 @@ const AboutUs = () => {
               icon: "🧰",
               bg: "from-amber-100 to-amber-100",
               size: "lg:col-span-3 lg:row-span-1", // tall box
-              height: "h-[180px]",
+              height: "h-[180px] lg:h-[160px] md:h-[170px]",
             },
             {
               title: "Agile & Customizable",
@@ -359,7 +359,7 @@ const AboutUs = () => {
               icon: "🔄",
               bg: "from-teal-100 to-teal-100",
               size: "lg:col-span-3 lg:row-span-1",
-              height: "h-[180px]",
+              height: "h-[180px] lg:h-[160px] md:h-[170px]",
             },
             {
               title: "Responsible Manufacturing",
@@ -367,7 +367,7 @@ const AboutUs = () => {
               icon: "🌱",
               bg: "from-purple-100 to-purple-100",
               size: "lg:col-span-3 lg:row-span-1",
-              height: "h-[180px]",
+              height: "h-[180px] lg:h-[160px] md:h-[170px]",
             },
 
             {
@@ -376,7 +376,7 @@ const AboutUs = () => {
               icon: "🤝",
               bg: "from-red-100 to-red-100",
               size: "lg:col-span-6 md:col-span-2 ", // wide box
-              height: "h-[200px] md:h-[220px] ",
+              height: "h-[200px] lg:h-[180px] md:h-[200px] ",
             },
           ].map((item, index) => (
             <motion.div
