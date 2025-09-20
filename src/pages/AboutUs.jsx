@@ -191,7 +191,7 @@ const AboutUs = () => {
             className="bg-white/10 text-left backdrop-blur-md rounded-2xl p-6 md:p-10  shadow-lg"
           >
             {/* Paragraph 1 */}
-            <p className="text-md secondary-font md:text-xl leading-relaxed">
+            <p className="text-sm secondary-font md:text-xl leading-relaxed">
               Empowering Industry Through Next-Gen Chemistry,&nbsp;
               <span className="font-bold">
                 Gourinex Industries Pvt. Ltd.
@@ -299,8 +299,8 @@ const AboutUs = () => {
                   className={`rounded-lg p-2 flex flex-col items-center justify-start shadow-lg transform transition hover:scale-105 ${val.color}`}
                 >
                   {/* icon wrapper — scales with breakpoints */}
-                  <div className="w-14 h-14 md:w-14 md:h-14 lg:w-18 lg:h-18 flex items-center justify-center rounded-full bg-white/20 mb-4">
-                    <div className="text-[22px] md:text-[24px] lg:text-[26px]">
+                  <div className="w-14 h-14 md:w-14 md:h-14 lg:w-18 lg:h-18 flex items-center justify-center rounded-full bg-white/20 -mb-1">
+                    <div className="text-[22px] md:text-[24px] mt-2 lg:text-[26px]">
                       {val.icon}
                     </div>
                   </div>
@@ -343,6 +343,7 @@ const AboutUs = () => {
               icon: "🧠",
               bg: "from-blue-100 to-blue-100",
               size: "lg:col-span-3 lg:row-span-1", // bigger block
+              height: "h-[180px]",
             },
             {
               title: "Infrastructure",
@@ -350,6 +351,7 @@ const AboutUs = () => {
               icon: "🧰",
               bg: "from-amber-100 to-amber-100",
               size: "lg:col-span-3 lg:row-span-1", // tall box
+              height: "h-[180px]",
             },
             {
               title: "Agile & Customizable",
@@ -357,6 +359,7 @@ const AboutUs = () => {
               icon: "🔄",
               bg: "from-teal-100 to-teal-100",
               size: "lg:col-span-3 lg:row-span-1",
+              height: "h-[180px]",
             },
             {
               title: "Responsible Manufacturing",
@@ -364,6 +367,7 @@ const AboutUs = () => {
               icon: "🌱",
               bg: "from-purple-100 to-purple-100",
               size: "lg:col-span-3 lg:row-span-1",
+              height: "h-[180px]",
             },
 
             {
@@ -372,18 +376,18 @@ const AboutUs = () => {
               icon: "🤝",
               bg: "from-red-100 to-red-100",
               size: "lg:col-span-6 md:col-span-2 ", // wide box
+              height: "h-[200px] md:h-[220px] ",
             },
           ].map((item, index) => (
             <motion.div
               key={index}
               variants={fadeIn("up", "spring", index * 0.1, 0.8)}
               whileHover={{ scale: 1.03, rotate: 0.5 }}
-              className={`relative p-3 h-auto rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 bg-gradient-to-br ${item.bg} text-white flex flex-col justify-between ${item.size}`}
+              className={`relative p-3 rounded-2xl shadow-md hover:shadow-2xl transition-all duration-300 bg-gradient-to-br ${item.bg} text-white flex flex-col justify-between ${item.size} ${item.height}`}
             >
-              {/* Icon */}
-              <div className=" ">
-                <div className="flex items-center gap-1 ">
-                  {" "}
+              {/* Icon & Title */}
+              <div>
+                <div className="flex items-center gap-1">
                   <div className="text-3xl bg-white/20 rounded-lg p-2">
                     {item.icon}
                   </div>
@@ -391,17 +395,15 @@ const AboutUs = () => {
                     {item.title}
                   </h4>
                 </div>
+
+                {/* Description */}
                 <div className="flex flex-col justify-between h-full">
-                  <p
-                    className="text-sm p-1 secondary-font text-black sm:text-base lg:text-lg leading-relaxed 
-               max-h-[7.75rem] overflow-y-auto md:max-h-none md:overflow-visible"
-                  >
-                    {item.desc}
+                  <p className="text-sm p-1 secondary-font text-black sm:text-base lg:text-lg leading-relaxed max-h-[7.75rem] overflow-y-auto md:max-h-none md:overflow-visible">
+                    {" "}
+                    {item.desc}{" "}
                   </p>
                 </div>
               </div>
-
-              {/* Description */}
             </motion.div>
           ))}
         </div>
