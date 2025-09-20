@@ -71,38 +71,29 @@ const IndustryCard = React.memo(
           <div className="absolute inset-0 bg-black/60" />
 
           {/* Default Content */}
-          <div
-            className="relative w-full max-w-sm mx-auto bg-gradient-to-br from-[#1381c4] to-[#199b9d] rounded-xl shadow-lg overflow-hidden group"
-            onMouseEnter={() => setIsHovered(true)}
-            onMouseLeave={() => setIsHovered(false)}
-            onTouchStart={() => setIsHovered(!isHovered)}
-          >
-            <div className="p-6 flex flex-col items-center text-center transition-all duration-300">
-              {Icon && (
-                <div className="w-16 h-16 p-3 border-2 border-white flex items-center justify-center rounded-full bg-white/20 backdrop-blur-sm mb-4">
-                  <Icon className="w-8 h-8" stroke="none" fill={iconColor} />
-                </div>
-              )}
-
-              <h3 className="text-xl font-bold text-white drop-shadow-lg mb-2">
-                {title}
-              </h3>
-
-              <p
-                className={`text-white text-sm transition-all duration-300 overflow-hidden
-          ${isHovered ? "max-h-32 opacity-100" : "max-h-0 opacity-0"} 
-          md:max-h-32 md:opacity-100`}
-              >
-                {description}
-              </p>
-
-              {/* Mobile-only indicator */}
-              <div className="mt-3 md:hidden">
-                <span className="text-xs text-white/80">
-                  {isHovered ? "Tap to close" : "Tap for details"}
-                </span>
+          <div className="relative z-10 p-2 flex flex-col items-center mt-4 lg:mt-8 md:mt-4 justify-center gap-2 md:gap-1 transition-opacity duration-300 group-hover:opacity-0">
+            {Icon && (
+              <div className="w-8 h-8 md:w-12 md:h-12 lg:w-16 lg:h-16 p-2 border border-white flex items-center justify-center rounded-full bg-white/20 backdrop-blur-sm">
+                <Icon
+                  className="w-5 h-5 md:w-6 md:h-6 lg:w-10 lg:h-10"
+                  stroke="none"
+                  fill={iconColor}
+                />
               </div>
-            </div>
+            )}
+
+            <h3 className="text-sm ms:text-[15px] md:text-[15px] lg:text-xl font-bold text-white drop-shadow-lg">
+              {title}
+            </h3>
+
+            {/* ✅ Always hidden on small devices, shows on hover */}
+            <p
+              className="opacity-0 md:opacity-100 group-hover:opacity-100 text-xs md:text-sm lg:text-base font-normal text-white/90 drop-shadow 
+             line-clamp-3 md:line-clamp-3 lg:line-clamp-4 overflow-hidden 
+             transition-all duration-300"
+            >
+              {description}
+            </p>
           </div>
 
           {/* Hover Content */}
