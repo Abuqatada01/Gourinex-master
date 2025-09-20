@@ -30,7 +30,7 @@ const Footer = () => {
       <div className="pt-36 sm:pt-40 lg:pt-40 md:pt-25" />
 
       {/* Main Footer */}
-      <div className="mx-auto px-6 md:px-10 lg:px-20 xl:px-32">
+      <div className="mx-auto px-6 md:px-12 lg:px-8 xl:px-20">
         {/* Logo */}
         <div className="flex justify-start lg:justify-start mb-8">
           <img
@@ -41,7 +41,7 @@ const Footer = () => {
         </div>
 
         {/* Footer Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 xl:gap-[10rem] ">
           {/* Corporate Office */}
           <div>
             <h2 className="text-lg sm:text-xl font-semibold text-[#1381c4]">
