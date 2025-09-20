@@ -27,10 +27,10 @@ const Footer = () => {
       </div>
 
       {/* Spacer for overlap */}
-      <div className="pt-36 sm:pt-40 lg:pt-44" />
+      <div className="pt-36 sm:pt-40 lg:pt-40 md:pt-25" />
 
       {/* Main Footer */}
-      <div className="mx-auto px-6 lg:px-20 xl:px-32">
+      <div className="mx-auto px-6 md:px-10 lg:px-20 xl:px-32">
         {/* Logo */}
         <div className="flex justify-start lg:justify-start mb-8">
           <img
@@ -131,8 +131,10 @@ const Footer = () => {
       </div>
 
       {/* Bottom Line */}
-      <div className="border-t border-gray-700 py-4 text-center text-xs sm:text-sm text-gray-400 mt-10">
-        ©2025 Gourinex. All Rights Reserved. Designed By Greens Media
+      <div className="border-t border-gray-700 py-4 text-center text-xs sm:text-sm text-gray-400 mt-5">
+        <a href="https://www.greensmedia.co.in">
+          ©2025 Gourinex. All Rights Reserved. Designed By Greens Media
+        </a>
       </div>
     </footer>
   );
