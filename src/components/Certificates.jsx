@@ -108,7 +108,7 @@ const Certificates = () => {
     <section className="w-full py-10 bg-gradient-to-r from-[#1381c4] via-[#46c6f0] to-[#7dd3fc] flex items-center justify-center px-6">
       <div className="w-full max-w-[1550px] bg-white rounded-2xl shadow-xl flex flex-col items-center gap-10 px-6 lg:px-14 py-12">
         {/* Heading */}
-        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-10 bg-gradient-to-r from-[#108bd7] to-[#199b9d]  bg-clip-text text-transparent">
+        <h2 className="text-3xl lg:text-5xl primary-font uppercase font-bold text-center mb-3 bg-gradient-to-r from-[#108bd7] to-[#199b9d]  bg-clip-text text-transparent">
           Certificates
         </h2>
 
@@ -135,7 +135,12 @@ const Certificates = () => {
                 className={`flex flex-col items-center justify-center flex-shrink-0 rounded-xl p-2`}
                 style={{ minWidth: 130 }}
               >
-                <img src={cert.src} alt={cert.alt} loading="lazy" className="w-28 h-28 object-contain" />
+                <img
+                  src={cert.src}
+                  alt={cert.alt}
+                  loading="lazy"
+                  className="w-28 h-28 object-contain"
+                />
                 <p className="mt-3 text-sm secondary-font text-gray-800 font-semibold text-center whitespace-nowrap">
                   {cert.alt}
                 </p>
@@ -150,7 +155,12 @@ const Certificates = () => {
                 style={{ minWidth: 130 }}
                 aria-hidden
               >
-                <img src={cert.src} alt="" loading="lazy" className="w-28 h-28 object-contain" />
+                <img
+                  src={cert.src}
+                  alt=""
+                  loading="lazy"
+                  className="w-28 h-28 object-contain"
+                />
                 <p className="mt-3 text-sm secondary-font text-gray-800 font-semibold text-center whitespace-nowrap">
                   {cert.alt}
                 </p>
