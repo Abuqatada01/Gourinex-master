@@ -135,7 +135,7 @@ const AboutUs = () => {
           className="flex flex-col justify-center items-center md:top-[4.2rem] top-[2rem] relative z-10 gap-8"
         >
           <div className="relative w-full max-w-sm sm:max-w-md md:max-w-lg lg:max-w-xl xl:max-w-2xl">
-            <div className="hidden md:block absolute -top-8 right-8 w-32 h-32 bg-[#199b9d]/10 rounded-full blur-2xl pointer-events-none" />
+            <div className="hidden md:block absolute -top-5 right-8 w-32 h-32 bg-[#199b9d]/10 rounded-full blur-2xl pointer-events-none" />
             <img
               src="https://img.freepik.com/premium-photo/chemical-industry-plant-workers_62972-41937.jpg"
               alt="Gourinex Industries plant and team"
