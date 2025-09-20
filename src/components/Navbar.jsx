@@ -70,9 +70,9 @@ const Navbar = () => {
         transition={{ duration: 0.4, ease: "easeInOut" }}
         className="w-full fixed top-0 left-0 z-50 border-b border-gray-200 text-black bg-white"
       >
-        <div className="max-w-screen-xl mx-auto px-2 lg:px-0 md:px-8 py-2 flex justify-between items-center">
+        <div className="max-w-screen-2xl mx-auto 2xl:px px-2 lg:px-0 md:px-8 py-2 flex justify-between items-center">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-2">
+          <Link to="/" className="flex items-start 2xl:-ml-8 gap-2">
             <img
               src="/logo-01.png"
               alt="Gourinex Logo"
@@ -99,9 +99,9 @@ const Navbar = () => {
                   {isIndustryOpen && (
                     <div
                       className="absolute top-full left-1/2 -translate-x-1/2 mt-2 
-   w-[90vw] md:w-[35rem] lg:w-[45rem] 
-  bg-white border rounded-lg shadow-lg 
-  p-4 flex flex-col md:flex-row gap-6 z-50"
+                       w-[90vw] md:w-[35rem] lg:w-[45rem] 
+                     bg-white border rounded-lg shadow-lg 
+                        p-4 flex flex-col md:flex-row gap-6 z-50"
                     >
                       <ul className="space-y-2 flex-1 text-sm md:text-base lg:text-lg">
                         {industryOptions
@@ -112,10 +112,10 @@ const Navbar = () => {
                                 to={`/industry/${title
                                   .toLowerCase()
                                   .replace(/[^a-z0-9]+/g, "-")}`}
-                                className="flex items-center gap-2 border p-2 rounded-lg hover:bg-gray-100 transition"
+                                className="flex items-center gap-2 border p-2 rounded-lg hover:bg-[#199b9d] hover:text-white transition group"
                                 onClick={() => setIsIndustryOpen(false)}
                               >
-                                <Icon className="w-4 h-4 text-black" />
+                                <Icon className="w-4 h-4 text-black group-hover:text-white transition-colors" />
                                 {title}
                               </Link>
                             </li>
@@ -130,10 +130,10 @@ const Navbar = () => {
                                 to={`/industry/${title
                                   .toLowerCase()
                                   .replace(/[^a-z0-9]+/g, "-")}`}
-                                className="flex items-center gap-2 border p-2 rounded-lg hover:bg-gray-100 transition"
+                                className="flex items-center gap-2 border p-2 rounded-lg hover:bg-[#199b9d] hover:text-white transition group"
                                 onClick={() => setIsIndustryOpen(false)}
                               >
-                                <Icon className="w-4 h-4 text-black" />
+                                <Icon className="w-4 h-4 text-black group-hover:text-white transition-colors" />
                                 {title}
                               </Link>
                             </li>
