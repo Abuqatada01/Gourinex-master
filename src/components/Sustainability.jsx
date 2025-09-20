@@ -76,7 +76,7 @@ const GradientHeading = ({ children, className = "" }) => {
   };
   return (
     <h2
-      className={`primary-font uppercase font-bold text-center mb-6 md:mb-10 leading-tight tracking-tight ${className}`}
+      className={`primary-font mt-2 md:mt-5 uppercase font-bold text-center mb-4 md:mb-8 leading-tight tracking-tight ${className}`}
       style={style}
     >
       {children}
@@ -85,133 +85,97 @@ const GradientHeading = ({ children, className = "" }) => {
 };
 
 /* -------------------------
-   Mobile stacked (<=480px)
+   Mobile (stacked)
    ------------------------- */
 const MobileSustainability = ({ data }) => {
-  const scrollerRef = useRef(null);
-  const pointerState = useRef({ active: false, startX: 0, scrollLeft: 0 });
+  const scrollRef = useRef(null);
+  const intervalRef = useRef(null);
+  const AUTOSCROLL_MAX = 3; // threshold (change if you want)
 
-  useEffect(() => {
-    const scroller = scrollerRef.current;
-    if (!scroller) return;
-    scroller.style.WebkitOverflowScrolling = "touch";
-    scroller.style.touchAction = "pan-x";
+  // visibleCount on mobile is basically 1 card — keep it explicit
+  const visibleCountMobile = 1;
+  const shouldAuto =
+    data &&
+    (data.length <= AUTOSCROLL_MAX || visibleCountMobile <= AUTOSCROLL_MAX);
 
-    const down = (e) => {
-      pointerState.current.active = true;
-      pointerState.current.startX = e.clientX;
-      pointerState.current.scrollLeft = scroller.scrollLeft;
-      document.body.style.userSelect = "none";
-      try {
-        scroller.setPointerCapture(e.pointerId);
-      } catch {}
-    };
-    const move = (e) => {
-      if (!pointerState.current.active) return;
-      const dx = e.clientX - pointerState.current.startX;
-      scroller.scrollLeft = pointerState.current.scrollLeft - dx;
-    };
-    const up = (e) => {
-      pointerState.current.active = false;
-      document.body.style.userSelect = "";
-      try {
-        scroller.releasePointerCapture(e.pointerId);
-      } catch {}
-    };
-
-    scroller.addEventListener("pointerdown", down);
-    scroller.addEventListener("pointermove", move);
-    window.addEventListener("pointerup", up);
-    return () => {
-      scroller.removeEventListener("pointerdown", down);
-      scroller.removeEventListener("pointermove", move);
-      window.removeEventListener("pointerup", up);
-    };
+  const computeStep = useCallback(() => {
+    const scroller = scrollRef.current;
+    if (!scroller) return 0;
+    return scroller.clientWidth; // one page
   }, []);
 
-  const scrollByCard = (dir) => {
-    const scroller = scrollerRef.current;
-    if (!scroller) return;
-    const card = scroller.querySelector(".snap-center");
-    const gap = 16;
-    const distance = card
-      ? card.clientWidth + gap
-      : scroller.clientWidth * 0.95;
-    scroller.scrollBy({
-      left: dir === "left" ? -distance : distance,
-      behavior: "smooth",
-    });
-  };
+  const startAutoScroll = useCallback(() => {
+    if (!shouldAuto) return;
+    if (intervalRef.current) return;
+    // don't start until DOM ref available
+    if (!scrollRef.current) return;
+
+    intervalRef.current = setInterval(() => {
+      const scroller = scrollRef.current;
+      if (!scroller) return;
+      scroller.scrollBy({ left: computeStep(), behavior: "smooth" });
+      if (
+        scroller.scrollLeft + scroller.clientWidth >=
+        scroller.scrollWidth - 6
+      ) {
+        scroller.scrollTo({ left: 0, behavior: "auto" });
+      }
+    }, 1500);
+  }, [shouldAuto, computeStep]);
+
+  const stopAutoScroll = useCallback(() => {
+    if (intervalRef.current) {
+      clearInterval(intervalRef.current);
+      intervalRef.current = null;
+    }
+  }, []);
+
+  useEffect(() => {
+    // start once mounted / whenever shouldAuto changes
+    startAutoScroll();
+    return stopAutoScroll;
+  }, [startAutoScroll, stopAutoScroll, shouldAuto]);
 
   return (
-    <section className="w-full px-6 py-8 relative">
-      <button
-        type="button"
-        aria-label="Previous"
-        onClick={() => scrollByCard("left")}
-        className="absolute left-3 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-[#199b9d]/90 text-white shadow-md"
-      >
-        <ChevronLeft size={20} />
-      </button>
-      <button
-        type="button"
-        aria-label="Next"
-        onClick={() => scrollByCard("right")}
-        className="absolute right-3 top-1/2 -translate-y-1/2 z-20 p-3 rounded-full bg-[#199b9d]/90 text-white shadow-md"
-      >
-        <ChevronRight size={20} />
-      </button>
-
+    <section className="w-full px-6 py-8 relative bg-white">
       <div
-        ref={scrollerRef}
-        className="flex gap-16 w-full shadow-lg overflow-x-auto scrollbar-hide"
-        style={{
-          paddingLeft: "15vw",
-          paddingRight: "15vw",
-          scrollSnapType: "x mandatory",
-          WebkitOverflowScrolling: "touch",
-        }}
+        ref={scrollRef}
+        className="flex gap-6 overflow-x-auto scrollbar-hide snap-x snap-mandatory w-full px-4"
+        onMouseEnter={stopAutoScroll}
+        onMouseLeave={startAutoScroll}
+        onTouchStart={stopAutoScroll}
+        onTouchEnd={startAutoScroll}
+        aria-label="Sustainability carousel (mobile)"
       >
         {data.map((item, idx) => (
           <article
             key={idx}
-            className=" rounded-2xl shadow-md overflow-hidden flex-shrink-0 snap-center"
+            className="flex-shrink-0 w-[80%] md:w-[60%] bg-white rounded-2xl shadow-md snap-center overflow-hidden"
             aria-label={item.title}
-            style={{ maxWidth: "100%", boxSizing: "border-box" }}
           >
             <Link to={`/sustainability#${item.link}`}>
-              <div
-                style={{ width: "100%", height: "11rem", overflow: "hidden" }}
-              >
+              <div className="h-48 overflow-hidden rounded-t-2xl">
                 <img
                   src={item.image}
                   alt={item.title}
-                  style={{
-                    width: "100%",
-                    height: "100%",
-                    objectFit: "cover",
-                    display: "block",
-                  }}
+                  className="w-full h-full object-cover"
                   loading="lazy"
                   decoding="async"
                 />
               </div>
             </Link>
-
             <div className="p-4">
-              <h3 className="text-lg font-semibold mb-2 break-words">
-                {item.title}
-              </h3>
+              <h3 className="text-base font-semibold mb-2">{item.title}</h3>
               <p className="text-sm opacity-80 leading-relaxed">
                 {item.description}
               </p>
-              <div className="mt-4">
+              <div className="mt-3">
                 <Link
                   to={`/sustainability#${item.link}`}
                   className="inline-flex items-center text-sm font-semibold text-[#1381c4] hover:underline"
                 >
                   Read More
-                  <ArrowUpRight size={18} className="ml-2 rotate-45" />
+                  <ArrowUpRight size={16} className="ml-2 rotate-45" />
                 </Link>
               </div>
             </div>
@@ -223,25 +187,22 @@ const MobileSustainability = ({ data }) => {
 };
 
 /* -------------------------
-   Desktop carousel (tablet+)
-   - shows 3 cards for <= 1399px
-   - shows 4 cards for >= 1400px
-   - center area uses 15% left + 15% right whitespace
+   Desktop (tablet+)
    ------------------------- */
 const DesktopSustainability = ({ data, scrollRef }) => {
   const containerRef = useRef(null);
   const [cardWidthPx, setCardWidthPx] = useState(0);
-  const [cardsCount, setCardsCount] = useState(3);
+  const [visibleCount, setVisibleCount] = useState(3);
+  const intervalRef = useRef(null);
+  const AUTOSCROLL_MAX = 3; // threshold (change if you want)
 
-  // compute card width and desired number of cards based on container width
   const computeLayout = useCallback(() => {
     const container = containerRef.current;
     if (!container) return;
     const cw = container.clientWidth;
-    // decide cardsCount: 4 on wide desktop, 3 on tablet/laptop
-    const desired = cw >= 1400 ? 4 : 3;
-    setCardsCount(desired);
-    const centerWidth = cw * 0.65; // 70% center to keep 15% left + 15% right
+    const desired = cw >= 1400 ? 4 : 3; // how many cards we try to show in center area
+    setVisibleCount(desired);
+    const centerWidth = cw * 0.65;
     const cardW = Math.floor(centerWidth / desired);
     setCardWidthPx(cardW);
   }, []);
@@ -252,65 +213,103 @@ const DesktopSustainability = ({ data, scrollRef }) => {
     if (containerRef.current) ro.observe(containerRef.current);
     window.addEventListener("resize", computeLayout);
     return () => {
-      ro.disconnect();
+      try {
+        ro.disconnect();
+      } catch {}
       window.removeEventListener("resize", computeLayout);
     };
   }, [computeLayout]);
 
-  // distance = card width + gap
   const computeDistance = useCallback(() => {
-    const gap = 28; // tailwind gap-6
+    const gap = 28; // gap between cards
     return cardWidthPx ? cardWidthPx + gap : 400;
   }, [cardWidthPx]);
 
-  const handleLeft = useCallback(() => {
-    const scroller = scrollRef.current;
-    if (!scroller) return;
-    scroller.scrollBy({ left: -computeDistance(), behavior: "smooth" });
-  }, [scrollRef, computeDistance]);
+  // Start auto if total items <= AUTOSCROLL_MAX OR visibleCount <= AUTOSCROLL_MAX
+  const shouldAuto =
+    data && (data.length <= AUTOSCROLL_MAX || visibleCount <= AUTOSCROLL_MAX);
 
-  const handleRight = useCallback(() => {
-    const scroller = scrollRef.current;
-    if (!scroller) return;
-    scroller.scrollBy({ left: computeDistance(), behavior: "smooth" });
-  }, [scrollRef, computeDistance]);
+  const startAutoScroll = useCallback(() => {
+    if (!shouldAuto) return;
+    if (intervalRef.current) return;
+    if (!scrollRef.current) return; // wait for the DOM node
 
-  // keyboard accessibility
+    intervalRef.current = setInterval(() => {
+      const scroller = scrollRef.current;
+      if (!scroller) return;
+
+      scroller.scrollBy({ left: computeDistance(), behavior: "smooth" });
+
+      if (
+        scroller.scrollLeft + scroller.clientWidth >=
+        scroller.scrollWidth - 6
+      ) {
+        scroller.scrollTo({ left: 0, behavior: "auto" });
+      }
+    }, 1500);
+  }, [shouldAuto, computeDistance, scrollRef]);
+
+  const stopAutoScroll = useCallback(() => {
+    if (intervalRef.current) {
+      clearInterval(intervalRef.current);
+      intervalRef.current = null;
+    }
+  }, []);
+
+  useEffect(() => {
+    startAutoScroll();
+    return stopAutoScroll;
+  }, [startAutoScroll, stopAutoScroll, shouldAuto, cardWidthPx]);
+
   useEffect(() => {
     const scroller = scrollRef.current;
     if (!scroller) return;
     const onKey = (e) => {
-      if (e.key === "ArrowLeft") handleLeft();
-      if (e.key === "ArrowRight") handleRight();
+      if (e.key === "ArrowLeft")
+        scroller.scrollBy({ left: -computeDistance(), behavior: "smooth" });
+      if (e.key === "ArrowRight")
+        scroller.scrollBy({ left: computeDistance(), behavior: "smooth" });
     };
     scroller.addEventListener("keydown", onKey);
     return () => scroller.removeEventListener("keydown", onKey);
-  }, [scrollRef, handleLeft, handleRight]);
+  }, [scrollRef, computeDistance]);
 
   return (
     <div
-      className="bg-white w-full page-container flex flex-col justify-center items-center   font-sans text-gray-800"
+      className="bg-white w-full page-container flex flex-col justify-center items-center"
       ref={containerRef}
     >
       <section
         id="sustainability"
-        className="w-full bg-white flex flex-col justify-center items-center py-16"
+        className="w-full flex flex-col justify-center items-center py-6"
       >
         <GradientHeading>Sustainability</GradientHeading>
 
-        <div className="relative bg-white w-full flex justify-center items-center">
+        <div className="relative w-full flex justify-center items-center">
           <button
-            type="button"
-            onClick={handleLeft}
+            onClick={() => {
+              const scroller = scrollRef.current;
+              if (!scroller) return;
+              scroller.scrollBy({
+                left: -computeDistance(),
+                behavior: "smooth",
+              });
+            }}
             aria-label="Scroll left"
-            className="absolute -left-14 md:-left-12 lg:left-[6%] xl:-left-14 top-1/2 -translate-y-1/2 z-10 p-3  rounded-full bg-[#199b9d] text-white hover:bg-white hover:text-[#199b9d] shadow-md"
+            className="absolute -left-14 md:-left-12 lg:left-[6%] xl:-left-14 top-1/2 -translate-y-1/2 z-10 p-3 rounded-full bg-[#199b9d] text-white hover:bg-white hover:text-[#199b9d] shadow-md"
           >
             <ChevronLeft size={20} />
           </button>
 
           <button
-            type="button"
-            onClick={handleRight}
+            onClick={() => {
+              const scroller = scrollRef.current;
+              if (!scroller) return;
+              scroller.scrollBy({
+                left: computeDistance(),
+                behavior: "smooth",
+              });
+            }}
             aria-label="Scroll right"
             className="absolute right-4 md:-right-12 lg:right-[6%] xl:-right-14 top-1/2 -translate-y-1/2 z-10 p-3 rounded-full bg-[#199b9d] text-white hover:bg-white hover:text-[#199b9d] shadow-md"
           >
@@ -322,61 +321,51 @@ const DesktopSustainability = ({ data, scrollRef }) => {
             tabIndex={0}
             className="flex gap-6 py-4 overflow-x-auto scrollbar-hide"
             style={{
-              // paddingLeft: "5vw",
-              // paddingRight: "5vw",
-              scrollPaddingLeft: "5vw",
-              scrollPaddingRight: "5vw",
               scrollSnapType: "x mandatory",
               WebkitOverflowScrolling: "touch",
             }}
-            aria-label="Sustainability carousel"
+            onMouseEnter={stopAutoScroll}
+            onMouseLeave={startAutoScroll}
+            aria-label="Sustainability carousel (desktop)"
           >
             {data.map((item, index) => (
               <div
                 key={index}
-                className="group flex-shrink-0 bg-white rounded-2xl md:mr-4  shadow-md overflow-visible hover:scale-105 hover:shadow-xl transition-transform duration-300 snap-start"
+                className="group overflow-hidden h-auto flex-shrink-0 bg-white rounded-2xl shadow-md  hover:scale-105 hover:shadow-xl transition-transform duration-300 snap-start"
                 style={{
                   minWidth: cardWidthPx ? `${cardWidthPx}px` : "23.33vw",
                   maxWidth: cardWidthPx ? `${cardWidthPx}px` : "23.33vw",
-                  boxSizing: "border-box",
                   scrollSnapAlign: "center",
                 }}
               >
                 <Link to={`/sustainability#${item.link}`}>
-                  <div
-                    className="w-full"
-                    style={{ height: "12rem", overflow: "hidden" }}
-                  >
+                  <div style={{ height: "10rem", overflow: "hidden" }}>
                     <img
                       src={item.image}
                       alt={item.title}
-                      className="w-full h-full object-cover rounded-t-2xl transition-transform duration-500"
-                      style={{ display: "block" }}
+                      className="w-full h-full object-cover rounded-t-2xl"
                       loading="lazy"
                       decoding="async"
                     />
                   </div>
                 </Link>
 
-                <div className="p-4 flex flex-col justify-between h-[220px]">
+                <div className="px-4 flex flex-col justify-center items-start ">
                   <div>
-                    <h3 className="text-base md:text-md lg:text-lg font-semibold mb-2 break-words">
+                    <h3 className="text-base lg:text-lg font-semibold mb-2">
                       {item.title}
                     </h3>
-                    <p className="text-xs md:text-sm lg:text-base opacity-80 leading-relaxed line-clamp-3">
+                    <p className="text-sm lg:text-base opacity-80 leading-relaxed">
                       {item.description}
                     </p>
                   </div>
-                  <div className="mt-4">
+                  <div className="mb-2 relative bottom-0">
                     <Link
                       to={`/sustainability#${item.link}`}
-                      className="flex items-center text-xs md:text-sm lg:text-base font-semibold text-[#1381c4] hover:underline"
+                      className="flex items-center text-sm lg:text-base font-semibold text-[#1381c4] hover:underline"
                     >
                       Read More
-                      <ArrowUpRight
-                        size={20}
-                        className="ml-1 md:ml-2 rotate-45"
-                      />
+                      <ArrowUpRight size={20} className="ml-2 rotate-45" />
                     </Link>
                   </div>
                 </div>
