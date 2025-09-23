@@ -6,9 +6,9 @@ import Navbar from "./components/Navbar";
 function Layout() {
   return (
     <>
-      <Navbar />
+      {/* <Navbar /> */}
       <Outlet />
-      <Footer />
+      {/* <Footer /> */}
     </>
   );
 }
