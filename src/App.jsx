@@ -7,6 +7,7 @@ import Certificates from "./components/Certificates";
 import Sustainability from "./components/Sustainability";
 import Footer from "./components/Footer";
 import { ReactLenis } from "lenis/react";
+import ComingSoon from "./components/ComingSoon";
 
 function App() {
   const lenisRef = useRef();
@@ -35,12 +36,13 @@ function App() {
         autoRaf: false, // since we manage raf manually
       }}
     >
-      <Navbar />
+      {/* <Navbar />
       <Hero />
       <Industries />
       <Certificates />
       <Sustainability />
-      <Footer />
+      <Footer /> */}
+      <ComingSoon />
     </ReactLenis>
   );
 }
