@@ -1,5 +1,12 @@
+<<<<<<< HEAD
 import React, { Suspense, lazy } from "react";
 import ReactDOM from "react-dom/client";
+=======
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App.jsx";
+import "./index.css";
+>>>>>>> 3285f7f069571137757ef670408887e9c9f97583
 import {
   Route,
   RouterProvider,
@@ -7,6 +14,7 @@ import {
   createRoutesFromElements,
 } from "react-router-dom";
 import Layout from "./Layout.jsx";
+<<<<<<< HEAD
 import "./index.css";
 
 // Lazy load pages
@@ -25,10 +33,21 @@ const Loader = () => (
     Loading...
   </div>
 );
+=======
+import Home from "./pages/Home.jsx";
+import AboutUs from "./pages/AboutUs.jsx";
+import ContactUs from "./pages/ContactUs.jsx";
+import NewsEvents from "./pages/News&Event.jsx";
+import Sustainability from "./pages/Sustainability.jsx";
+import Industry from "./pages/Industry.jsx";
+import IndustriesCards from "./components/IndustriesCards.jsx";
+import IndustryDetail from "./pages/IndustryDetail.jsx";
+>>>>>>> 3285f7f069571137757ef670408887e9c9f97583
 
 const router = createBrowserRouter(
   createRoutesFromElements(
     <Route path="/" element={<Layout />}>
+<<<<<<< HEAD
       <Route
         index
         element={
@@ -93,6 +112,16 @@ const router = createBrowserRouter(
           </Suspense>
         }
       />
+=======
+      <Route path="" element={<Home />} />
+      <Route path="/about-us" element={<AboutUs />} />
+      <Route path="/industry" element={<Industry />} />
+      <Route path="/sustainability" element={<Sustainability />} />
+      <Route path="/news-&-events" element={<NewsEvents />} />
+      <Route path="/contact" element={<ContactUs />} />
+      <Route path="/industrys" element={<IndustriesCards />} />
+      <Route path="/industry/:slug" element={<IndustryDetail />} />
+>>>>>>> 3285f7f069571137757ef670408887e9c9f97583
     </Route>
   )
 );
