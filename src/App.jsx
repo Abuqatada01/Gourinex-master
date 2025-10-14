@@ -37,13 +37,13 @@ function App() {
         autoRaf: false, // since we manage raf manually
       }}
     >
-      {/* <Navbar />
+      <Navbar />
       <Hero />
       <Industries />
       <Certificates />
       <Sustainability />
-      <Footer /> */}
-      <ComingSoon />
+      <Footer />
+      {/* <ComingSoon /> */}
     </ReactLenis>
   );
 }

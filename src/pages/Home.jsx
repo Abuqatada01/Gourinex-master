@@ -10,13 +10,13 @@ import ComingSoon from "../components/ComingSoon";
 export default function Home() {
   return (
     <>
-      {/* <Navbar />
+      <Navbar />
       <Hero />
       <AboutUs />
       <Industries />
       <Certificates />
-      <Sustainability /> */}
-      <ComingSoon />
+      <Sustainability />
+      {/* <ComingSoon /> */}
     </>
   );
 }
