@@ -1,6 +1,5 @@
 {
-  "name": "sameer-agency",
-  "private": true,
+  "name": "gourinex-master",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
@@ -14,21 +13,11 @@
     "framer-motion": "^12.23.12",
     "gsap": "^3.13.0",
     "keen-slider": "^6.8.6",
-<<<<<<< HEAD
-    "lenis": "^1.3.9",
-=======
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
     "lucide-react": "^0.536.0",
     "react": "^19.1.0",
     "react-dom": "^19.1.0",
     "react-fast-marquee": "^1.6.5",
-<<<<<<< HEAD
-    "react-intersection-observer": "^9.16.0",
     "react-router-dom": "^7.7.1",
-    "recharts": "^3.1.2",
-=======
-    "react-router-dom": "^7.7.1",
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
     "tailwind-scrollbar-hide": "^4.0.0",
     "tailwindcss": "^4.1.11"
   },
@@ -43,8 +32,4 @@
     "globals": "^16.3.0",
     "vite": "^7.0.4"
   }
-<<<<<<< HEAD
 }
-=======
-}
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
