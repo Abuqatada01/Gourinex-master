@@ -1,7 +1,6 @@
 @import "tailwindcss";
 @import 'keen-slider/keen-slider.min.css';
 
-<<<<<<< HEAD
 /* index.css (or your global stylesheet) */
 /* index.css */
 @layer utilities {
@@ -61,18 +60,6 @@ body::-webkit-scrollbar {
 }
 
 
-=======
-html {
-  scroll-behavior: smooth;
-  /* color: #EFF3DF !important; */
-  background-color: #ffffff;
-}
-
-::-webkit-scrollbar {
-  display: none;
-}
-
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
 /* div {
   background-color: #1f3624;
   color: #EFF3DF;
@@ -88,11 +75,6 @@ html {
   line-height: 1.5;
   font-weight: 400;
 
-<<<<<<< HEAD
-
-=======
-  color-scheme: light dark;
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
   /* color: #EFF3DF !important;
   background-color: #1f3624; */
 
@@ -167,7 +149,6 @@ html {
   color: #E6E6E6;
 } */
 
-<<<<<<< HEAD
 .primary-font {
   font-family: "League Spartan", sans-serif;
   font-optical-sizing: auto;
@@ -197,8 +178,6 @@ html {
   background: linear-gradient(135deg, rgba(25, 155, 157, 0.2), rgba(19, 129, 196, 0.2));
 }
 
-=======
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
 .primary-bg {
   background-color: #ffff;
 }
@@ -318,8 +297,4 @@ button:focus-visible {
   button {
     background-color: #f9f9f9;
   }
-<<<<<<< HEAD
 } */
-=======
-} */
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
