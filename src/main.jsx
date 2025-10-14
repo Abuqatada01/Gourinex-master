@@ -1,4 +1,4 @@
-import React from "react";
+import React, { Suspense, lazy } from "react";
 import ReactDOM from "react-dom/client";
 import App from "./App.jsx";
 import "./index.css";
@@ -17,6 +17,7 @@ import Sustainability from "./pages/Sustainability.jsx";
 import Industry from "./pages/Industry.jsx";
 import IndustriesCards from "./components/IndustriesCards.jsx";
 import IndustryDetail from "./pages/IndustryDetail.jsx";
+import { Loader } from "lucide-react";
 
 const router = createBrowserRouter(
   createRoutesFromElements(

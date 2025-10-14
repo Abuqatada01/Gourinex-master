@@ -6,7 +6,8 @@ import Industries from "./components/Industries";
 import Certificates from "./components/Certificates";
 import Sustainability from "./components/Sustainability";
 import Footer from "./components/Footer";
-import { ReactLenis } from "lenis/react";
+import Lenis from "@studio-freight/lenis/types";
+
 import ComingSoon from "./components/ComingSoon";
 
 function App() {
