@@ -12,11 +12,7 @@ const IndustriesCards = () => {
         {industriesData.map((industry, index) => (
           <Link to={`/industry/${index}`} key={index}>
             <div className="bg-white border border-gray-200 shadow-md rounded-2xl p-6 hover:shadow-lg transition duration-300 flex flex-col cursor-pointer">
-<<<<<<< HEAD
               <h2 className="text-2xl secondary-font font-semibold mb-4 text-green-700">
-=======
-              <h2 className="text-2xl font-semibold mb-4 text-green-700">
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
                 {industry.industry}
               </h2>
 

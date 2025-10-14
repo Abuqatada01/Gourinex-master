@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 
 
 const industriesData = [
@@ -119,65 +118,11 @@ const industriesData = [
                     email: "contact@gourinex.com",
                     number: "+91 1234567890"
                 }
-=======
-const industriesData = [
-    {
-        industry: "Textile, Pretreatment & Finishing",
-        description:
-            "Our specialty chemicals for the textile industry are engineered to deliver superior performance throughout the entire production cycle, from pretreatment and dyeing to final finishing. We focus on enhancing fabric quality, increasing process efficiency, and ensuring sustainability. Our solutions provide exceptional absorbency, vibrant color fastness, and a soft, luxurious feel, all while adhering to strict environmental standards.",
-        image: "/images/textile-industry.jpg",
-        cards: [
-            {
-                category: "Textile",
-                name: "TexPro Ultra - Textile",
-                formula:
-                    "Advanced surfactants and wetting agents optimized for deep penetration in both natural and synthetic fibers.",
-                productDetails:
-                    "Delivers even wetting and uniform dye uptake. Improves fabric whiteness and ensures minimum re-deposition of impurities, suitable for all textile processes.",
-                tds: {
-                    fileLink: "/tds/texpro_ultra_textile.pdf",
-                    name: "TDS for TexPro Ultra - Textile",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Pretreatment",
-                name: "TexPro Ultra - Pretreatment",
-                formula:
-                    "Specialized dispersing agents and alkaline boosters for effective impurity removal in cotton, blends, and synthetics.",
-                productDetails:
-                    "Improves absorbency, removes waxes, oils, and sizing agents while maintaining fabric strength and texture.",
-                tds: {
-                    fileLink: "/tds/texpro_ultra_pretreatment.pdf",
-                    name: "TDS for TexPro Ultra - Pretreatment",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Finishing",
-                name: "TexPro Ultra - Finishing",
-                formula:
-                    "Blend of softeners, lubricants, and finishing agents for enhanced fabric handle and appearance.",
-                productDetails:
-                    "Provides smooth feel, improves drape, and reduces creasing. Compatible with resin finishes and modern low-temp processes.",
-                tds: {
-                    fileLink: "/tds/texpro_ultra_finishing.pdf",
-                    name: "TDS for TexPro Ultra - Finishing",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
             },
         ],
     },
     {
         industry: "Detergent & Cleaning Chemicals",
-<<<<<<< HEAD
         img: "/industrycard1.jpg",
         description: "At Gourinex Industries Pvt. Ltd., we provide advanced detergent and cleaning auxiliaries designed to optimize textile wet processing. From wetting, desizing, scouring, and bleaching to finishing applications, our formulations deliver deeper penetration, effective impurity removal, and consistent results across cotton, polyester, viscose, blends, and specialty fabrics.\n\nOur range ensures:\n\nSuperior cleaning performance for natural and synthetic fibers\n\nLow foam and eco-friendly formulations suitable for both exhaust and continuous processing\n\nCompatibility with high-alkaline liquors and jet applications\n\nCost-efficient processes with reduced chemical consumption",
         image: "",
@@ -279,62 +224,11 @@ const industriesData = [
                     email: "contact@gourinex.com",
                     number: "+91 1234567890"
                 }
-=======
-        description:
-            "We provide high-performance chemical solutions that form the core of modern cleaning products. Our additives are designed to boost detergent efficacy, enhance stain removal, and ensure products are both powerful and environmentally responsible. We support formulators in creating advanced cleaning solutions for household and industrial use.",
-        image: "/images/detergent-industry.jpg",
-        cards: [
-            {
-                category: "Detergent",
-                name: "CleanMax Power",
-                formula:
-                    "A concentrated multi-enzyme liquid containing protease, amylase, and lipase combined with biodegradable surfactants, builders, and brighteners.",
-                productDetails:
-                    "CleanMax Power enables deep cleaning by targeting a wide range of organic soils. Its balanced pH ensures fabric care while delivering superior cleaning at low temperatures.",
-                benefits:
-                    "Exceptional stain removal; extends fabric life; works effectively in cold water; environmentally safe ingredients.",
-                tds: {
-                    fileLink: "/tds/cleanmax_power.pdf",
-                    name: "TDS for CleanMax Power",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Cleaning",
-                name: "EcoClean All-Purpose",
-                formula: "Biodegradable, plant-based surfactants and natural citrus solvents.",
-                productDetails: "A versatile, non-toxic cleaner for all hard surfaces, safe for daily use and sensitive environments. Provides streak-free shine and cuts through grease effectively.",
-                benefits: "Eco-friendly, non-toxic, multi-surface use, pleasant scent, safe for children and pets.",
-                tds: {
-                    fileLink: "/tds/ecoclean_all_purpose.pdf",
-                    name: "TDS for EcoClean All-Purpose",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Industrial",
-                name: "Pro-Degrease 5000",
-                formula: "Concentrated alkaline formulation with a blend of powerful emulsifiers and builders.",
-                productDetails: "Designed for heavy-duty industrial cleaning, removing tough grease, oil, and carbon buildup from machinery and floors. Effective in both hot and cold water.",
-                benefits: "High-performance degreaser, rapid action, cost-effective, ideal for industrial settings.",
-                tds: {
-                    fileLink: "/tds/pro-degrease_5000.pdf",
-                    name: "TDS for Pro-Degrease 5000",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
             },
         ],
     },
     {
         industry: "Agrochemical Formulation Aids",
-<<<<<<< HEAD
         img: "/industrycard2.jpg",
         description: "At Gourinex Industries Pvt. Ltd., we specialize in developing high-performance agrochemical formulation aids designed to improve stability, efficiency, and performance of crop protection products. Our product portfolio includes emulsifiers, dispersants, surfactants, stabilizers, buffers, and sequestrants that play a vital role in every stage of pesticide, herbicide, and fungicide formulation. From pre-mixing and wetting of solid actives, to dispersion, emulsification, stabilization, and final pH adjustment, our solutions are engineered to deliver consistency and reliability. These aids help formulators achieve better bioavailability, reduced clumping, long-term suspension stability, and improved compatibility with active ingredients. With a focus on innovation and sustainability, Gourinex ensures that agrochemical manufacturers can meet global quality standards while optimizing their production efficiency.",
         image: "",
@@ -626,62 +520,11 @@ const industriesData = [
                     email: "contact@gourinex.com",
                     number: "+91 1234567890"
                 }
-=======
-        description:
-            "Our agrochemical formulation aids are engineered to optimize the performance of crop protection products. By improving active ingredient delivery, enhancing spray coverage, and increasing rainfastness, our solutions help farmers achieve better yields and reduce chemical waste. We are committed to developing effective and safe products that support modern sustainable agriculture.",
-        image: "/images/agrochemical-industry.jpg",
-        cards: [
-            {
-                category: "Agrochem",
-                name: "AgroSol Boost",
-                formula:
-                    "An advanced adjuvant system combining non-ionic and anionic surfactants, wetting agents, and spreader-stickers.",
-                productDetails:
-                    "AgroSol Boost maximizes active ingredient coverage and adhesion on plant surfaces, improving penetration and translocation within target crops.",
-                benefits:
-                    "Improves pesticide efficacy; increases rain resistance; minimizes leaching into soil; optimizes cost by reducing chemical waste.",
-                tds: {
-                    fileLink: "/tds/agrosol_boost.pdf",
-                    name: "TDS for AgroSol Boost",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Fungicide",
-                name: "FungiStop Protector",
-                formula: "A broad-spectrum, systemic fungicide with preventative and curative action.",
-                productDetails: "Protects crops from a wide range of fungal diseases, ensuring healthy plant growth and improved yields. Formulated for easy application and low environmental impact.",
-                benefits: "Effective disease control, systemic protection, increases crop yield, reduced environmental impact.",
-                tds: {
-                    fileLink: "/tds/fungistop_protector.pdf",
-                    name: "TDS for FungiStop Protector",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Herbicide",
-                name: "WeedGone 247",
-                formula: "A selective post-emergence herbicide containing a proprietary blend of active ingredients.",
-                productDetails: "Controls a broad range of annual and perennial weeds in various crops without harming the crop itself. Offers long-lasting control and is effective even in low doses.",
-                benefits: "Selective weed control, long-lasting effect, cost-effective, promotes crop health.",
-                tds: {
-                    fileLink: "/tds/weedgone_247.pdf",
-                    name: "TDS for WeedGone 247",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
             },
         ],
     },
     {
         industry: "Personal Care & Cosmetic Bases",
-<<<<<<< HEAD
         img: "/industrycard3.jpg",
         description: "At Gourinex Industries Pvt. Ltd., we offer a specialized range of personal care and cosmetic base ingredients designed to meet the evolving needs of skincare, haircare, and body care formulations. Our portfolio includes mild surfactants, safe emulsifiers, stabilizers, and sequestering agents that enable formulators to create products with superior stability, texture, and performance. Each ingredient is carefully engineered to provide skin-friendly, eco-conscious, and formulation-stable solutions for creams, lotions, serums, shampoos, and body washes.\n\nBy integrating nonionic surfactants, anionic/nonionic blends, and stabilizers, we support manufacturers in developing gentle yet effective formulations that meet consumer demand for safety and performance. Whether it is pre-wetting, emulsification, active integration, or long-term stabilization, our solutions ensure consistency, high compatibility, and enhanced shelf life. With a strong focus on quality, innovation, and sustainability, Gourinex empowers cosmetic brands to deliver products that are not only effective but also environmentally responsible.",
         image: "",
@@ -876,84 +719,11 @@ const industriesData = [
                     email: "contact@gourinex.com",
                     number: "+91 1234567890"
                 }
-=======
-        description:
-            "We supply high-quality, innovative bases and functional ingredients for the personal care and cosmetics industry. Our products are designed to create stable, luxurious, and effective formulations, from lotions and creams to serums. We prioritize natural, safe, and sustainable ingredients to meet the growing consumer demand for clean beauty.",
-        image: "/images/personal-care-industry.jpg",
-        cards: [
-            {
-                category: "Personal Care",
-                name: "DermaBase Luxe",
-                formula:
-                    "A premium blend of natural emollients, thickeners, stabilizers, and conditioning agents designed as a base for lotions, creams, serums, and personal care formulations.",
-                productDetails:
-                    "DermaBase Luxe provides a luxurious, silky texture with excellent spreadability and quick absorption. It supports both oil-in-water and water-in-oil emulsions.",
-                benefits:
-                    "Smooth, non-greasy finish; excellent moisturizing properties; hypoallergenic formulation; reduces formulation time.",
-                tds: {
-                    fileLink: "/tds/dermabase_luxe.pdf",
-                    name: "TDS for DermaBase Luxe",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-        ],
-    },
-    {
-        industry: "Industrial & Institutional Cleaning (I&I)",
-        description:
-            "Our I&I cleaning solutions are formulated to tackle the toughest industrial grime and maintain a safe, hygienic environment. From heavy-duty degreasers to specialized surface cleaners, our products are highly effective, cost-efficient, and engineered to meet the demanding needs of various institutional settings, including manufacturing plants, hospitals, and commercial kitchens.",
-        image: "/images/i&i-cleaning.jpg",
-        cards: [
-            {
-                category: "I&I Cleaning",
-                name: "ProClean HD",
-                formula:
-                    "A concentrated alkaline cleaner fortified with sequestrants, solvents, and corrosion inhibitors for heavy-duty industrial cleaning applications.",
-                productDetails:
-                    "ProClean HD performs effectively on a wide range of hard surfaces including metal, concrete, and machinery. Its low-foaming nature makes it ideal for high-pressure washers and CIP systems.",
-                benefits:
-                    "Powerful degreasing; rapid soil removal; reduces cleaning time; safe on most industrial surfaces.",
-                tds: {
-                    fileLink: "/tds/proclean_hd.pdf",
-                    name: "TDS for ProClean HD",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-        ],
-    },
-    {
-        industry: "Paints, Inks & Coatings",
-        description:
-            "We offer a comprehensive range of additives that enhance the performance and quality of paints, inks, and coatings. Our products improve everything from pigment dispersion and color intensity to surface finish and durability. We help our clients formulate innovative coatings that meet the highest standards of aesthetics and protective function.",
-        image: "/images/paints-coatings.jpg",
-        cards: [
-            {
-                category: "Coatings",
-                name: "CoatFlow Master",
-                formula:
-                    "A high-performance additive package comprising flow modifiers, defoamers, and dispersing agents designed for solvent-borne and water-borne paints, inks, and coatings.",
-                productDetails:
-                    "CoatFlow Master ensures uniform film formation with minimal surface defects. It enhances color strength, improves storage stability, and facilitates smooth application.",
-                benefits:
-                    "Improves surface appearance; enhances gloss and color development; reduces surface defects; stabilizes pigment dispersions.",
-                tds: {
-                    fileLink: "/tds/coatflow_master.pdf",
-                    name: "TDS for CoatFlow Master",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
             },
         ],
     },
     {
         industry: "Water Treatment",
-<<<<<<< HEAD
         img: "/industrycard6.jpg",
         description: "At Gourinex Industries Pvt. Ltd., we provide advanced water treatment solutions designed to ensure clean, safe, and sustainable water for industrial, municipal, and commercial applications. Our specialized range of chelating agents, pH buffers, and peroxide stabilizers helps in raw water conditioning, effluent treatment, RO/membrane cleaning, and disinfection processes.\n\nBy addressing critical challenges like scaling, corrosion, microbial growth, and chemical instability, our formulations improve treatment efficiency, extend equipment life, and reduce operational costs. With expertise in both industrial water systems and wastewater management, we deliver performance-driven products that ensure regulatory compliance and environmental protection.\n\nFrom anti-scalants and chelants to advanced peroxide stabilizers, our water treatment portfolio is engineered to provide consistent water quality, system reliability, and sustainable operations.",
         image: "",
@@ -1013,62 +783,11 @@ const industriesData = [
                     email: "contact@gourinex.com",
                     number: "+91 1234567890"
                 }
-=======
-        description:
-            "Our water treatment chemicals are designed to provide effective solutions for industrial systems, ensuring operational efficiency and environmental compliance. We help manage scale, corrosion, and biological fouling in cooling towers, boilers, and other water systems, leading to reduced maintenance costs, extended equipment life, and a smaller ecological footprint.",
-        image: "/images/water-treatment.jpg",
-        cards: [
-            {
-                category: "Water Treatment",
-                name: "AquaTreat Advance",
-                formula:
-                    "A synergistic blend of scale inhibitors, corrosion preventatives, dispersants, and biocides optimized for industrial cooling towers, boilers, and closed-loop water systems.",
-                productDetails:
-                    "AquaTreat Advance effectively controls scale, corrosion, and biological fouling under varied water conditions. The formulation is stable at high temperatures and compatible with automated dosing systems.",
-                benefits:
-                    "Prolongs equipment life; reduces water and energy consumption; improves heat transfer efficiency; controls microbial growth.",
-                tds: {
-                    fileLink: "/tds/aquatreat_advance.pdf",
-                    name: "TDS for AquaTreat Advance",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Boiler Treatment",
-                name: "BoilerGuard",
-                formula: "A multi-functional blend of oxygen scavengers, scale inhibitors, and sludge conditioners.",
-                productDetails: "Protects boiler systems from corrosion and mineral scale, ensuring optimal heat transfer and extending the life of the boiler. Reduces blowdown and fuel consumption.",
-                benefits: "Corrosion protection, scale prevention, energy efficiency, reduced maintenance costs.",
-                tds: {
-                    fileLink: "/tds/boilerguard.pdf",
-                    name: "TDS for BoilerGuard",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-            {
-                category: "Cooling Towers",
-                name: "CoolFlow Stabilizer",
-                formula: "A non-oxidizing biocide and dispersant package for open recirculating cooling systems.",
-                productDetails: "Controls the growth of algae, bacteria, and fungi while preventing fouling from suspended solids. Enhances system cleanliness and heat exchange efficiency.",
-                benefits: "Microbial control, improved heat transfer, reduces fouling, environmentally friendly.",
-                tds: {
-                    fileLink: "/tds/coolflow_stabilizer.pdf",
-                    name: "TDS for CoolFlow Stabilizer",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
             },
         ],
     },
     {
         industry: "Oilfield & Lubricant Additives",
-<<<<<<< HEAD
         img: "/industrycard7.jpg",
         description: "At Gourinex Industries Pvt. Ltd., we deliver a wide range of oilfield and lubricant additives engineered to meet the demanding requirements of the petroleum, drilling, and lubrication industries. Our portfolio includes nonionic surfactants, dispersants, emulsifiers, chelating agents, and stabilizers that ensure efficient drilling operations, improved lubrication performance, and long-term equipment protection.\n\nIn the oilfield sector, our products support drilling fluids, cementing, well stimulation, and enhanced oil recovery (EOR) applications by reducing interfacial tension, improving wetting, stabilizing emulsions, and preventing scale or corrosion.\n\nFor the lubricant industry, our advanced additive systems enable uniform blending of oils, waxes, and performance enhancers such as viscosity modifiers and friction reducers. They provide thermal stability, extended equipment life, and superior lubrication under extreme operating conditions.\n\nWith a strong focus on efficiency, reliability, and sustainability, our oilfield and lubricant additives are designed to optimize system performance, reduce downtime, and meet industry standards across global energy and industrial markets.",
         image: "",
@@ -1142,34 +861,11 @@ const industriesData = [
                     email: "contact@gourinex.com",
                     number: "+91 1234567890"
                 }
-=======
-        description:
-            "We specialize in high-performance additives that boost the efficiency and longevity of oilfield and lubricant products. Our solutions enhance the stability, protection, and performance of engine oils, hydraulic fluids, and gear oils, ensuring equipment reliability and maximizing operational uptime in challenging environments.",
-        image: "/images/oilfield-lubricants.jpg",
-        cards: [
-            {
-                category: "Lubricants",
-                name: "LubeGuard Xtreme",
-                formula:
-                    "A robust package of antioxidants, anti-wear agents, detergents, dispersants, and friction modifiers tailored for engine oils, hydraulic fluids, and gear oils.",
-                productDetails:
-                    "LubeGuard Xtreme enhances thermal and oxidative stability, prevents sludge formation, and maintains viscosity even at high operating temperatures.",
-                benefits:
-                    "Extends drain intervals; improves fuel efficiency; protects against rust and corrosion; reduces maintenance frequency.",
-                tds: {
-                    fileLink: "/tds/lubeguard_xtreme.pdf",
-                    name: "TDS for LubeGuard Xtreme",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
             },
         ],
     },
     {
         industry: "Leather, Paper & Pulp",
-<<<<<<< HEAD
         img: "/industrycard8.jpg",
         description: "At Gourinex Industries Pvt. Ltd., we provide advanced specialty chemicals and auxiliaries tailored for the leather, paper, and pulp industries. Our innovative range of wetting agents, emulsifiers, dispersants, dyeing/finishing aids, and coating stabilizers is designed to enhance cleaning, penetration, dye uniformity, and coating stability across multiple applications.\n\nWith a focus on process efficiency, product consistency, and superior finish quality, our solutions help leather processors achieve softness, brightness, and durability, while paper and pulp manufacturers benefit from improved coating adhesion, ink retention, and surface treatment performance.\n\nBy integrating eco-friendly formulations and advanced surfactant technologies, Gourinex ensures reliable results in leather degreasing, pulp washing, paper coating, and finishing treatments. Our chemicals are engineered to deliver cleaner raw materials, uniform dye shades, stable emulsions, and enhanced product longevity, making us a trusted partner for sustainable and high-performance processing.",
         image: "",
@@ -1255,31 +951,3 @@ const industriesData = [
 
 
 export default industriesData;
-=======
-        description:
-            "Our chemical solutions for the leather and paper industries are designed to improve product quality, process efficiency, and environmental sustainability. From enhancing leather softness and durability to optimizing paper strength and printability, our additives help manufacturers create premium products while minimizing their environmental footprint.",
-        image: "/images/leather-paper-pulp.jpg",
-        cards: [
-            {
-                category: "Paper & Pulp",
-                name: "FiberSoft Prime",
-                formula:
-                    "A sophisticated blend of softening agents, leveling additives, and dispersants tailored for leather finishing and paper pulp processing.",
-                productDetails:
-                    "FiberSoft Prime ensures uniform penetration in leather and efficient dispersion in pulp. It enhances softness, improves dye uniformity, and increases paper smoothness.",
-                benefits:
-                    "Enhances softness and texture; improves color depth; increases durability; compatible with modern eco-processes.",
-                tds: {
-                    fileLink: "/tds/fibersoft_prime.pdf",
-                    name: "TDS for FiberSoft Prime",
-                    companies: "Available upon request",
-                    email: "contact@gourinex.com",
-                    number: "+91 1234567890",
-                },
-            },
-        ],
-    },
-];
-
-export default industriesData;
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583

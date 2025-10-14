@@ -2,7 +2,6 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Sparkles } from "lucide-react";
 import { Link } from "react-router-dom";
-<<<<<<< HEAD
 import StatsWithCountUp from "./CountUpAbout";
 
 const AboutUs = () => {
@@ -12,21 +11,10 @@ const AboutUs = () => {
       opacity: 1,
       y: 0,
       transition: { delay, duration: 0.7, ease: "easeOut" },
-=======
-
-const AboutUs = () => {
-  const fadeInUp = (delay = 0) => ({
-    initial: { opacity: 0, y: 30 },
-    animate: {
-      opacity: 1,
-      y: 0,
-      transition: { delay, duration: 0.8, ease: "easeOut" },
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
     },
   });
 
   return (
-<<<<<<< HEAD
     <section className="w-full page-container text-black bg-white flex flex-col justify-center items-center px-4 sm:px-6 md:px-8 lg:px-12 py-12 md:py-16 lg:py-20 ">
       {/* Decorative Gradient Circles */}
       <motion.div
@@ -89,20 +77,10 @@ const AboutUs = () => {
           {/* Tag */}
           <div className="inline-flex items-center gap-3 px-3 py-2 rounded-full border-2 border-[#199b9d] bg-white/60 backdrop-blur-sm text-black tracking-wide text-sm md:text-base font-semibold">
             <Sparkles className="w-4 h-4 text-[#199b9d]" />
-=======
-    <section className="primary-bg white-text py-10 px-6 lg:px-12">
-      <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        {/* Left Content */}
-        <motion.div {...fadeInUp(0.1)} className="space-y-3 ">
-          {/* Tag */}
-          <div className="flex items-center gap-2 mt-[-4px] primary-text text-lg font-medium block hover:text-green-900 transition ">
-            <Sparkles className="w-4 h-" />
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
             About Us
           </div>
 
           {/* Heading */}
-<<<<<<< HEAD
           <h2 className="mt-6 text-2xl md:text-4xl lg:text-5xl font-bold primary-font leading-tight">
             You’re Not Alone, We’re Here.
           </h2>
@@ -174,49 +152,6 @@ const AboutUs = () => {
               <StatsWithCountUp />
             </div>
           </div>
-=======
-          <h2 className="text-4xl md:text-5xl font-bold leading-tight">
-            You’re Not Alone, <br /> We’re Here.
-          </h2>
-
-          {/* Years of Experience
-          <div>
-            <p className="uppercase text-sm text-gray-400">
-              Years Of Experience
-            </p>
-            <h3 className="text-6xl font-bold text-brand-accent">17+</h3>
-          </div> */}
-
-          {/* Description */}
-          <div>
-            <h4 className="text-xl font-semibold mb-2">
-              Peaceful Mind Journey.
-            </h4>
-            <p className="white-text leading-relaxed">
-              Gourinex Industries Pvt. Ltd. is a next-generation manufacturer of
-              specialty chemical solutions, engineered for performance-driven
-              industries across textile, agrochemicals, detergents, industrial
-              cleaning, personal care, water treatment, and coatings. Built on
-              our core philosophy of Next-Gen Purity, we combine technical
-              precision, scalable manufacturing, and deep formulation expertise
-              to deliver high-purity emulsifiers, surfactants, chelating agents,
-              stabilizers, and wetting systems tailored to specific industrial
-              needs.
-            </p>
-            <Link to="/about-us" className="accent-text">
-              Read More
-            </Link>
-          </div>
-        </motion.div>
-
-        {/* Right Image */}
-        <motion.div {...fadeInUp(0.2)} className="flex justify-center">
-          <img
-            src="/green_power.jpg" // replace with your image
-            alt="Counseling session"
-            className="rounded-2xl shadow-lg"
-          />
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
         </motion.div>
       </div>
     </section>

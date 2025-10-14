@@ -40,11 +40,7 @@ const CheckboxDropdown = () => {
           {products.map((product, index) => (
             <label
               key={index}
-<<<<<<< HEAD
               className="flex items-center px-4 py-2 hover:bg-green-50 cursor-pointer text-sm secondary-font"
-=======
-              className="flex items-center px-4 py-2 hover:bg-green-50 cursor-pointer text-sm"
->>>>>>> 3285f7f069571137757ef670408887e9c9f97583
             >
               <input
                 type="checkbox"
